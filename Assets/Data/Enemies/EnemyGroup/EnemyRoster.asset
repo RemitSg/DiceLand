@@ -45,8 +45,20 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 6045b72fce484f3429db61fca8710697, type: 2}
     - {fileID: 11400000, guid: 097755e447a81ca43873e1f1dd5c899c, type: 2}
   - dangerBand: 2
-    standardGroups: []
-    eliteGroups: []
+    standardGroups:
+    - {fileID: 11400000, guid: 897d434b227ed3be27d569a987b76f34, type: 2}
+    - {fileID: 11400000, guid: 8670d3717689059f3f83f57ffa077de0, type: 2}
+    - {fileID: 11400000, guid: dba3f024daa8953415ea4f8fcbca7c7b, type: 2}
+    - {fileID: 11400000, guid: 8697b526649913ea9a5b44b5252bf005, type: 2}
+    - {fileID: 11400000, guid: 624128de66e810f98973577619177a8d, type: 2}
+    - {fileID: 11400000, guid: 41e7cb2ab03f1b53c1b211c153a32818, type: 2}
+    - {fileID: 11400000, guid: 0c83add380eddffb38caf55534e76b91, type: 2}
+    - {fileID: 11400000, guid: 066ba32844b48e1782a8c40041e73500, type: 2}
+    eliteGroups:
+    - {fileID: 11400000, guid: b621a6947eb5c8912241bf56db043592, type: 2}
+    - {fileID: 11400000, guid: 6ceafaef7c62a01baad224d55e074f40, type: 2}
+    - {fileID: 11400000, guid: cc12adb7c01b56e18d47e2d5e9fcc6bf, type: 2}
+    - {fileID: 11400000, guid: c2a7bdb7771c97b9d3e9d37be71f9c1f, type: 2}
   - dangerBand: 3
     standardGroups: []
     eliteGroups: []

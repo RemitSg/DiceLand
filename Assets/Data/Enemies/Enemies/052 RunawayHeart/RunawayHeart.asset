@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "RunawayHeart"
+  m_EditorClassIdentifier:
+  innerKind: 7
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 52
+  enemyName: "出逃心脏"
+  localizationKey: "enemy.inner.heart"
+  baseHP: 35
+  minSpeed: 4
+  maxSpeed: 6
+  baseSpeedButtonCount: 2
+  enemySprite: {fileID: 21300000, guid: 074a04ca724cce775b72ca6e7e998c26, type: 3}
+  stageSprites:
+  - stageName: "收缩"
+    stageSprite: {fileID: 21300000, guid: 074a04ca724cce775b72ca6e7e998c26, type: 3}
+    minSpeedOverride: 4
+    maxSpeedOverride: 6
+    speedButtonCountOverride: 2
+  - stageName: "舒张"
+    stageSprite: {fileID: 21300000, guid: 074a04ca724cce775b72ca6e7e998c26, type: 3}
+    minSpeedOverride: 1
+    maxSpeedOverride: 3
+    speedButtonCountOverride: 2
+  battleStartGrantedAllySkills: []
+  enemyDescription: "怪诞医学。病床空了，病号服还在。一颗心脏拖着听诊器蹦下楼梯，每跳一步，地上就多一道心电图。"
+  passiveDescriptions:
+  - passiveName: "心律"
+    displayColorType: 2
+    description: "回合开始时结算持续状态后，若剩余生命为奇数，进入收缩，速度 4 ~ 6。若为偶数，进入舒张，速度 1 ~ 3。"
+  enemyVisualScale: 0.579
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: f74c579a5430afda21cb8706bad89afb, type: 2}
+  - {fileID: 11400000, guid: ea1cbdf7f04671f0107b69e871288029, type: 2}
+  - {fileID: 11400000, guid: e58aa0ddcac9bc8cda604d50debe80e9, type: 2}

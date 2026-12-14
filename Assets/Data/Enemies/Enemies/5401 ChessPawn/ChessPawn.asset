@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "ChessPawn"
+  m_EditorClassIdentifier:
+  innerKind: 13
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 5401
+  enemyName: "棋兵"
+  localizationKey: "enemy.inner.pawn"
+  baseHP: 10
+  minSpeed: 1
+  maxSpeed: 3
+  baseSpeedButtonCount: 1
+  enemySprite: {fileID: 21300000, guid: 44cead1e2f4b7a213b257e8ebb2509af, type: 3}
+  stageSprites:
+  - stageName: "兵"
+    stageSprite: {fileID: 21300000, guid: 44cead1e2f4b7a213b257e8ebb2509af, type: 3}
+    minSpeedOverride: 1
+    maxSpeedOverride: 3
+    speedButtonCountOverride: 1
+  - stageName: "后"
+    stageSprite: {fileID: 21300000, guid: 31f66c55ab7c6aac2b651f87fb98b3a1, type: 3}
+    minSpeedOverride: 4
+    maxSpeedOverride: 6
+    speedButtonCountOverride: 1
+  battleStartGrantedAllySkills: []
+  enemyDescription: "它在棋盘边缘停了一下，终于轮到它选自己的名字了。"
+  passiveDescriptions:
+  - passiveName: "升变"
+    displayColorType: 2
+    description: "左兵于第 3 回合、右兵于第 4 回合开始时升变为后，保留当前生命和状态。黑王死亡时立即倒下。"
+  enemyVisualScale: 0.36
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: aeda8d14539f7f1b16b388eab9067f77, type: 2}
+  - {fileID: 11400000, guid: 9811210cf56799575c1aa5b357e365a2, type: 2}

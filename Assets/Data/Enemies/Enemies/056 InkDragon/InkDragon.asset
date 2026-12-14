@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "InkDragon"
+  m_EditorClassIdentifier:
+  innerKind: 11
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 56
+  enemyName: "壁上墨龙"
+  localizationKey: "enemy.inner.dragon"
+  baseHP: 46
+  minSpeed: 1
+  maxSpeed: 3
+  baseSpeedButtonCount: 3
+  enemySprite: {fileID: 21300000, guid: f2ba873b7c5bb5f012b8b6f1380087cd, type: 3}
+  stageSprites:
+  - stageName: "纸上身"
+    stageSprite: {fileID: 21300000, guid: f2ba873b7c5bb5f012b8b6f1380087cd, type: 3}
+    minSpeedOverride: 1
+    maxSpeedOverride: 3
+    speedButtonCountOverride: 3
+  - stageName: "离墙"
+    stageSprite: {fileID: 21300000, guid: f2ba873b7c5bb5f012b8b6f1380087cd, type: 3}
+    minSpeedOverride: 4
+    maxSpeedOverride: 6
+    speedButtonCountOverride: 2
+  battleStartGrantedAllySkills:
+  - skill: {fileID: 11400000, guid: 16b93c19c2285ef614b9fe522a85cf04, type: 2}
+    replaceWeaponSkills: 0
+    targetAllyCharacterId: ""
+    targetAllyCharacterName: ""
+  enemyDescription: "水墨神话。两只眼睛处各留了一圈白。画师倒在墙根，手里的笔却悬在半空，笔尖还挂着最后一滴墨。"
+  passiveDescriptions:
+  - passiveName: "纸上身"
+    displayColorType: 2
+    description: "离墙前，每颗玩家攻击骰对墨龙造成的直接伤害最多为 2 点。使用「点睛」后，下回合开始时墨龙离墙，移除伤害上限并保留当前生命和状态。"
+  enemyVisualScale: 0.71
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: 31bbd8925361b2dbb9d277c94fdd94ba, type: 2}
+  - {fileID: 11400000, guid: e0a796ebb2138398360f4e7db96ba9ca, type: 2}
+  - {fileID: 11400000, guid: 33037a1f5607705da1f148acad99b6d5, type: 2}
+  - {fileID: 11400000, guid: c4d64d2c94ac943d64aad48ea28604f2, type: 2}
+  - {fileID: 11400000, guid: 3a9b00ac4398bc0bf2c38570aa170c43, type: 2}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3abebfccfa94bb4f844818d7206d4dc, type: 3}
+  m_Name: "藏风翼膜"
+  m_EditorClassIdentifier:
+  lootID: 28
+  lootName: "藏风翼膜"
+  description: "兜在掌心里，还能感到它最后滑过的那阵风。"
+  attribute: {fileID: 11400000, guid: 9aa4715be30964e45af4e11e1cc3d447, type: 2}
+  rarity: 2
+  excludeFromMerchants: 1
+  icon: {fileID: 21300000, guid: a818d425ee0b02306c5664bda1638662, type: 3}

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9e46a03f543ee42b520031321210bf, type: 3}
+  m_Name: "Vent"
+  m_EditorClassIdentifier:
+  skillName: "泄压"
+  localizationKey: "skill.inner.vent"
+  innerMove: 8
+  mechanicStatusData: {fileID: 0}
+  maxUsesPerEnemyRound: 1
+  description: "安全阀尖啸着弹出，锅炉在白汽里慢慢瘪了下去。"
+  skillCategory: 1
+  energyCost: 0
+  transformEnemyToStageIndex: -1
+  allowedEnemyStages: 02000000
+  targetPriorityMode: 0
+  targetPriorityStatusData: {fileID: 0}
+  targetPriorityRequiredStacks: 1
+  minPower: 1
+  maxPower: 2
+  diceCount: 1
+  dicePowerRanges:
+  - minPower: 1
+    maxPower: 2
+  diceEffectSettings:
+  - damageEffects:
+    - trigger: 3
+      targetMode: 3
+      damageAmount: 3
+      randomTargetCount: 1
+    statusEffects: []
+    powerModifiers: []
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  diceSkillCategories: 01000000

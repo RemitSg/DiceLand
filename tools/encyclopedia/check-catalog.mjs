@@ -168,7 +168,11 @@ try {
   await tab('loot').click();
   equal(await cardIds('loot'), equipment.loot.map(item => item.detail.id));
   await decodeImages('loot');
-  await checkDetails('loot', async ({detail: {id}}) => {
+  await checkDetails('loot', async ({detail: {id}, excludeFromMerchants, inShop}) => {
+    if (excludeFromMerchants) {
+      equal(inShop, false);
+      equal(await page.getByText('内层专属素材 · 所有商店禁售', {exact: true}).isVisible(), true);
+    }
     const related = equipment.battleLoot.sources.filter(source => sourceDrops(source).some(drop => drop.id === id));
     equal(await page.locator('.loot-source').count(), related.length);
     equal(await page.locator('.drop-rows li').count(), related.flatMap(sourceDrops).filter(drop => drop.id === id).length);

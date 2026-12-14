@@ -302,6 +302,8 @@ public partial class BattleButton : MonoBehaviour
     private void HandleActiveRoundEnemyDied(BattleEnemyController defeatedEnemy)
     {
         roundPreviewDirty = true;
+        if (defeatedEnemy.Inner != null && HandleInnerDeath(defeatedEnemy))
+            return;
         ApplyEnemyDeathTriggeredStatusGains(defeatedEnemy);
         ApplyEnemyDeathCalamityStatusGains(defeatedEnemy);
         ApplyEnemyDeathRelics(defeatedEnemy, activeRoundAllies, activeRoundEnemies);
@@ -325,6 +327,7 @@ public partial class BattleButton : MonoBehaviour
 
         BattleLog(BattleTargetingPhaseLogService.BuildPhaseHeader(CountLiving(allies), CountLiving(enemies)));
 
+        ApplyPendingSporeCloud(allies);
         ApplyRoundStartStatusEffectsGeneric(allies, enemies);
         BattleRoundStartCompletionGuardResult completionGuard = BattleRoundStartCompletionGuardService.Resolve(
             () => TryHandleRoundStartRetreatSettlement(allies, enemies),
@@ -359,6 +362,7 @@ public partial class BattleButton : MonoBehaviour
             BattleLog(enemyRoundStartLogs[i]);
 
         BattleTargetingSpeedButtonStateService.PrepareForTargeting(allies, enemies);
+        ReverseMoonSpeeds(allies, enemies);
 
         List<SpeedButton> interactableAllyButtons = BattleTargetingSpeedButtonStateService.EnableLivingAllyButtons(allies);
 
@@ -697,6 +701,12 @@ public partial class BattleButton : MonoBehaviour
         if (button != null && button.IsActionDisabled)
             return GameText.Get("status.stun.stun.name", "眩晕");
 
+        if (skill.innerMove == InnerMove.PaintEye)
+        {
+            string reason = GetPaintEyeRestriction(button);
+            if (reason != null) return reason;
+        }
+
         bool hasEnoughEnergy = button != null
             ? BattleAllySkillEnergyAvailabilityService.HasEnoughEnergyForSkillOnButton(
                 ally,
@@ -867,6 +877,7 @@ public partial class BattleButton : MonoBehaviour
 
     private void CommitReservedSharedEnergy()
     {
+        CaptureStormCosts();
         BattleSharedEnergySpendResult spendResult = BattleSharedEnergyReservationService.SpendReservedEnergy(
             currentSharedEnergy,
             temporarySharedEnergy,
@@ -1433,6 +1444,9 @@ public partial class BattleButton : MonoBehaviour
     {
         if (enemy == null || target == null || enemy.SelectedSkill == null)
             return range;
+
+        if (diceIndex == 1 && enemy.Inner != null && enemy.Inner.NextMinimumBonus > 0)
+            range = BattleDiceRollService.ApplyRangeBonus(range, enemy.Inner.NextMinimumBonus, 0);
 
         range = BattleDiceRangeModifierService.ApplyRangeModifiers(
             enemy.SelectedSkill,
@@ -2823,12 +2837,14 @@ public partial class BattleButton : MonoBehaviour
     {
         if (impactPlan.ApplyAllyClashWinEffects)
         {
+            enemy.Inner?.RecordClash(ally, diceIndex, true, IsDefenseSkill(ally.SelectedSkill, diceIndex));
             ApplyAllyTriggeredEffects(ally, enemy, diceIndex, EnemySkill_SO.DiceEffectTrigger.OnClashWin, 0);
             BattleGamblerPassiveService.TryApplyPlayerGambleClashWinDamage(ally, enemy, out _, BattleLog);
         }
 
         if (impactPlan.ApplyEnemyClashWinEffects)
         {
+            enemy.Inner?.RecordClash(ally, diceIndex, false, IsDefenseSkill(enemy.SelectedSkill, diceIndex));
             ApplyEnemyTriggeredEffects(enemy, ally, diceIndex, EnemySkill_SO.DiceEffectTrigger.OnClashWin, 0);
             ProcessPlayerClashLostRelics(ally, enemy, diceIndex);
         }
@@ -3038,6 +3054,7 @@ public partial class BattleButton : MonoBehaviour
         bool isDefenseSkill = IsDefenseSkill(enemy.SelectedSkill, diceIndex);
         int enemyStatusPowerModifier = enemy.GetStatusFlatPowerModifier(isDefenseSkill);
         int queuedNextDicePowerBonus = ConsumePendingEnemyNextDicePowerBonus();
+        queuedNextDicePowerBonus += enemy.Inner?.PowerBonus(enemy.SelectedSkill, diceIndex, ally) ?? 0;
         BattleSingleAttackDiceResolution diceResolution = BattleSingleAttackDiceResolutionService.ResolveWithModifiers(
             enemy.SelectedSkill,
             diceIndex,
@@ -3180,6 +3197,7 @@ public partial class BattleButton : MonoBehaviour
         int allySlotSpeed = allyButton != null ? allyButton.Speed : ally.Speed;
 
         ally.MarkCurrentRoundSkillUsed();
+        OnInnerPlayerAction(ally, enemy, allyButton);
         enemy.ActivateSelectedSkillForButton(enemyButton);
         TryApplyEnemySkillStageTransition(enemy, enemy.SelectedSkill);
         bool enemyAttackSkillStarted = enemy.SelectedSkill != null && !IsDefenseSkill(enemy.SelectedSkill);
@@ -3228,6 +3246,7 @@ public partial class BattleButton : MonoBehaviour
                 enemy.SelectedSkill, i, enemySlotSpeed, allySlotSpeed, enemy.GetStatusStacks, enemy.GetStatusStacks, ally.GetStatusStacks, ally.GetStatusStacks, ally.SelectedSkill);
             allySkillUseBonus += ConsumePendingAllyNextDicePowerBonus();
             enemySkillUseBonus += ConsumePendingEnemyNextDicePowerBonus();
+            enemySkillUseBonus += enemy.Inner?.PowerBonus(enemy.SelectedSkill, i, ally) ?? 0;
             int allyClashOnlyBonus = BattleDicePowerModifierCollectionService.GetActionBonus(
                 ally.SelectedSkill, i, EnemySkill_SO.DiceEffectTrigger.OnClash, ally.Speed, enemy.Speed, ally.GetStatusStacks, ally.GetStatusStacks, enemy.GetStatusStacks, enemy.GetStatusStacks, enemy.SelectedSkill);
             int enemyClashOnlyBonus = BattleDicePowerModifierCollectionService.GetActionBonus(
@@ -3507,6 +3526,7 @@ public partial class BattleButton : MonoBehaviour
             yield break;
 
         ally.MarkCurrentRoundSkillUsed();
+        OnInnerPlayerAction(ally, enemy, allyButton);
         int allyDiceCount = ally.DiceCount;
         int firstAttackDiceIndex = BattleSingleAttackPresentationStartService.FindFirstAttackDiceIndex(ally.SelectedSkill, allyDiceCount);
         if (firstAttackDiceIndex == BattleSingleAttackPresentationStartService.NoAttackDice)
@@ -4471,6 +4491,7 @@ public partial class BattleButton : MonoBehaviour
 
     private void ApplyEnemyImmediateTriggeredEffects(BattleEnemyController attacker, BattleAllyController currentTarget, int diceIndex, EnemySkill_SO.DiceEffectTrigger trigger, int dealtDamage)
     {
+        attacker?.Inner?.ResolveEffect(currentTarget, diceIndex, trigger, activeRoundAllies, activeRoundEnemies);
         BattleImmediateEffectDispatcher.Dispatch(
             BattleImmediateEffectPlanService.ResolveEnemy(),
             step =>

@@ -152,7 +152,8 @@ function setupEquipment(tab) {
   $('unit').textContent = unit;
   $('filter-label').textContent = filter;
   $('query').placeholder = search;
-  $('coverage').textContent = `武器、图纸和掉落物于 ${data.date} 从团结资产导出。技能、配方和掉落表使用游戏实际引用。`;
+  $('coverage').textContent = `武器、图纸和掉落物基准快照为 ${data.date}。` +
+    (data.lootRevision ? `${data.lootRevision} 增补内层专属素材和敌群掉落表。` : '');
   $('coverage-note').textContent = tab === 'loot'
     ? '掉落来源记录敌群材料表和特殊战斗结算的素材配置。实际结果受保底和额外奖励影响。'
     : '图纸投放标记对应主图纸池、普通宝藏池和普通商店池。实际抽取受游戏规则影响。';
@@ -328,7 +329,8 @@ function lootDetail(item) {
     relation('blueprints', detail.id, detail.name, '×' + amount)).join('');
   return section('战斗掉落', dropRows || '<p>当前没有关联的战斗素材掉落。</p>') +
     section('用于锻造', formulas || '<p>现有图纸未使用此素材。</p>') +
-    (item.inShop ? section('商店', '<span class="tag">普通商店商品池</span>') : '');
+    (item.excludeFromMerchants ? section('商店', '<span class="tag">内层专属素材 · 所有商店禁售</span>') :
+      item.inShop ? section('商店', '<span class="tag">普通商店商品池</span>') : '');
 }
 
 function placements(item, weapon) {

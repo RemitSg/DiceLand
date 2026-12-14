@@ -86,6 +86,11 @@ try {
     await page.locator('#close').click();
   }
   await reset();
+  for (const region of ['内圈普通', '内圈精英']) {
+    await page.locator(`[data-category="${region}"]`).click();
+    equal(new Set(await ids()), new Set(catalog.enemies.filter(enemy => enemy.placements.includes(region)).map(enemy => enemy.guid)));
+    await reset();
+  }
   await page.locator('[data-category="外圈普通"]').click();
   equal(new Set(await ids()), new Set(catalog.enemies.filter(enemy => enemy.placements.includes('外圈普通')).map(enemy => enemy.guid)));
   await page.locator('#attribute').selectOption('炎');

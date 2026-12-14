@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "GlidingSquirrel"
+  m_EditorClassIdentifier:
+  innerKind: 1
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 46
+  enemyName: "兜风鼯鼠"
+  localizationKey: "enemy.inner.glider"
+  baseHP: 20
+  minSpeed: 4
+  maxSpeed: 7
+  baseSpeedButtonCount: 1
+  enemySprite: {fileID: 21300000, guid: 07ff11bac6bd96139faeb43d18d2fa67, type: 3}
+  stageSprites: []
+  battleStartGrantedAllySkills: []
+  enemyDescription: "林间野生动物。它把松果塞进腮帮子里当配重。飞得太快时，整张脸会被风吹到耳朵后面。"
+  passiveDescriptions:
+  - passiveName: "兜住风"
+    displayColorType: 2
+    description: "「掠食」或「掩护」的攻击骰命中时，下回合改用「俯冲」。两只鼯鼠分别判定，不能连续俯冲。"
+  enemyVisualScale: 0.508
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: 9254f64c1323ac122de3c6ec37df67c9, type: 2}
+  - {fileID: 11400000, guid: c6bc2fd6d7d52bc8f80f30247be6f92f, type: 2}
+  - {fileID: 11400000, guid: b7c4f75671fe720407b02553dcc6c956, type: 2}

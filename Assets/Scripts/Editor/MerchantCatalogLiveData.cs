@@ -263,7 +263,9 @@ public static class MerchantCatalogLiveData
         string path = AssetDatabase.GUIDToAssetPath(guid);
         switch (category)
         {
-            case "loot": return AssetDatabase.LoadAssetAtPath<LootItem_SO>(path);
+            case "loot":
+                var material = AssetDatabase.LoadAssetAtPath<LootItem_SO>(path);
+                return LootItem_SO.CanBeSoldByMerchant(material) ? material : null;
             case "weapon": return AssetDatabase.LoadAssetAtPath<Weapon_SO>(path);
             case "blueprint": return AssetDatabase.LoadAssetAtPath<CraftingBlueprint_SO>(path);
             case "relic": return AssetDatabase.LoadAssetAtPath<RelicTable_SO>(path);

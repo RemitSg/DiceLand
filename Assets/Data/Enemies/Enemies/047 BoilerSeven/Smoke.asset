@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9e46a03f543ee42b520031321210bf, type: 3}
+  m_Name: "Smoke"
+  m_EditorClassIdentifier:
+  skillName: "排烟"
+  localizationKey: "skill.inner.smoke"
+  innerMove: 4
+  mechanicStatusData: {fileID: 0}
+  maxUsesPerEnemyRound: 1
+  description: "炉顶的弯管咳了两声，喷出一团带火星的黑烟。"
+  skillCategory: 0
+  energyCost: 0
+  transformEnemyToStageIndex: -1
+  allowedEnemyStages: 01000000
+  targetPriorityMode: 0
+  targetPriorityStatusData: {fileID: 0}
+  targetPriorityRequiredStacks: 1
+  minPower: 3
+  maxPower: 5
+  diceCount: 1
+  dicePowerRanges:
+  - minPower: 3
+    maxPower: 5
+  diceEffectSettings:
+  - damageEffects: []
+    statusEffects:
+    - trigger: 3
+      targetMode: 0
+      statusData: {fileID: 11400000, guid: f9527c3eb2f8085418c8ae9a04a00b9a, type: 2}
+      stackAmount: 1
+      applyTiming: 0
+      applyAfterRoundStarts: 1
+      applyRepeatCount: 1
+      randomTargetCount: 1
+    - trigger: 0
+      targetMode: 0
+      statusData: {fileID: 11400000, guid: f9527c3eb2f8085418c8ae9a04a00b9a, type: 2}
+      stackAmount: 1
+      applyTiming: 0
+      applyAfterRoundStarts: 1
+      applyRepeatCount: 1
+      randomTargetCount: 1
+    powerModifiers: []
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  diceSkillCategories: 00000000

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f714091cd55ec1458ddd822765cce08, type: 3}
+  m_Name: "048 LivingWarrant"
+  m_EditorClassIdentifier:
+  groupID: 48
+  groupName: "悬赏栏"
+  description: "活通缉令 ×1"
+  enemies:
+  - {fileID: 11400000, guid: 6b818299bceb0cf65ce25dd45ed5e717, type: 2}
+  attributes:
+  - {fileID: 11400000, guid: d1b4ed53851df2549bd58022556ca4be, type: 2}
+  dangerRatingOverride: 0
+  battleMusicOverride: {fileID: 0}
+  lootTables:
+  - {fileID: 11400000, guid: d09d5c5fd47671457409dfc16a90df04, type: 2}

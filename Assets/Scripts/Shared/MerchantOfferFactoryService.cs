@@ -8,7 +8,7 @@ public static class MerchantOfferFactoryService
         out MerchantOfferState offer)
     {
         offer = null;
-        if (goods == null || goods.lootItem == null || rng == null)
+        if (goods == null || !goods.IsValid || rng == null)
             return false;
 
         offer = new MerchantOfferState

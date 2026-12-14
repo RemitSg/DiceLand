@@ -40,7 +40,7 @@ public class MerchantCatalog_SO : ScriptableObject
         [Min(1)] public int maxPrice = 5;
         [Min(1)] public int weight = 1;
 
-        public bool IsValid => lootItem != null;
+        public bool IsValid => LootItem_SO.CanBeSoldByMerchant(lootItem);
     }
 
     [Serializable]
@@ -256,7 +256,7 @@ public class MerchantCatalog_SO : ScriptableObject
             switch (legacy.itemType)
             {
                 case MerchantItemType.Loot:
-                    if (legacy.lootItem != null && !ContainsLootEntry(legacy.lootItem))
+                    if (LootItem_SO.CanBeSoldByMerchant(legacy.lootItem) && !ContainsLootEntry(legacy.lootItem))
                     {
                         lootEntries.Add(new LootGoodsEntry
                         {

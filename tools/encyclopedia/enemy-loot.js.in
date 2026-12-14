@@ -9,7 +9,7 @@ function appendEnemyLoot(enemy) {
   panel.id = 'battle-loot';
   panel.className = 'drawer-section';
   panel.innerHTML = `
-    <div class="section-heading"><h3>掉落物</h3><p>${escape(embeddedLoot.date)} · 游戏资产配置</p></div>
+    <div class="section-heading"><h3>掉落物</h3><p>${escape(embeddedLoot.date)} 基准快照${embeddedLoot.revision ? ' · ' + escape(embeddedLoot.revision) + ' 内层增量' : ''}</p></div>
     <p class="no-record">表中概率是各条目的基础判定。敌群素材在战斗结算时统一抽取，保底与额外奖励会影响实际结果。</p>
     ${withLoot.map(source => `<div class="rule-block">
       <h4>${escape(lootSourceName(source))}</h4>

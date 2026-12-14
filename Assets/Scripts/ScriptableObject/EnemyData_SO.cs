@@ -142,6 +142,8 @@ public class EnemyData_SO : ScriptableObject
         public List<LootTable_SO> settlementLootTables;
     }
 
+    public InnerEnemyKind innerKind;
+    public BattleStatus_SO innerPassiveStatus;
     public int enemyID;
     public string enemyName;
     public string localizationKey;

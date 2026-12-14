@@ -16205,6 +16205,790 @@ MonoBehaviour:
     m_Localized: "Event enemy: White Snake Demon \u00D71"
     m_Metadata:
       m_Items: []
+  - m_Id: 72000000000500
+    m_Localized: "Gliding Squirrel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000501
+    m_Localized: "It stuffs pinecones into its cheeks for ballast. At top speed its face winds up somewhere behind its ears."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000502
+    m_Localized: "Catch the Wind"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000503
+    m_Localized: "An attack die from Forage or Cover that hits makes this squirrel use Dive next round. Each squirrel acts independently. Dive cannot repeat immediately."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000504
+    m_Localized: "Windcatcher Membrane"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000505
+    m_Localized: "Cup it in your palm and you can still feel the last breeze it rode."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000506
+    m_Localized: "Treetop Glide"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000507
+    m_Localized: "Gliding Squirrel \u00D72"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000508
+    m_Localized: "Forage"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000509
+    m_Localized: "The squirrel skims the trunk and tucks in its wings as it passes its prey."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000510
+    m_Localized: "Cover"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000511
+    m_Localized: "A bushy tail sweeps across its companion as it turns and bites the reaching hand."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000512
+    m_Localized: "Dive"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000513
+    m_Localized: "The membrane snaps shut and the squirrel plummets from the canopy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000514
+    m_Localized: "Boiler No. 7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000515
+    m_Localized: "It stole four iron boots from an abandoned factory and walked out dragging a broken pipe. Its brass plate reads \u201CDo not strike.\u201D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000516
+    m_Localized: "Overpressure"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000517
+    m_Localized: "After 4 direct hits from player attack dice in a round, shut down next round with 1 Speed and 1 slot. Once per battle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000518
+    m_Localized: "No. 7 Valve Core"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000519
+    m_Localized: "It screams at the sound of hammering. The factory issued it a pair of earplugs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000520
+    m_Localized: "Factory Shutdown"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000521
+    m_Localized: "Boiler No. 7 \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000522
+    m_Localized: "Smoke Vent"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000523
+    m_Localized: "The bent pipe coughs twice and belches black smoke studded with sparks."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000524
+    m_Localized: "Stoke"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000525
+    m_Localized: "A shovel turns aside a heavy blow and tips coal into the firebox."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000526
+    m_Localized: "Iron Boot"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000527
+    m_Localized: "A glowing boot stamps a smoking footprint into the floor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000528
+    m_Localized: "Open Furnace"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000529
+    m_Localized: "The door flies open. A second wave of heat rolls out behind the first."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000530
+    m_Localized: "Depressurize"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000531
+    m_Localized: "The valve pops out with a shriek. The boiler sags into a cloud of steam."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000532
+    m_Localized: "Living Wanted Poster"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000533
+    m_Localized: "A runaway wanted poster with a hole where the portrait should be. A charcoal pencil peeks out from behind, waiting to draw a mustache."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000534
+    m_Localized: "On the Spot"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000535
+    m_Localized: "If a player wins the clash against the first attack die of Identity Check, sketch that character and give them 1 Temporary Mark next round. Ties and unopposed rolls do not count."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000536
+    m_Localized: "Portrait Charcoal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000537
+    m_Localized: "I wrote an IOU with it last night. My portrait was on the page this morning."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000538
+    m_Localized: "The Bounty Board"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000539
+    m_Localized: "Living Wanted Poster \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000540
+    m_Localized: "Identity Check"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000541
+    m_Localized: "The poster unfurls as a pencil traces the visitor\u2019s jaw."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000542
+    m_Localized: "Collect Bounty"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000543
+    m_Localized: "Charcoal circles the face. Both corners curl toward the same person."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000544
+    m_Localized: "Curled Edge"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000545
+    m_Localized: "One corner catches a hand. The other snaps against its knuckles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000546
+    m_Localized: "Lighthouse Hermit Crab"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000547
+    m_Localized: "The lighthouse moved six miles east overnight. Only at low tide did the keeper spot the eight legs underneath."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000548
+    m_Localized: "Rotating Beacon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000549
+    m_Localized: "The first direct player attack die to hit each round deals 3 less damage, to a minimum of 0, and puts out the light. Extra damage and status damage ignore the light."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000550
+    m_Localized: "Tidal Lens"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000551
+    m_Localized: "Watch a bowl of water through it long enough and the tide goes out twice."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000552
+    m_Localized: "A Moving Coastline"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000553
+    m_Localized: "Lighthouse Hermit Crab \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000554
+    m_Localized: "Sideways Snap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000555
+    m_Localized: "A claw sweeps the shore, then snaps back through the spray."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000556
+    m_Localized: "Ebb Tide"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000557
+    m_Localized: "The retreating wave reveals a pincer closing under the rocks."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000558
+    m_Localized: "Tidal Surge"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000559
+    m_Localized: "A beam crosses the water. Two waves follow the trail of wet footprints."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000560
+    m_Localized: "Sneeze Cap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000561
+    m_Localized: "Three caps share one thread of mycelium. The one on the left gets an itchy nose and the one on the right has already closed its eyes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000562
+    m_Localized: "Achoo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000563
+    m_Localized: "On death, deal 3 damage to each surviving Sneeze Cap. If combat continues, all players gain 1 Poison at the start of the next round, at most once per round for the group."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000564
+    m_Localized: "Sneeze Sac"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000565
+    m_Localized: "It has been breathing in for three days. Stand to one side when you open the bag."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000566
+    m_Localized: "Underground Mushroom Bed"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000567
+    m_Localized: "Sneeze Cap \u00D73"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000568
+    m_Localized: "Spore Dust"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000569
+    m_Localized: "A cap quivers and a fine powder tickles the nose."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000570
+    m_Localized: "Hold Breath"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000571
+    m_Localized: "The cap presses down until a bulge forms between the gills."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000572
+    m_Localized: "Great Sneeze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000573
+    m_Localized: "The last cap flips inside out, blowing its roots clear of the earth."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000574
+    m_Localized: "Local Thunderstorm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000575
+    m_Localized: "A rain cloud just big enough to drench one person. As soon as you lend someone your umbrella, it follows them."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000576
+    m_Localized: "Convection"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000577
+    m_Localized: "The first time each character uses a skill costing at least 3 Energy each round, that character gains 2 Shock. Uses the actual cost after discounts."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000578
+    m_Localized: "Pocket Storm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000579
+    m_Localized: "I spent all day with it in my left pocket. Only my left sock got wet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000580
+    m_Localized: "Three Steps of Rain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000581
+    m_Localized: "Local Thunderstorm \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000582
+    m_Localized: "Rain Shower"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000583
+    m_Localized: "Drops strike the ground and weave a crackling curtain of rain."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000584
+    m_Localized: "Static"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000585
+    m_Localized: "A spark climbs a sleeve, standing every fiber on end."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000586
+    m_Localized: "Rumble"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000587
+    m_Localized: "The cloud flashes. A muffled boom fills the chest."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000588
+    m_Localized: "Lightning Strike"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000589
+    m_Localized: "White light plunges from the cloud along a trail of sparks."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000590
+    m_Localized: "Runaway Heart"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000591
+    m_Localized: "An empty hospital gown lies on the bed. A heart bounces down the stairs trailing a stethoscope, leaving a cardiogram on every step."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000592
+    m_Localized: "Heart Rhythm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000593
+    m_Localized: "After start-of-round effects, odd HP means contraction (Speed 4\u20136) and even HP means relaxation (Speed 1\u20133). The rhythm holds for the round."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000594
+    m_Localized: "Heartstring"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000595
+    m_Localized: "Pluck it once. It supplies the next beat on its own."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000596
+    m_Localized: "Lost and Found at the ER"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000597
+    m_Localized: "Runaway Heart \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000598
+    m_Localized: "Heart Leap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000599
+    m_Localized: "The heart contracts. A second beat strikes the open wound."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000600
+    m_Localized: "Pulse"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000601
+    m_Localized: "It springs toward the drip of blood, stretching its vessels into a guard."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000602
+    m_Localized: "Backflow"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000603
+    m_Localized: "The vessels curl around the atrium and lash outward as blood returns."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000604
+    m_Localized: "Angel Intern"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000605
+    m_Localized: "Her halo holds the first aid instructions. The first line says to treat the worst injury first. The clip covers the second line."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000606
+    m_Localized: "Equal Treatment"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000607
+    m_Localized: "First Aid favors players on a tie, then party order. Skip if everyone is at full HP. Healing a player records a Misdiagnosis for that character through the end of the next round."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000608
+    m_Localized: "Probationary Halo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000609
+    m_Localized: "Tiny print inside reads \u201CPresent this halo upon completion of probation.\u201D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000610
+    m_Localized: "First Shift"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000611
+    m_Localized: "Angel Intern \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000612
+    m_Localized: "Chart Tap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000613
+    m_Localized: "She swings the clipboard and quickly hides behind it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000614
+    m_Localized: "First Aid"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000615
+    m_Localized: "She finishes the dressing before remembering to check the bed number."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000616
+    m_Localized: "Retest"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000617
+    m_Localized: "She turns to the page with the red stamp and repeats the demonstration."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000618
+    m_Localized: "Black King"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000619
+    m_Localized: "The chessboard stands on end. Three black pieces remain. The king stands still, but both pawns already cast crowned shadows."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000620
+    m_Localized: "Checkmate"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000621
+    m_Localized: "Defeat the king to win. The left and right pawns promote to queens at the start of rounds 3 and 4 respectively, retaining HP and statuses."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000622
+    m_Localized: "Broken Black Crown"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000623
+    m_Localized: "A winning game is engraved inside the crown. Someone scratched out the final move."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000624
+    m_Localized: "One Move Away"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000625
+    m_Localized: "Black King \u00D71, Pawn \u00D72"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000626
+    m_Localized: "King\u2019s Step"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000627
+    m_Localized: "The king moves one square and the whole board tilts."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000628
+    m_Localized: "Castling"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000629
+    m_Localized: "The king raises his cape and shelters a wounded piece as it moves."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000630
+    m_Localized: "Lone King"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000631
+    m_Localized: "He takes off his crown and tears up the last rank with his own hands."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000632
+    m_Localized: "Red Corner Champion"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000633
+    m_Localized: "The old boxer wears a scoreboard on his belt. Every successful block draws two claps from the empty seats."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000634
+    m_Localized: "Ringside Score"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000635
+    m_Localized: "In the first two rounds of each three-round bout, a winning attack die scores 1 and a winning defense die scores 2. In round three the leading side gains 1 Temporary Strength. Ties award nothing."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000636
+    m_Localized: "Red Corner Wraps"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000637
+    m_Localized: "Unwind the wraps and ninety-nine scorecards fall out."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000638
+    m_Localized: "The Empty Arena"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000639
+    m_Localized: "Red Corner Champion \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000640
+    m_Localized: "Jab"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000641
+    m_Localized: "A quick second punch slips past the raised arm."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000642
+    m_Localized: "High Guard"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000643
+    m_Localized: "The champion covers his jaw and counters as his opponent draws back."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000644
+    m_Localized: "Hook"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000645
+    m_Localized: "Left and right gloves slip around the guard and hit the same spot."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000646
+    m_Localized: "Heavy Blow"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000647
+    m_Localized: "He leans his weight into the first punch and steps in for a second."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000648
+    m_Localized: "Feint"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000649
+    m_Localized: "A tap of the champion\u2019s foot draws his opponent half a step forward."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000650
+    m_Localized: "Ink Dragon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000651
+    m_Localized: "Two empty circles mark the eyes. The painter lies at the foot of the wall, but the brush still hangs in midair, holding one final drop of ink."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000652
+    m_Localized: "Paper Body"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000653
+    m_Localized: "Direct damage from each player attack die is capped at 2 until the dragon leaves the wall. After Paint the Eye is used, the dragon takes flight next round, retaining HP and statuses."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000654
+    m_Localized: "Dragon Eye Ink"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000655
+    m_Localized: "Enough for one eye. The other is already looking up from the inkstone."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000656
+    m_Localized: "The Final Stroke"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000657
+    m_Localized: "Ink Dragon \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000658
+    m_Localized: "Ink Splash"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000659
+    m_Localized: "A flick of the dragon\u2019s tail overturns the inkstone."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000660
+    m_Localized: "Negative Space"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000661
+    m_Localized: "The brush lifts and a blow lands in the empty space of the painting."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000662
+    m_Localized: "Drifting Scales"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000663
+    m_Localized: "Ink scales slip past an ankle and swim back into the wall."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000664
+    m_Localized: "Cloud Ascent"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000665
+    m_Localized: "The dragon bursts through the clouds, coils to block and strikes back with a claw."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000666
+    m_Localized: "Thunderclap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000667
+    m_Localized: "Its whiskers twitch. Thunder cracks twice in the low clouds."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000668
+    m_Localized: "Paint the Eye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000669
+    m_Localized: "The dragon blinks the moment the brush touches its eye."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000670
+    m_Localized: "Lost Moon"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000671
+    m_Localized: "A small moon hangs three feet off the ground. A crooked flag sticks out of a crater. At dusk pebbles start falling skyward."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000672
+    m_Localized: "Gravity Reversal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000673
+    m_Localized: "On even rounds, each active slot\u2019s Speed becomes the highest Speed plus the lowest Speed minus its original Speed. Targets and action order use the new values."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000674
+    m_Localized: "Inverted Moon Sand"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000675
+    m_Localized: "The bottle is half full. The top half."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000676
+    m_Localized: "Low Eclipse"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000677
+    m_Localized: "Lost Moon \u00D71"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000678
+    m_Localized: "Shattered Stars"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000679
+    m_Localized: "Two rocks break free and fall one after the other."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000680
+    m_Localized: "Orbit"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000681
+    m_Localized: "A stone swings around the moon, blocks a blow and retraces its path."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000682
+    m_Localized: "Gravitational Pull"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000683
+    m_Localized: "The moon tugs at the rubble, slowing itself down."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000684
+    m_Localized: "Moonfall"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000685
+    m_Localized: "The round shadow grows until the whole moon falls from overhead."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000686
+    m_Localized: "Pawn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000687
+    m_Localized: "It pauses at the edge of the board. At last it can choose its own name."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000688
+    m_Localized: "Promotion"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000689
+    m_Localized: "The left pawn promotes on round 3 and the right pawn on round 4. They keep HP and statuses, and fall immediately when the king dies."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000690
+    m_Localized: "Promotion Badge"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000691
+    m_Localized: "Pawn on one face, queen on the other. A moment to flip it over, a lifetime to reach the far rank."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000692
+    m_Localized: "Advance"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000693
+    m_Localized: "One square closer to the far side."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000694
+    m_Localized: "Diagonal Sweep"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000695
+    m_Localized: "The new queen\u2019s shadow cuts across the board and crosses the same square on the way back."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

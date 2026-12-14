@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "LivingWarrant"
+  m_EditorClassIdentifier:
+  innerKind: 3
+  innerPassiveStatus: {fileID: 11400000, guid: a676db03e598850478a3bed23f9109a4, type: 2}
+  enemyID: 48
+  enemyName: "活通缉令"
+  localizationKey: "enemy.inner.warrant"
+  baseHP: 34
+  minSpeed: 2
+  maxSpeed: 5
+  baseSpeedButtonCount: 2
+  enemySprite: {fileID: 21300000, guid: 691db163a4b4789b93108bccb9c4db3e, type: 3}
+  stageSprites: []
+  battleStartGrantedAllySkills: []
+  enemyDescription: "西部悬赏。一张被风吹走的通缉令，画像的位置挖了个洞。一支炭笔从背后探出来，等着给人画胡子。"
+  passiveDescriptions:
+  - passiveName: "当场画像"
+    displayColorType: 2
+    description: "玩家拼赢「验明正身」的第 1 攻击骰时，下回合获得 1 层临时标记，并成为画像中的角色。平局和未拼点均不触发。"
+  enemyVisualScale: 0.594
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: 7305634cca72391979b5f7c2b29f1367, type: 2}
+  - {fileID: 11400000, guid: 10aa94232efca13df7eb731d930d25aa, type: 2}
+  - {fileID: 11400000, guid: a93ad744e2e1c50844f5059fd85af440, type: 2}

@@ -414,6 +414,7 @@ public partial class BattleSkillInfoOverlay : MonoBehaviour
         List<string> effectLines = new List<string>();
         string diceEffectLabel = BuildDiceEffectLabel(skill, diceIndex);
         effectLines.AddRange(BattleWitheredCourtSkillService.Describe(skill, diceIndex));
+        AppendInnerRules(effectLines, skill, diceIndex, diceEffectLabel);
         EnemySkill_SO.DiceEffectSettings effectSettings = skill.GetDiceEffectSettings(diceIndex);
         HashSet<int> mergedStatusEffectIndices = new HashSet<int>();
         HashSet<int> mergedPowerModifierIndices = new HashSet<int>();
@@ -1877,6 +1878,9 @@ public partial class BattleSkillInfoOverlay : MonoBehaviour
 
     private static string BuildTargetPrioritySummary(EnemySkill_SO skill)
     {
+        string special = InnerTargetRule(skill);
+        if (special != null)
+            return "\n" + special;
         if (skill == null || skill.targetPriorityMode == EnemySkill_SO.TargetPriorityMode.None)
             return string.Empty;
 

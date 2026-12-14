@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9e46a03f543ee42b520031321210bf, type: 3}
+  m_Name: "Rumble"
+  m_EditorClassIdentifier:
+  skillName: "闷雷"
+  localizationKey: "skill.inner.rumble"
+  innerMove: 20
+  mechanicStatusData: {fileID: 0}
+  maxUsesPerEnemyRound: 1
+  description: "云底闪了一下，沉闷的雷声在胸口炸开。"
+  skillCategory: 0
+  energyCost: 0
+  transformEnemyToStageIndex: -1
+  allowedEnemyStages: []
+  targetPriorityMode: 0
+  targetPriorityStatusData: {fileID: 0}
+  targetPriorityRequiredStacks: 1
+  minPower: 2
+  maxPower: 6
+  diceCount: 1
+  dicePowerRanges:
+  - minPower: 2
+    maxPower: 6
+  diceEffectSettings:
+  - damageEffects: []
+    statusEffects:
+    - trigger: 0
+      targetMode: 0
+      statusData: {fileID: 11400000, guid: b137dabbfd68440d8ab3ca76492a4240, type: 2}
+      stackAmount: 2
+      applyTiming: 0
+      applyAfterRoundStarts: 1
+      applyRepeatCount: 1
+      randomTargetCount: 1
+    powerModifiers: []
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  diceSkillCategories: 00000000

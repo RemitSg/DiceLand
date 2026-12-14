@@ -121,7 +121,7 @@ public static class SpecialDungeonBoardBuilder
         for (int i = 0; i < entry.merchantOffers.Count; i++)
         {
             SpecialDungeonMerchantOfferEntry offer = entry.merchantOffers[i];
-            if (offer == null)
+            if (offer == null || (offer.itemType == MerchantItemType.Loot && offer.lootItem != null && offer.lootItem.excludeFromMerchants))
                 continue;
 
             tile.merchantOffers.Add(new MerchantOfferState

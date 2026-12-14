@@ -31,6 +31,11 @@ public class LootItem_SO : ScriptableObject
     [Header("Classification")]
     public LootAttribute_SO attribute;
     public LootRarity rarity = LootRarity.Common;
+    [Tooltip("Exclude from all merchant stock, including scripted offers and restored saves.")]
+    public bool excludeFromMerchants;
+
+    public static bool CanBeSoldByMerchant(LootItem_SO item) =>
+        item != null && !item.excludeFromMerchants;
 
     [Header("Presentation")]
     public Sprite icon;

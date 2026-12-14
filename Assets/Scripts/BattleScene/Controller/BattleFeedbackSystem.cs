@@ -18,6 +18,7 @@ public class BattleFeedbackSystem : MonoBehaviour
         public Image flashImage;
         public float fillWidth;
         public TextMeshProUGUI healthValueText;
+        public TextMeshProUGUI mechanicHint;
         public MonoBehaviour owner;
         public Transform worldAnchor;
         public bool isEnemy;
@@ -584,6 +585,7 @@ public class BattleFeedbackSystem : MonoBehaviour
             flashImage = flash,
             fillWidth = backgroundRect.sizeDelta.x,
             healthValueText = healthValueText,
+            mechanicHint = owner is BattleEnemyController enemy && enemy.Inner != null ? CreateMechanicHint(root) : null,
             owner = owner,
             worldAnchor = owner.transform,
             isEnemy = isEnemy,
@@ -622,6 +624,25 @@ public class BattleFeedbackSystem : MonoBehaviour
         text.alignment = TextAlignmentOptions.Center;
         ResourceKeywordText.Attach(text);
         return text;
+    }
+
+    private TextMeshProUGUI CreateMechanicHint(RectTransform parent)
+    {
+        var hint = CreateHealthValueText(parent);
+        hint.name = "MechanicHint";
+        hint.raycastTarget = false;
+        hint.enableWordWrapping = false;
+        hint.enableAutoSizing = true;
+        hint.fontSizeMin = 10f;
+        hint.fontSizeMax = Mathf.Max(14f, healthValueFontSize);
+        hint.color = new Color(1f, 0.9f, 0.65f);
+        hint.outlineWidth = 0.2f;
+        var rect = hint.rectTransform;
+        rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 0f);
+        rect.pivot = new Vector2(0.5f, 1f);
+        rect.sizeDelta = new Vector2(Mathf.Max(145f, parent.sizeDelta.x), 26f);
+        rect.anchoredPosition = new Vector2(0, -2f);
+        return hint;
     }
 
     private RectTransform CreateStatusRoot(RectTransform parent)
@@ -995,6 +1016,9 @@ public class BattleFeedbackSystem : MonoBehaviour
                 ui.root.gameObject.SetActive(false);
                 continue;
             }
+
+            if (ui.mechanicHint != null && ui.owner is BattleEnemyController enemy)
+                ui.mechanicHint.text = enemy.Inner?.Hint() ?? string.Empty;
 
             Vector3 worldPosition = ui.worldAnchor.position + worldOffset;
             Vector3 screenPosition = cam.WorldToScreenPoint(worldPosition);

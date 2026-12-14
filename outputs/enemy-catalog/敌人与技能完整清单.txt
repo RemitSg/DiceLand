@@ -1,5 +1,8 @@
 DiceLand：当前全部敌人和技能明细
 
+2026-12-14 内层增量。新增 8 组普通、4 组精英和 13 种禁售素材。累计 66 个敌人资产、65 个不同名称、186 个关联技能。其余历史记录未全量复核。
+主菜单图鉴按打包依赖重建，收录新敌人与新素材各 13 项。事件 031 已退出随机池，041–043 不在本次打包索引内，资产与离线记录保留。
+
 2026-11-18 战斗补光增量：仅同步 045 白蛇妖在森林中的 1 张普通立绘与 4 张技能姿态的环境补光。目录仍收录 53 个敌人资产与 139 个关联技能。
 
 2026-11-16 事件奖励增量：补记 045 白蛇妖在「林中的求救」遭遇中的胜利奖励，范围仅限 036_A_01「被骗了！」分支。
@@ -19,11 +22,11 @@ DiceLand：当前全部敌人和技能明细
 2026-11-09 事件入口增量复核：031 王储的遗产／王储的复仇已移出随机事件池；041、042 的关联资产保留。
 
 导出时间：2026-10-26T18:45:03.180361+08:00
-敌人配置 53 个，名称去重 52 种，相关技能资产 139 个（历史 50 个资产＋历次增补 3 个）。
+敌人配置 66 个，名称去重 65 种，相关技能资产 186 个（历史 50 个资产＋历次增补 16 个）。
 口径：以当前项目实际资产为准；技能词条由项目现有技能详情生成逻辑导出，展示配置基础值，不包含战斗中临时加成。
 速度槽按运行时至少 1 个的规则显示。阶段技能限制已单列。敌人自身忽略技能能耗，授予玩家的技能保留能耗。
 被动文案与实际配置分别列出，文案不一致时请以配置和运行代码为准。
-53 个配置中，自彼岸的呼唤有两个同名资产（普通命名 / Sleep 命名）；当前除资产名外数据相同。另包含召唤物及遗物生成单位。
+66 个配置中，自彼岸的呼唤有两个同名资产（普通命名 / Sleep 命名）；当前除资产名外数据相同。另包含召唤物及遗物生成单位。
 下列投放标签只表示 EnemyRoster 的直接配置；事件、副本、召唤、遗物生成不要求进入主地图随机池。
 数据备注：025 灰祭司的 enemyID 实际为 30，与血噬蛛重复；耀光骑士已有四个技能且已进入外圈精英池；血骸王储的基础 HP 当前确实为 999。
 已在编辑器确认两处状态引用为 null：雷寰霸主的状态免疫项、绯脉巢母的状态阶段切换项。以下保留原 GUID 并明确标为失效引用，不将被动描述视为已正常生效。
@@ -3219,3 +3222,1147 @@ GUID：f87757d70244431b9a2a19a346816a60
 
 结算补充：
 使用第 1 攻击骰时，对比白蛇妖此次出招的速度槽与目标被选中的速度槽。自身至少快 1 点才固定加 1 威力，平速或更慢时无加成。在拼点、单方面攻击和战斗预览中均按对应速度槽判断。
+
+====================================================================
+046｜兜风鼯鼠（enemyID=46）
+资产：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/GlidingSquirrel.asset
+GUID：4fb49cd5b05910aa69c4a808c3772662
+生命：20，属性（来自所属敌群）：速
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。树梢滑翔（兜风鼯鼠 ×2）。
+形态：阶段 1，速度 4–7，速度槽 1
+所属敌群：树梢滑翔 [兜风鼯鼠 ×2，groupID=46，Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset，GUID 897d434b227ed3be27d569a987b76f34]
+速属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset（GUID 897d434b227ed3be27d569a987b76f34）的 attributes，引用 Assets/Data/Loots/Attributes/Speed_Attribute.asset（GUID 9aa4715be30964e45af4e11e1cc3d447）。
+立绘：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/GlidingSquirrel.png（GUID 07ff11bac6bd96139faeb43d18d2fa67）
+描述：林间野生动物。它把松果塞进腮帮子里当配重。飞得太快时，整张脸会被风吹到耳朵后面。
+英文：Gliding Squirrel — It stuffs pinecones into its cheeks for ballast. At top speed its face winds up somewhere behind its ears.
+
+【特殊被动】
+兜住风（黄色）：「掠食」或「掩护」的攻击骰命中时，下回合改用「俯冲」。两只鼯鼠分别判定，不能连续俯冲。
+
+【实际机制配置】
+两只分别蓄势。「掠食」或「掩护」的攻击骰命中时，张开翼膜，下回合改用「俯冲」。拼赢防御骰本身不算。俯冲结束后收起翼膜，不能连续俯冲。
+未蓄势时左鼠用「掠食」，右鼠用「掩护」。选招时若只剩一只，它在未蓄势时一律改用「掠食」。
+俯冲只在下一回合替代原招，整组结算一次掉落。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/046 GlidingSquirrel_LootTable.asset（GUID 77187e6b67d02cb18f73a4ccb6ba1641）。稀有「藏风翼膜」（lootID 28，Assets/Data/Loots/LootItems/028 藏风翼膜/藏风翼膜.asset，GUID 6af15cc9078874b79c9ffa438c51b674）。
+
+【技能详细】
+
+1. 掠食（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Forage.asset（GUID 9254f64c1323ac122de3c6ec37df67c9）
+英文：Forage — The squirrel skims the trunk and tucks in its wings as it passes its prey.
+掠食
+技能：掠食
+能耗：0
+骰子数：2
+第 1 攻击骰：2 ~ 6
+第 2 防御骰：2 ~ 4
+目标偏好：优先攻击速度最低的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使该技能的下一个骰子威力 +1
+
+描述：
+鼯鼠贴着树干滑下，掠过猎物时顺势收起翼膜。
+
+2. 掩护（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Cover.asset（GUID c6bc2fd6d7d52bc8f80f30247be6f92f）
+英文：Cover — A bushy tail sweeps across its companion as it turns and bites the reaching hand.
+掩护
+技能：掩护
+能耗：0
+骰子数：2
+第 1 防御骰：3 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使该技能的下一个骰子威力 +1
+
+描述：
+鼯鼠把尾巴往同伴身前一横，转身咬向来袭的手。
+
+3. 俯冲（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Dive.asset（GUID b7c4f75671fe720407b02553dcc6c956）
+英文：Dive — The membrane snaps shut and the squirrel plummets from the canopy.
+俯冲
+技能：俯冲
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用该技能时 ] 若 自身速度 高出 目标单位速度 2 点（含） ，则 威力 +1
+第 2 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+
+描述：
+鼓起的翼膜猛地一收，鼯鼠从树梢直扑而下。
+
+====================================================================
+047｜七号锅炉（enemyID=47）
+资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/BoilerSeven.asset
+GUID：6737af8962c41f00187221dea469048f
+生命：38，属性（来自所属敌群）：炎
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。停工事故（七号锅炉 ×1）。
+形态：运转，速度 1–4，速度槽 3
+形态：停机，速度 1，速度槽 1
+所属敌群：停工事故 [七号锅炉 ×1，groupID=47，Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset，GUID 8670d3717689059f3f83f57ffa077de0]
+炎属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset（GUID 8670d3717689059f3f83f57ffa077de0）的 attributes，引用 Assets/Data/Loots/Attributes/Flame_Attribute.asset（GUID c85c62eb0dfa0e84ca95b032b4718a50）。
+立绘：Assets/Data/Enemies/Enemies/047 BoilerSeven/BoilerSeven.png（GUID 3d4a1741a669699ef4c592326bb847df）
+描述：蒸汽工业。它从废厂里拆下四只铁靴，拖着一段断管走了出来。出厂铭牌上写着「禁止敲打」。
+英文：Boiler No. 7 — It stole four iron boots from an abandoned factory and walked out dragging a broken pipe. Its brass plate reads “Do not strike.”
+
+【特殊被动】
+超压（黄色）：同一回合内被玩家的攻击骰直接命中 4 次，下回合停机，速度固定为 1，仅保留 1 个速度槽。每场战斗最多触发 1 次。
+
+【实际机制配置】
+每回合开始，压力归零。每被玩家直接命中一颗骰，表针走一格。同回合到第 4 格时锁定下回合停机，本回合已排好的行动照常结算。停机时速度固定 1，仅 1 槽，不能积压。每战最多停机一次，之后压力表碎裂。
+正常运行时每回合用「排烟、上煤」。第三槽第 3、6、9……回合用「开炉」，其余回合用「铁靴」。停机轮只用「泄压」，错过的开炉和上煤加成不顺延。
+停机前当回合的剩余骰子继续结算。直接伤害被抵消时仍计压力，追加伤害与状态伤害不计。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/047 BoilerSeven_LootTable.asset（GUID 1f57e571348c0e83df799bac25d4f1c0）。稀有「七号阀芯」（lootID 29，Assets/Data/Loots/LootItems/029 七号阀芯/七号阀芯.asset，GUID 9a495848b655df4b5f814bea4e946dd2）。
+
+【技能详细】
+
+1. 排烟（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Smoke.asset（GUID 39688696c767150998db72c162aaf458）
+英文：Smoke Vent — The bent pipe coughs twice and belches black smoke studded with sparks.
+排烟
+技能：排烟
+能耗：0
+骰子数：1
+第 1 攻击骰：3 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用时 ] 使 当前目标 获得 1 层 燃烧
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 燃烧
+
+描述：
+炉顶的弯管咳了两声，喷出一团带火星的黑烟。
+
+2. 上煤（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Stoke.asset（GUID 3969076f6d693c72e8dc33e3d64499dd）
+英文：Stoke — A shovel turns aside a heavy blow and tips coal into the firebox.
+上煤
+技能：上煤
+能耗：0
+骰子数：1
+第 1 防御骰：3 ~ 6
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 下 1 个回合「铁靴」或「开炉」的第 1 攻击骰威力 +1
+
+描述：
+铁铲架开来袭的重击，把满满一铲煤送进炉膛。
+
+3. 铁靴（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Boot.asset（GUID 3350b67bdad69a32b96e9bddcbe088bd）
+英文：Iron Boot — A glowing boot stamps a smoking footprint into the floor.
+铁靴
+技能：铁靴
+能耗：0
+骰子数：1
+第 1 攻击骰：4 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 若 目标拥有至少 1 层 燃烧 ，则 对目标额外造成 1 点伤害
+
+描述：
+烧红的铁靴踩下，地上多了一枚冒烟的脚印。
+
+4. 开炉（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Furnace.asset（GUID c444898ff48c9dd1442e6c3e7a5b618b）
+英文：Open Furnace — The door flies open. A second wave of heat rolls out behind the first.
+开炉
+技能：开炉
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 燃烧
+第 2 攻击骰词条：[ 命中时 ] 若 目标拥有至少 2 层 燃烧 ，则 对目标额外造成 2 点伤害
+
+描述：
+炉门轰然弹开，第二股热浪紧跟着卷了出来。
+
+5. 泄压（普通技能池，按内层回合规则选招，阶段 2）
+资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Vent.asset（GUID c79e7d6012acc18eaac089f5a49e1ece）
+英文：Depressurize — The valve pops out with a shriek. The boiler sags into a cloud of steam.
+泄压
+技能：泄压
+能耗：0
+骰子数：1
+第 1 防御骰：1 ~ 2
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 使用时 ] 对 自己 造成 3 点伤害
+
+描述：
+安全阀尖啸着弹出，锅炉在白汽里慢慢瘪了下去。
+
+====================================================================
+048｜活通缉令（enemyID=48）
+资产：Assets/Data/Enemies/Enemies/048 LivingWarrant/LivingWarrant.asset
+GUID：6b818299bceb0cf65ce25dd45ed5e717
+生命：34，属性（来自所属敌群）：暗
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。悬赏栏（活通缉令 ×1）。
+形态：阶段 1，速度 2–5，速度槽 2
+所属敌群：悬赏栏 [活通缉令 ×1，groupID=48，Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset，GUID dba3f024daa8953415ea4f8fcbca7c7b]
+暗属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset（GUID dba3f024daa8953415ea4f8fcbca7c7b）的 attributes，引用 Assets/Data/Loots/Attributes/Dark_Attribute.asset（GUID d1b4ed53851df2549bd58022556ca4be）。
+立绘：Assets/Data/Enemies/Enemies/048 LivingWarrant/LivingWarrant.png（GUID 691db163a4b4789b93108bccb9c4db3e）
+描述：西部悬赏。一张被风吹走的通缉令，画像的位置挖了个洞。一支炭笔从背后探出来，等着给人画胡子。
+英文：Living Wanted Poster — A runaway wanted poster with a hole where the portrait should be. A charcoal pencil peeks out from behind, waiting to draw a mustache.
+
+【特殊被动】
+当场画像（黄色）：玩家拼赢「验明正身」的第 1 攻击骰时，下回合获得 1 层临时标记，并成为画像中的角色。平局和未拼点均不触发。
+
+【实际机制配置】
+「验明正身」仅检查第一骰。玩家拼点获胜时，胜者下回合获得 1 层临时标记，画像锁定该角色一回合。平局、未拼点或玩家败北均留白。画像在偶数回合结束时擦除。
+每回合用「卷边」，另一槽奇数回合用「验明正身」，偶数回合用「领赏」。
+领赏的威力与追伤均以接管后的实际目标及其临时标记为准。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/048 LivingWarrant_LootTable.asset（GUID d09d5c5fd47671457409dfc16a90df04）。稀有「认脸炭笔」（lootID 30，Assets/Data/Loots/LootItems/030 认脸炭笔/认脸炭笔.asset，GUID 4d7f10290032dde4da0b7f0a58c3c8a6）。
+
+【技能详细】
+
+1. 验明正身（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/048 LivingWarrant/Identify.asset（GUID 7305634cca72391979b5f7c2b29f1367）
+英文：Identity Check — The poster unfurls as a pencil traces the visitor’s jaw.
+验明正身
+技能：验明正身
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 防御骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+
+描述：
+通缉令迎面展开，背后的炭笔沿着来人的下颌走了一圈。
+
+2. 领赏（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/048 LivingWarrant/Collect.asset（GUID 10aa94232efca13df7eb731d930d25aa）
+英文：Collect Bounty — Charcoal circles the face. Both corners curl toward the same person.
+领赏
+技能：领赏
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 攻击骰：1 ~ 5
+目标偏好：优先攻击画像中的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用该技能时 ] 若 当前目标为画像中的角色且拥有 临时标记 ，则 威力 +2
+第 2 攻击骰词条：[ 命中时 ] 若 当前目标为画像中的角色且拥有 临时标记 ，则 对目标额外造成 2 点伤害
+
+描述：
+炭笔圈住画像上的脸，两边的纸角向同一个人卷去。
+
+3. 卷边（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/048 LivingWarrant/Curl.asset（GUID a93ad744e2e1c50844f5059fd85af440）
+英文：Curled Edge — One corner catches a hand. The other snaps against its knuckles.
+卷边
+技能：卷边
+能耗：0
+骰子数：2
+第 1 防御骰：2 ~ 6
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使该技能的下一个骰子威力范围最小值 +2
+
+描述：
+纸角卷住伸来的手，另一边啪地弹上手背。
+
+====================================================================
+049｜灯塔寄居蟹（enemyID=49）
+资产：Assets/Data/Enemies/Enemies/049 LighthouseCrab/LighthouseCrab.asset
+GUID：b29be6ea5d17e41f9b112c87bdcd2da0
+生命：36，属性（来自所属敌群）：水
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。会走的海岸线（灯塔寄居蟹 ×1）。
+形态：阶段 1，速度 1–3，速度槽 2
+所属敌群：会走的海岸线 [灯塔寄居蟹 ×1，groupID=49，Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset，GUID 8697b526649913ea9a5b44b5252bf005]
+水属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset（GUID 8697b526649913ea9a5b44b5252bf005）的 attributes，引用 Assets/Data/Loots/Attributes/Water_Attribute.asset（GUID 10b5292773e80184294cee26c42baca4）。
+立绘：Assets/Data/Enemies/Enemies/049 LighthouseCrab/LighthouseCrab.png（GUID 2daba0b78c5181fee3b99e42e0034943）
+描述：海岸奇观。礁石上的灯塔一夜之间向东挪了六里。守塔人直到退潮，才发现地基下露出八条腿。
+英文：Lighthouse Hermit Crab — The lighthouse moved six miles east overnight. Only at low tide did the keeper spot the eight legs underneath.
+
+【特殊被动】
+转灯（黄色）：每回合首次被玩家攻击骰直接命中时，该次伤害减少 3 点，最低为 0，随后熄灯。状态伤害和追加伤害不受影响。
+
+【实际机制配置】
+每回合开始点亮塔灯。本回合玩家第一颗直接命中寄居蟹的攻击骰伤害减 3，最低为 0，随即熄灯。落空、持续伤害和追加伤害不熄灯，也不受塔灯减伤。
+每回合用「横钳」。另一槽塔灯上回合被打灭则用「退潮」，否则用「潮涌」。首回合固定「退潮」。
+退潮两颗防御骰共用一次反击。水蚀的主动结算走状态关联规则，不清空层数。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/049 LighthouseCrab_LootTable.asset（GUID ee75877d1fcfe3c77b87ab8291570b7a）。稀有「引潮透镜」（lootID 31，Assets/Data/Loots/LootItems/031 引潮透镜/引潮透镜.asset，GUID 2155630d7306925357d0f9c14bc80a12）。
+
+【技能详细】
+
+1. 横钳（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/049 LighthouseCrab/Pincer.asset（GUID fcc02ede052deeffa9c0882354965fe9）
+英文：Sideways Snap — A claw sweeps the shore, then snaps back through the spray.
+横钳
+技能：横钳
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用时 ] 使 当前目标 获得 1 层 水蚀
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 水蚀
+第 2 攻击骰词条：[ 命中时 ] 结算目标的 水蚀 状态
+
+描述：
+巨钳扫过滩涂，裹着海水从另一侧钳了回来。
+
+2. 退潮（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/049 LighthouseCrab/Ebb.asset（GUID 10474ddedb44ff6474afdc959028c69b）
+英文：Ebb Tide — The retreating wave reveals a pincer closing under the rocks.
+退潮
+技能：退潮
+能耗：0
+骰子数：2
+第 1 防御骰：3 ~ 6
+第 2 防御骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 若 本次「退潮」尚未触发反击 ，则 对 当前目标 造成 1 点伤害，目标每拥有 1 层 水蚀 ，伤害 +1，最多造成 3 点伤害
+第 2 防御骰词条：[ 拼点胜利时 ] 若 本次「退潮」尚未触发反击 ，则 对 当前目标 造成 1 点伤害，目标每拥有 1 层 水蚀 ，伤害 +1，最多造成 3 点伤害
+
+描述：
+浪头退去，藏在礁石底下的蟹钳正好扣住来犯者。
+
+3. 潮涌（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/049 LighthouseCrab/Surge.asset（GUID b54604f55f9b63599865b8991e3dcb67）
+英文：Tidal Surge — A beam crosses the water. Two waves follow the trail of wet footprints.
+潮涌
+技能：潮涌
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：2 ~ 4
+目标偏好：优先攻击水蚀层数最高的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 结算目标的 水蚀 状态
+第 2 攻击骰词条：[ 命中时 ] 若 目标拥有至少 2 层 水蚀 ，则 对目标额外造成 2 点伤害
+
+描述：
+灯光扫过海面，两道浪头沿着湿漉漉的脚印追了上来。
+
+====================================================================
+050｜喷嚏菇（enemyID=50）
+资产：Assets/Data/Enemies/Enemies/050 SneezeCap/SneezeCap.asset
+GUID：1411dbc5bcec7dd89b69ceece10f398d
+生命：13，属性（来自所属敌群）：毒
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。地下菌床（喷嚏菇 ×3）。
+形态：阶段 1，速度 1–3，速度槽 1
+所属敌群：地下菌床 [喷嚏菇 ×3，groupID=50，Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset，GUID 624128de66e810f98973577619177a8d]
+毒属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset（GUID 624128de66e810f98973577619177a8d）的 attributes，引用 Assets/Data/Loots/Attributes/Poison_Attribute.asset（GUID d4ed7fcdaf0e4f7fa153118a4219a68f）。
+立绘：Assets/Data/Enemies/Enemies/050 SneezeCap/SneezeCap.png（GUID 688d7701cf6d1cd2792ad50dacb68625）
+描述：地下菌群。三顶菌伞共用一条菌丝。左边那只鼻子痒，右边那只已经把眼睛闭上了。
+英文：Sneeze Cap — Three caps share one thread of mycelium. The one on the left gets an itchy nose and the one on the right has already closed its eyes.
+
+【特殊被动】
+阿嚏！（黄色）：死亡时对其余存活的喷嚏菇各造成 3 点伤害。若战斗继续，下回合开始时使所有玩家角色获得 1 层中毒，中毒效果每回合最多触发 1 次。
+
+【实际机制配置】
+每只菇死亡时，给其他存活喷嚏菇各造成 3 点伤害，每只仅触发一次。连锁击杀照常触发。若本回合有菇死亡且战斗继续，下回合开始时给每名存活玩家 1 层中毒。这个中毒效果全组每回合至多一次。
+至少两只存活时，从左侧开始，每回合按左、中、右的顺序轮换一只用「憋气」，死位向后跳过，其余用「喷粉」。选招时只剩一只则改用「大喷嚏」。回合中途减员不换招。
+多个喷嚏菇在同回合阵亡时共用一次中毒。轮换按战斗阵位跳过死位。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/050 SneezeCap_LootTable.asset（GUID 0ec70488cda49cc76879135718dea1c4）。稀有「喷嚏孢囊」（lootID 32，Assets/Data/Loots/LootItems/032 喷嚏孢囊/喷嚏孢囊.asset，GUID 9d77069df6e9e497e290bb1eba0d909f）。
+
+【技能详细】
+
+1. 喷粉（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/050 SneezeCap/Spores.asset（GUID 98087d117c4040961dbeddb47444f10b）
+英文：Spore Dust — A cap quivers and a fine powder tickles the nose.
+喷粉
+技能：喷粉
+能耗：0
+骰子数：1
+第 1 攻击骰：2 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 中毒
+第 1 攻击骰词条：[ 单方面攻击时 ] 威力 +1
+
+描述：
+菌伞轻轻一抖，细粉就钻进了鼻子。
+
+2. 憋气（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/050 SneezeCap/Hold.asset（GUID 71b88e95def185f73f56cf04b27120eb）
+英文：Hold Breath — The cap presses down until a bulge forms between the gills.
+憋气
+技能：憋气
+能耗：0
+骰子数：2
+第 1 防御骰：3 ~ 6
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+第 1 防御骰词条：[ 拼点胜利时 ] 使该技能的下一个骰子威力 +1
+第 2 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 中毒
+
+描述：
+喷嚏菇把菌伞压得很低，伞褶里渐渐鼓起一个大包。
+
+3. 大喷嚏（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/050 SneezeCap/Sneeze.asset（GUID 9c92e826cd41d048a86c1a959ef5e50b）
+英文：Great Sneeze — The last cap flips inside out, blowing its roots clear of the earth.
+大喷嚏
+技能：大喷嚏
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有 中毒 ，则 威力 +1
+第 2 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 2 层 中毒
+
+描述：
+最后一顶菌伞猛地翻了过来，连菌丝都被喷出了土。
+
+====================================================================
+051｜局部雷雨（enemyID=51）
+资产：Assets/Data/Enemies/Enemies/051 LocalStorm/LocalStorm.asset
+GUID：8c12632144506a181ca824d71c525750
+生命：32，属性（来自所属敌群）：电
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。方圆三步（局部雷雨 ×1）。
+形态：阶段 1，速度 3–5，速度槽 3
+所属敌群：方圆三步 [局部雷雨 ×1，groupID=51，Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset，GUID 41e7cb2ab03f1b53c1b211c153a32818]
+电属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset（GUID 41e7cb2ab03f1b53c1b211c153a32818）的 attributes，引用 Assets/Data/Loots/Attributes/Electricity_Attribute.asset（GUID a742c086ed6eff94596369d54c93b633）。
+立绘：Assets/Data/Enemies/Enemies/051 LocalStorm/LocalStorm.png（GUID aff7b83441765045b0fe0f1ac8d66861）
+描述：异常天气。一朵小到只够淋湿一个人的乌云。你刚把伞借给队友，它就飘到了队友头上。
+英文：Local Thunderstorm — A rain cloud just big enough to drench one person. As soon as you lend someone your umbrella, it follows them.
+
+【特殊被动】
+强对流（黄色）：每名玩家角色每回合首次使用实际消耗至少 3 点能量的技能时，获得 2 层电流。按折扣后的实际消耗判定。
+
+【实际机制配置】
+每名玩家角色每回合第一次实际消耗至少 3 点能量发动单个技能时，该角色获得 2 层电流。按折扣后的实付值计算。仅选中、撤线或行动取消都不计。电流在技能开始结算时施加，不改变本回合已排好的连线。
+每回合使用「阵雨、静电」。第三槽在选招时若没有玩家带电，用「闷雷」，否则用「落雷」。选定后不因本回合新增或清除的电流换招。
+技能实付按结算前已连接速度槽的预扣记录读取，实际发动时才给电流。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/051 LocalStorm_LootTable.asset（GUID 3f0e12b97a1f98e3d77f10adaf664d9d）。稀有「掌心雷云」（lootID 33，Assets/Data/Loots/LootItems/033 掌心雷云/掌心雷云.asset，GUID 95136fd6da0a86472d650d381ce8f1c4）。
+
+【技能详细】
+
+1. 阵雨（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/051 LocalStorm/Shower.asset（GUID 4e4302a8dd596fe2105fcb192384066c）
+英文：Rain Shower — Drops strike the ground and weave a crackling curtain of rain.
+阵雨
+技能：阵雨
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 防御骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+第 2 防御骰词条：[ 拼点胜利时 ] 使 当前目标 获得 1 层 电流
+
+描述：
+雨点先砸向脚面，又在身前织成一道带电的雨帘。
+
+2. 静电（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/051 LocalStorm/StaticCharge.asset（GUID 3e26bd209637ca17bf1e9fd0c8623c30）
+英文：Static — A spark climbs a sleeve, standing every fiber on end.
+静电
+技能：静电
+能耗：0
+骰子数：1
+第 1 攻击骰：3 ~ 4
+目标偏好：优先攻击电流层数最低的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用时 ] 使 当前目标 获得 1 层 电流
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 电流
+
+描述：
+一缕细电攀上衣角，袖口的绒毛一根根竖了起来。
+
+3. 闷雷（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/051 LocalStorm/Rumble.asset（GUID 59b15f79900fe8a1abf4b2284c32012f）
+英文：Rumble — The cloud flashes. A muffled boom fills the chest.
+闷雷
+技能：闷雷
+能耗：0
+骰子数：1
+第 1 攻击骰：2 ~ 6
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 电流
+
+描述：
+云底闪了一下，沉闷的雷声在胸口炸开。
+
+4. 落雷（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/051 LocalStorm/Lightning.asset（GUID efaf4f09013e1329c56aa50fa9dd243a）
+英文：Lightning Strike — White light plunges from the cloud along a trail of sparks.
+落雷
+技能：落雷
+能耗：0
+骰子数：1
+第 1 攻击骰：4 ~ 6
+目标偏好：优先攻击电流层数最高的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 对 当前目标 引发 1 重 电流 爆发，造成 1 x 层数 的额外伤害（最多 4 点），并清空 电流
+
+描述：
+积在云底的白光骤然下坠，沿着电火花劈向地面。
+
+====================================================================
+052｜出逃心脏（enemyID=52）
+资产：Assets/Data/Enemies/Enemies/052 RunawayHeart/RunawayHeart.asset
+GUID：f517f92c92a43f29b831aefc714ac2df
+生命：35，属性（来自所属敌群）：血
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。急诊室失物（出逃心脏 ×1）。
+形态：收缩，速度 4–6，速度槽 2
+形态：舒张，速度 1–3，速度槽 2
+所属敌群：急诊室失物 [出逃心脏 ×1，groupID=52，Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset，GUID 0c83add380eddffb38caf55534e76b91]
+血属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset（GUID 0c83add380eddffb38caf55534e76b91）的 attributes，引用 Assets/Data/Loots/Attributes/Blood_Attribute.asset（GUID 7410f76d819bb1845b5681798475b133）。
+立绘：Assets/Data/Enemies/Enemies/052 RunawayHeart/RunawayHeart.png（GUID 074a04ca724cce775b72ca6e7e998c26）
+描述：怪诞医学。病床空了，病号服还在。一颗心脏拖着听诊器蹦下楼梯，每跳一步，地上就多一道心电图。
+英文：Runaway Heart — An empty hospital gown lies on the bed. A heart bounces down the stairs trailing a stethoscope, leaving a cardiogram on every step.
+
+【特殊被动】
+心律（黄色）：回合开始时结算持续状态后，若剩余生命为奇数，进入收缩，速度 4 ~ 6。若为偶数，进入舒张，速度 1 ~ 3。
+
+【实际机制配置】
+每回合开始，先结算持续状态，再读取剩余生命。奇数为收缩，速度 4–6。偶数为舒张，速度 1–3。选定后保持整回合。血条旁预告按当前生命推算的下一拍，持续伤害仍可能改变结果。
+收缩时用「猛跳」和「搏动」，舒张时用「回流」和「搏动」。不按固定轮次切换。
+血条旁预告按当前生命奇偶更新，回合开始以持续状态结算后的生命为准。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/052 RunawayHeart_LootTable.asset（GUID 66670db597078de5429effe83ddce37d）。稀有「余搏心弦」（lootID 34，Assets/Data/Loots/LootItems/034 余搏心弦/余搏心弦.asset，GUID 83e4f8719c3349da16bef49182a889bd）。
+
+【技能详细】
+
+1. 猛跳（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/052 RunawayHeart/Leap.asset（GUID f74c579a5430afda21cb8706bad89afb）
+英文：Heart Leap — The heart contracts. A second beat strikes the open wound.
+猛跳
+技能：猛跳
+能耗：0
+骰子数：2
+第 1 攻击骰：2 ~ 6
+第 2 攻击骰：1 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 流血
+第 2 攻击骰词条：若 目标拥有 流血 ，则 威力范围最小值 +2
+
+描述：
+心脏猛地一缩，第二声心跳撞在尚未合拢的伤口上。
+
+2. 搏动（普通技能池，按内层回合规则选招，阶段 1 / 2）
+资产：Assets/Data/Enemies/Enemies/052 RunawayHeart/Pulse.asset（GUID ea1cbdf7f04671f0107b69e871288029）
+英文：Pulse — It springs toward the drip of blood, stretching its vessels into a guard.
+搏动
+技能：搏动
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 4
+第 2 防御骰：2 ~ 5
+目标偏好：优先攻击流血层数最高的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有 流血 ，则 威力 +1
+第 2 防御骰词条：[ 拼点胜利时 ] 使 当前目标 获得 1 层 流血
+
+描述：
+心脏循着滴血声弹起，绷紧的血管挡住了迎面的攻击。
+
+3. 回流（普通技能池，按内层回合规则选招，阶段 2）
+资产：Assets/Data/Enemies/Enemies/052 RunawayHeart/Reflow.asset（GUID e58aa0ddcac9bc8cda604d50debe80e9）
+英文：Backflow — The vessels curl around the atrium and lash outward as blood returns.
+回流
+技能：回流
+能耗：0
+骰子数：2
+第 1 防御骰：3 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使 自己 恢复 3 点生命
+第 2 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 流血
+
+描述：
+血管收拢护住心房，又趁着血液回流向外抽去。
+
+====================================================================
+053｜实习天使（enemyID=53）
+资产：Assets/Data/Enemies/Enemies/053 TraineeAngel/TraineeAngel.asset
+GUID：ca2e79f617fda2db2c283154803d25c5
+生命：34，属性（来自所属敌群）：光
+投放：内层普通，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，standardGroups。第一次值班（实习天使 ×1）。
+形态：阶段 1，速度 2–5，速度槽 2
+所属敌群：第一次值班 [实习天使 ×1，groupID=53，Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset，GUID 066ba32844b48e1782a8c40041e73500]
+光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset（GUID 066ba32844b48e1782a8c40041e73500）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
+立绘：Assets/Data/Enemies/Enemies/053 TraineeAngel/TraineeAngel.png（GUID 7c60ac7229bf484f081172c55e15e0f6）
+描述：天堂职场喜剧。她把急救流程夹在光环上。第一行写着「优先处理伤势最重者」。第二行被夹子挡住了。
+英文：Angel Intern — Her halo holds the first aid instructions. The first line says to treat the worst injury first. The clip covers the second line.
+
+【特殊被动】
+一视同仁（黄色）：救护时生命比例相同则优先治疗玩家，再按队伍顺序选择。全部满血时跳过治疗。若玩家实际恢复生命，记录该角色并获得「误诊」章，持续至下回合结束。
+
+【实际机制配置】
+「紧急救护」第一骰使用时，给双方存活单位中生命比例最低者恢复 4 点生命。同率优先玩家，再按队伍顺序。全部满血时跳过。若玩家实际恢复了生命，记录受治疗者并盖上「误诊」章，下一回合强化补考。误诊只保留到下一回合结束，无法叠加。
+每回合用「敲病历板」。第 1、3、5……回合再用「紧急救护」，第 2、4、6……回合再用「补考」。
+治疗目标不受连线限制。补考第一骰只检查误诊记录，第二骰须命中记录中的患者。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/053 TraineeAngel_LootTable.asset（GUID f9fdc07a37e5d0d6e2d389a2187718bc）。稀有「试用期光环」（lootID 35，Assets/Data/Loots/LootItems/035 试用期光环/试用期光环.asset，GUID e9e5a972ef97d29c96ccf408314b8641）。
+
+【技能详细】
+
+1. 敲病历板（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/053 TraineeAngel/Chart.asset（GUID be29d5da8ed4d74283cd18b2a26b1c16）
+英文：Chart Tap — She swings the clipboard and quickly hides behind it.
+敲病历板
+技能：敲病历板
+能耗：0
+骰子数：2
+第 1 攻击骰：2 ~ 5
+第 2 防御骰：3 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+第 2 防御骰词条：[ 拼点胜利时 ] 使 自己 获得 2 层 护盾
+
+描述：
+天使抡起病历板敲了下去，又赶紧把它挡在脸前。
+
+2. 紧急救护（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/053 TraineeAngel/Rescue.asset（GUID a48229e68e8ad295639a122135234a5d）
+英文：First Aid — She finishes the dressing before remembering to check the bed number.
+紧急救护
+技能：紧急救护
+能耗：0
+骰子数：2
+第 1 防御骰：3 ~ 5
+第 2 攻击骰：1 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 使用时 ] 使 全场生命比例最低的存活单位 恢复 4 点生命
+第 1 防御骰词条：[ 拼点胜利时 ] 使该技能的下一个骰子威力范围最小值 +2
+
+描述：
+她匆匆包扎好伤口，这才想起要核对床号。
+
+3. 补考（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/053 TraineeAngel/Retest.asset（GUID fd8d9e135cbe0c9859706f0c98712770）
+英文：Retest — She turns to the page with the red stamp and repeats the demonstration.
+补考
+技能：补考
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：2 ~ 4
+目标偏好：优先攻击「误诊」章记录的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用该技能时 ] 若 自身拥有「误诊」章 ，则 威力 +1
+第 2 攻击骰词条：[ 命中时 ] 若 当前目标为「误诊」章记录的角色 ，则 对目标额外造成 2 点伤害
+
+描述：
+天使翻到盖着红章的那一页，重新演示了一遍急救动作。
+
+====================================================================
+054｜残局黑王（enemyID=54）
+资产：Assets/Data/Enemies/Enemies/054 EndgameKing/EndgameKing.asset
+GUID：13ac074123e50bbdc2e67442154e6ada
+生命：32，属性（来自所属敌群）：无
+投放：内层精英，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，eliteGroups。一步之遥（残局黑王 ×1、棋兵 ×2）。
+形态：阶段 1，速度 2–5，速度槽 2
+所属敌群：一步之遥 [残局黑王 ×1、棋兵 ×2，groupID=54，Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset，GUID b621a6947eb5c8912241bf56db043592]
+无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
+立绘：Assets/Data/Enemies/Enemies/054 EndgameKing/EndgameKing.png（GUID a5ef62a6c1b52948aa4d2a88724e8186）
+描述：国际象棋。只剩三枚黑棋的棋盘立了起来。国王站在原地，两个小兵的影子已经戴上了王冠。
+英文：Black King — The chessboard stands on end. Three black pieces remain. The king stands still, but both pawns already cast crowned shadows.
+
+【特殊被动】
+将死（黄色）：黑王死亡时战斗胜利。左、右棋兵分别于第 3、4 回合开始时升变为后，保留当前生命和状态。
+
+【实际机制配置】
+黑王死亡时，两枚棋兵无论形态都立刻倒下，战斗胜利，不额外结算击杀。棋兵素材按组发放一次。棋兵各有 10 生命、速度 1–3、1 槽。左兵第 3 回合开始、右兵第 4 回合开始时，若仍存活则升变为后。升变后速度 4–6，仍为 1 槽，继承当前生命和状态，不回血。棋盘上的格子显示倒计时。
+黑王每回合用「王步」。选招时若仍有棋兵或后，另一槽用「易位」，否则用「孤王」。每枚棋兵升变前只用「进一格」，升变后只用「斜贯」。
+王与兵为同一敌群的开场成员，非召唤。升变不新增敌人，随王倒下的棋子不重复触发击杀。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/054 EndgameKing_LootTable.asset（GUID 773e767bf49eb4c66a9cbac9608c765f）。史诗「黑王残冠」（lootID 36，Assets/Data/Loots/LootItems/036 黑王残冠/黑王残冠.asset，GUID d53067d7a53f0f594cae3d82be770ac5）。稀有「升变徽记」（lootID 40，Assets/Data/Loots/LootItems/040 升变徽记/升变徽记.asset，GUID f7bc08f325efe4c131d37630a6992a38）。
+
+【技能详细】
+
+1. 王步（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/054 EndgameKing/Step.asset（GUID c16c3341e11b825422e2a3219bd3e9a6）
+英文：King’s Step — The king moves one square and the whole board tilts.
+王步
+技能：王步
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：2 ~ 3
+目标偏好：优先攻击速度最低的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 临时标记
+第 2 攻击骰词条：[ 命中时 ] 若 目标拥有至少 1 层 临时标记 ，则 对目标额外造成 1 点伤害
+
+描述：
+黑王只向前挪了一格，脚下的棋盘却随之倾斜。
+
+2. 易位（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/054 EndgameKing/Castle.asset（GUID 433316b786358e74b30a2d39f63dda6c）
+英文：Castling — The king raises his cape and shelters a wounded piece as it moves.
+易位
+技能：易位
+能耗：0
+骰子数：1
+第 1 防御骰：4 ~ 6
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 若 场上存在存活的棋兵或后 ，则 使 血量最低的存活棋兵或后 恢复 2 点生命
+第 1 防御骰词条：[ 拼点胜利时 ] 若 场上存在存活的棋兵或后 ，则 使 自己 获得 2 层 护盾
+
+描述：
+黑王扬起披风，掩着受损的棋子换了个身位。
+
+3. 孤王（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/054 EndgameKing/LoneKing.asset（GUID 1763119d2ab2b05dc93d8516588fa0fd）
+英文：Lone King — He takes off his crown and tears up the last rank with his own hands.
+孤王
+技能：孤王
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：3 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 单方面攻击时 ] 威力 +1
+第 2 攻击骰词条：[ 全部攻击段命中时 ] 若 各段命中同一目标 ，则 对目标额外造成 2 点伤害
+
+描述：
+黑王摘下王冠，亲手把最后一排棋格掀了起来。
+
+====================================================================
+055｜红角拳王（enemyID=55）
+资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/RedCornerChampion.asset
+GUID：a0c43208a062a9d7cd99dbda30acd5f6
+生命：49，属性（来自所属敌群）：血
+投放：内层精英，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，eliteGroups。空场冠军赛（红角拳王 ×1）。
+形态：阶段 1，速度 3–6，速度槽 3
+所属敌群：空场冠军赛 [红角拳王 ×1，groupID=55，Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset，GUID 6ceafaef7c62a01baad224d55e074f40]
+血属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset（GUID 6ceafaef7c62a01baad224d55e074f40）的 attributes，引用 Assets/Data/Loots/Attributes/Blood_Attribute.asset（GUID 7410f76d819bb1845b5681798475b133）。
+立绘：Assets/Data/Enemies/Enemies/055 RedCornerChampion/RedCornerChampion.png（GUID 60017a908255d44312549c477153addb）
+描述：职业拳击。老拳手的腰带上嵌着一块翻页计分牌。每次有人格挡成功，台下就传来两声掌声，尽管观众席是空的。
+英文：Red Corner Champion — The old boxer wears a scoreboard on his belt. Every successful block draws two claps from the empty seats.
+
+【特殊被动】
+裁判记分（黄色）：每 3 回合为一局。前两回合与拳王拼点，攻击骰获胜得 1 分，防御骰获胜得 2 分。第 3 回合领先方全体获得 1 层临时强壮，平分时双方均不获得。
+
+【实际机制配置】
+每 3 回合一局。前两回合，双方每赢一颗拼点骰，按胜方骰型计分，攻击骰 1 分，防御骰 2 分。只计和拳王的拼点，平局与单方面攻击均为 0 分。第三回合开始时，领先方所有存活单位获得 1 层临时强壮，同分则双方都不获得。本回合不计分，结束时清零。
+每局第一回合用「刺拳、抱架、试探步」，第二回合用「刺拳、摆拳、试探步」，第三回合用「重拳、抱架、试探步」。新一局重新计分。比分始终可见。
+仅与拳王实际拼点的胜负计分。第三回合不计分，下一局以 0 比 0 开始。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/055 RedCornerChampion_LootTable.asset（GUID 6c51cc4bddf16457adcb74e49c776846）。史诗「红角绷带」（lootID 37，Assets/Data/Loots/LootItems/037 红角绷带/红角绷带.asset，GUID 79e2ad67d31955783e273c7283f05e35）。
+
+【技能详细】
+
+1. 刺拳（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Jab.asset（GUID 4ef14cefcebe30dc360464406930e061）
+英文：Jab — A quick second punch slips past the raised arm.
+刺拳
+技能：刺拳
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+
+描述：
+拳王连出两拳，第二拳从对手抬起的臂弯间穿过。
+
+2. 抱架（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Guard.asset（GUID 9e42b2b7312749d80c67cf49d0b61f5f）
+英文：High Guard — The champion covers his jaw and counters as his opponent draws back.
+抱架
+技能：抱架
+能耗：0
+骰子数：2
+第 1 防御骰：4 ~ 6
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使该技能的下一个骰子威力 +1
+
+描述：
+拳王并臂护住下颌，借着对手收拳的空隙反击。
+
+3. 摆拳（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Swing.asset（GUID 4ea4b07760489cbedc339b8f5551a16d）
+英文：Hook — Left and right gloves slip around the guard and hit the same spot.
+摆拳
+技能：摆拳
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 单方面攻击时 ] 威力 +1
+第 2 攻击骰词条：[ 全部攻击段命中时 ] 若 各段命中同一目标 ，则 对目标额外造成 1 点伤害
+
+描述：
+拳套绕过护臂，左右两拳先后落在同一处。
+
+4. 重拳（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Heavy.asset（GUID 962bf46d56b99feaf517072346358b01）
+英文：Heavy Blow — He leans his weight into the first punch and steps in for a second.
+重拳
+技能：重拳
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：3 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使该技能的下一个骰子威力范围最小值 +2
+
+描述：
+拳王把全身的重量压进第一拳，踏前半步又补了一拳。
+
+5. 试探步（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Feint.asset（GUID bc3cc0750d547460116a0f0b5f57956b）
+英文：Feint — A tap of the champion’s foot draws his opponent half a step forward.
+试探步
+技能：试探步
+能耗：0
+骰子数：1
+第 1 防御骰：3 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+
+描述：
+拳王用前脚轻点台面，引得对手跟着挪了半步。
+
+====================================================================
+056｜壁上墨龙（enemyID=56）
+资产：Assets/Data/Enemies/Enemies/056 InkDragon/InkDragon.asset
+GUID：932bba423eb8f24b6d84792e662f30eb
+生命：46，属性（来自所属敌群）：暗
+投放：内层精英，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，eliteGroups。最后一笔（壁上墨龙 ×1）。
+形态：纸上身，速度 1–3，速度槽 3
+形态：离墙，速度 4–6，速度槽 2
+所属敌群：最后一笔 [壁上墨龙 ×1，groupID=56，Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset，GUID cc12adb7c01b56e18d47e2d5e9fcc6bf]
+暗属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset（GUID cc12adb7c01b56e18d47e2d5e9fcc6bf）的 attributes，引用 Assets/Data/Loots/Attributes/Dark_Attribute.asset（GUID d1b4ed53851df2549bd58022556ca4be）。
+立绘：Assets/Data/Enemies/Enemies/056 InkDragon/InkDragon.png（GUID f2ba873b7c5bb5f012b8b6f1380087cd）
+描述：水墨神话。两只眼睛处各留了一圈白。画师倒在墙根，手里的笔却悬在半空，笔尖还挂着最后一滴墨。
+英文：Ink Dragon — Two empty circles mark the eyes. The painter lies at the foot of the wall, but the brush still hangs in midair, holding one final drop of ink.
+
+【特殊被动】
+纸上身（黄色）：离墙前，每颗玩家攻击骰对墨龙造成的直接伤害最多为 2 点。使用「点睛」后，下回合开始时墨龙离墙，移除伤害上限并保留当前生命和状态。
+
+【实际机制配置】
+未点睛时，每颗玩家攻击骰对它造成的直接伤害最高为 2 点。独立的追加伤害及状态伤害不受此限制。开战时，所有玩家角色获得「点睛」。首次实际使用后，下一回合开始时墨龙离墙，永久移除伤害上限，提速并改为 2 槽。继承生命与状态，不回血。只会变化一次。
+墙上每回合用「泼墨、留白、游鳞」。离墙后每回合用「腾云、惊雷」。若从未点睛，可在第一阶段直接将它击败。
+点睛为全队共用的临时防御技能，撤线释放占用，实际发动后从全队技能池移除。不要求拼赢。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/056 InkDragon_LootTable.asset（GUID 180c0fb0679928d13dafdbe078011514）。史诗「龙睛墨」（lootID 38，Assets/Data/Loots/LootItems/038 龙睛墨/龙睛墨.asset，GUID ab23efd0a850c35c365d26b51842ec43）。
+
+【技能详细】
+
+1. 泼墨（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/056 InkDragon/Ink.asset（GUID 31bbd8925361b2dbb9d277c94fdd94ba）
+英文：Ink Splash — A flick of the dragon’s tail overturns the inkstone.
+泼墨
+技能：泼墨
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 临时虚弱
+第 2 攻击骰词条：[ 命中时 ] 若 目标拥有至少 1 层 临时虚弱 ，则 对目标额外造成 1 点伤害
+
+描述：
+龙尾扫翻砚台，浓墨劈头盖脸地泼了下来。
+
+2. 留白（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/056 InkDragon/Blank.asset（GUID e0a796ebb2138398360f4e7db96ba9ca）
+英文：Negative Space — The brush lifts and a blow lands in the empty space of the painting.
+留白
+技能：留白
+能耗：0
+骰子数：1
+第 1 防御骰：3 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使 自己 获得 2 层 护盾
+
+描述：
+笔锋忽然提起，迎面一击落进了画上的空白。
+
+3. 游鳞（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/056 InkDragon/Scales.asset（GUID 33037a1f5607705da1f148acad99b6d5）
+英文：Drifting Scales — Ink scales slip past an ankle and swim back into the wall.
+游鳞
+技能：游鳞
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 攻击骰：2 ~ 3
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 单方面攻击时 ] 威力 +1
+第 2 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+
+描述：
+一排墨鳞游出画框，擦过脚踝又钻回墙里。
+
+4. 腾云（普通技能池，按内层回合规则选招，阶段 2）
+资产：Assets/Data/Enemies/Enemies/056 InkDragon/Ascend.asset（GUID c4d64d2c94ac943d64aad48ea28604f2）
+英文：Cloud Ascent — The dragon bursts through the clouds, coils to block and strikes back with a claw.
+腾云
+技能：腾云
+能耗：0
+骰子数：3
+第 1 攻击骰：3 ~ 5
+第 2 防御骰：3 ~ 5
+第 3 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用该技能时 ] 若 自身速度 高出 目标单位速度 2 点（含） ，则 威力 +1
+第 2 防御骰词条：[ 拼点胜利时 ] 使该技能的下一个骰子威力 +1
+
+描述：
+墨龙穿云而出，盘身挡下攻势，随即探爪回击。
+
+5. 惊雷（普通技能池，按内层回合规则选招，阶段 2）
+资产：Assets/Data/Enemies/Enemies/056 InkDragon/Thunder.asset（GUID 3a9b00ac4398bc0bf2c38570aa170c43）
+英文：Thunderclap — Its whiskers twitch. Thunder cracks twice in the low clouds.
+惊雷
+技能：惊雷
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 6
+第 2 攻击骰：2 ~ 4
+目标偏好：优先攻击血量最低的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使该技能的下一个骰子威力范围最小值 +2
+
+描述：
+龙须一颤，两声惊雷在低垂的云里接连炸响。
+
+6. 点睛（授予玩家：加入全队临时技能池，阶段 1）
+资产：Assets/Data/Enemies/Enemies/056 InkDragon/PaintEye.asset（GUID 16b93c19c2285ef614b9fe522a85cf04）
+英文：Paint the Eye — The dragon blinks the moment the brush touches its eye.
+点睛
+技能：点睛
+能耗：1
+骰子数：1
+第 1 防御骰：2 ~ 4
+施放条件：仅可指定壁上墨龙
+全队每场战斗最多使用 1 次。
+
+词条：
+第 1 防御骰词条：[ 使用时 ] 使 壁上墨龙 于 下 1 个回合开始时 离墙
+
+描述：
+笔尖刚点上眼眶，墙上的龙就眨了眨眼。
+
+====================================================================
+057｜走失的月亮（enemyID=57）
+资产：Assets/Data/Enemies/Enemies/057 LostMoon/LostMoon.asset
+GUID：a29efeaa0f731f6cfa565c5b1d6210eb
+生命：50，属性（来自所属敌群）：光
+投放：内层精英，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，eliteGroups。低空月食（走失的月亮 ×1）。
+形态：阶段 1，速度 2–6，速度槽 3
+所属敌群：低空月食 [走失的月亮 ×1，groupID=57，Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset，GUID c2a7bdb7771c97b9d3e9d37be71f9c1f]
+光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset（GUID c2a7bdb7771c97b9d3e9d37be71f9c1f）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
+立绘：Assets/Data/Enemies/Enemies/057 LostMoon/LostMoon.png（GUID c8b4e7c750db074b4bbaa9ce82924ecf）
+描述：宇宙异象。一颗小月亮卡在离地三尺的地方，坑洞里还有一把插歪的小旗。夜色一变，脚边的石头开始往天上掉。
+英文：Lost Moon — A small moon hangs three feet off the ground. A crooked flag sticks out of a crater. At dusk pebbles start falling skyward.
+
+【特殊被动】
+引力倒转（黄色）：偶数回合速度修正后，全场各速度槽的速度变为最高速度与最低速度之和减去原速度。按翻转后的速度选择目标并结算。
+
+【实际机制配置】
+奇数回合沿用常规速度。偶数回合先完成速度投掷和常规速度修正，再取双方所有有效槽的最高值与最低值。每个有效槽的新速度为「最高值 + 最低值 − 原速度」。只变换一次，无效槽保持无效。连线、目标接管、速度词条和结算顺序均按新值执行。显示原值与新值，下一回合重新掷速。
+每回合用「碎星、环轨」。第三槽奇数回合用「牵引」，偶数回合用「坠月」。偶数回合先翻转速度，再选择目标。
+翻转仅影响有效速度槽。速度显示保留原值与翻转值，下一回合重新投掷。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/057 LostMoon_LootTable.asset（GUID 84b01677f0575888f8e4a13e970d814c）。史诗「倒悬月砂」（lootID 39，Assets/Data/Loots/LootItems/039 倒悬月砂/倒悬月砂.asset，GUID aaa0120d5517f26a4751cfeb8fd20b45）。
+
+【技能详细】
+
+1. 碎星（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/057 LostMoon/Shatter.asset（GUID 3e7513e2dfa1e5aa76f274a64858b932）
+英文：Shattered Stars — Two rocks break free and fall one after the other.
+碎星
+技能：碎星
+能耗：0
+骰子数：2
+第 1 攻击骰：3 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢
+第 2 攻击骰词条：[ 命中时 ] 若 自身速度 低于 目标单位速度 1 点（含） ，则 对目标额外造成 1 点伤害
+
+描述：
+月面崩下两块碎石，一前一后坠向奔跑的身影。
+
+2. 环轨（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/057 LostMoon/Orbit.asset（GUID cbe2f9f5ad86c1682141542c1519f8b8）
+英文：Orbit — A stone swings around the moon, blocks a blow and retraces its path.
+环轨
+技能：环轨
+能耗：0
+骰子数：2
+第 1 防御骰：3 ~ 5
+第 2 攻击骰：2 ~ 4
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使该技能的下一个骰子威力 +1
+
+描述：
+一块碎石绕月转过半圈，挡下一击后沿原路飞回。
+
+3. 牵引（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/057 LostMoon/Pull.asset（GUID d7bfc01174c15565d21be043e666dd1f）
+英文：Gravitational Pull — The moon tugs at the rubble, slowing itself down.
+牵引
+技能：牵引
+能耗：0
+骰子数：1
+第 1 防御骰：3 ~ 5
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 防御骰词条：[ 拼点胜利时 ] 使 自己 于 下 1 个回合开始时 获得 2 层 缓慢
+
+描述：
+月亮拽住脚下的碎石，把自己也拖慢了。
+
+4. 坠月（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/057 LostMoon/Fall.asset（GUID 7b8fd2bbc21d14ae99e77a77e2129209）
+英文：Moonfall — The round shadow grows until the whole moon falls from overhead.
+坠月
+技能：坠月
+能耗：0
+骰子数：1
+第 1 攻击骰：5 ~ 7
+目标偏好：优先攻击速度最低的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 单方面攻击时 ] 威力 +2
+
+描述：
+脚下的圆影越来越大，整个月亮从头顶砸了下来。
+
+====================================================================
+5401｜棋兵（enemyID=5401）
+资产：Assets/Data/Enemies/Enemies/5401 ChessPawn/ChessPawn.asset
+GUID：a7b671ca10630d302729b64f24cccfa4
+生命：10，属性（来自所属敌群）：无
+投放：内层精英，来自 Assets/Data/Enemies/EnemyGroup/EnemyRoster.asset 的 dangerBand 2，eliteGroups。一步之遥（残局黑王 ×1、棋兵 ×2）。
+形态：兵，速度 1–3，速度槽 1
+形态：后，速度 4–6，速度槽 1
+所属敌群：一步之遥 [残局黑王 ×1、棋兵 ×2，groupID=54，Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset，GUID b621a6947eb5c8912241bf56db043592]
+无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
+立绘：Assets/Data/Enemies/Enemies/5401 ChessPawn/ChessPawn.png（GUID 44cead1e2f4b7a213b257e8ebb2509af）
+描述：它在棋盘边缘停了一下，终于轮到它选自己的名字了。
+英文：Pawn — It pauses at the edge of the board. At last it can choose its own name.
+
+【特殊被动】
+升变（黄色）：左兵于第 3 回合、右兵于第 4 回合开始时升变为后，保留当前生命和状态。黑王死亡时立即倒下。
+
+【实际机制配置】
+黑王死亡时，两枚棋兵无论形态都立刻倒下，战斗胜利，不额外结算击杀。棋兵素材按组发放一次。棋兵各有 10 生命、速度 1–3、1 槽。左兵第 3 回合开始、右兵第 4 回合开始时，若仍存活则升变为后。升变后速度 4–6，仍为 1 槽，继承当前生命和状态，不回血。棋盘上的格子显示倒计时。
+黑王每回合用「王步」。选招时若仍有棋兵或后，另一槽用「易位」，否则用「孤王」。每枚棋兵升变前只用「进一格」，升变后只用「斜贯」。
+同组左右两兵分别于第 3、4 回合升变。升变替换为后立绘，生命与状态不变。
+敌群胜利基础掉落按组各 1 件，概率 100%，不按同名单位数量重复结算。商店禁售。掉落表 Assets/Data/Loots/LootTables/054 EndgameKing_LootTable.asset（GUID 773e767bf49eb4c66a9cbac9608c765f）。史诗「黑王残冠」（lootID 36，Assets/Data/Loots/LootItems/036 黑王残冠/黑王残冠.asset，GUID d53067d7a53f0f594cae3d82be770ac5）。稀有「升变徽记」（lootID 40，Assets/Data/Loots/LootItems/040 升变徽记/升变徽记.asset，GUID f7bc08f325efe4c131d37630a6992a38）。
+后立绘 Assets/Data/Enemies/Enemies/5401 ChessPawn/PromotedQueen.png（GUID 31f66c55ab7c6aac2b651f87fb98b3a1）。
+
+【技能详细】
+
+1. 进一格（普通技能池，按内层回合规则选招，阶段 1）
+资产：Assets/Data/Enemies/Enemies/5401 ChessPawn/Advance.asset（GUID aeda8d14539f7f1b16b388eab9067f77）
+英文：Advance — One square closer to the far side.
+进一格
+技能：进一格
+能耗：0
+骰子数：1
+第 1 攻击骰：2 ~ 5
+目标偏好：优先攻击具有 1 层 临时标记 的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有 临时标记 ，则 威力 +1
+
+描述：
+棋兵迈过格线，离对岸又近了一步。
+
+2. 斜贯（普通技能池，按内层回合规则选招，阶段 2）
+资产：Assets/Data/Enemies/Enemies/5401 ChessPawn/Diagonal.asset（GUID 9811210cf56799575c1aa5b357e365a2）
+英文：Diagonal Sweep — The new queen’s shadow cuts across the board and crosses the same square on the way back.
+斜贯
+技能：斜贯
+能耗：0
+骰子数：2
+第 1 攻击骰：4 ~ 5
+第 2 攻击骰：2 ~ 4
+目标偏好：优先攻击具有 1 层 临时标记 的目标，若无此类目标，则优先攻击血量最低的目标
+
+词条：
+每名敌人每回合最多使用 1 次。
+第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 临时标记
+第 2 攻击骰词条：[ 命中时 ] 若 目标拥有至少 1 层 临时标记 ，则 对目标额外造成 2 点伤害
+
+描述：
+新后的影子沿斜线掠过棋盘，折返时又划过同一格。

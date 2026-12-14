@@ -22,6 +22,8 @@ public class BattleEnemyController : MonoBehaviour
     public int EffectiveSpeedButtonCount => Mathf.Max(0, ResolveDesiredActiveSpeedButtonCount() - ResolveStatusSpeedButtonPenalty());
 
     public int Speed { get; private set; }
+    internal InnerEnemyState Inner { get; private set; }
+    internal void ReverseSpeed(int sum) => Speed = InnerEnemyState.ReverseSpeed(SpeedButtons, sum, Speed);
     public int CurrentHP { get; private set; }
     public int MaxHP { get; private set; }
     public int LastDamageModifierRatioPercent { get; private set; } = 100;
@@ -290,6 +292,7 @@ public class BattleEnemyController : MonoBehaviour
         if (enemyData == null)
             Debug.LogWarning($"[BattleEnemyController] {gameObject.name} is missing EnemyData_SO.");
 
+        Inner = InnerEnemyState.Create(this);
         CurrentStageIndex = 0;
         MaxHP = CurrentHP = ResolveAdjustedBaseMaxHP();
         ApplyCurrentStageVisual();
@@ -300,6 +303,7 @@ public class BattleEnemyController : MonoBehaviour
     {
         UnregisterBleedDecayPreventer();
         enemyData = data;
+        Inner = InnerEnemyState.Create(this);
         consumedConditionalSkillRules.Clear();
         pendingStageTransitionIndex = -1;
         consumedHealthBasedStageTransition = false;
@@ -371,6 +375,8 @@ public class BattleEnemyController : MonoBehaviour
             ? BattleEncounterRuntime.ActiveEncounter.activeCalamities
             : null;
         Speed = CalamitySystem.ApplyEnemySpeedModifiers(rolledSpeed, activeCalamities);
+        if (Inner != null && Inner.ShutDown)
+            Speed = 1;
         for (int i = 0; i < activeSpeedButtons.Count; i++)
         {
             if (activeSpeedButtons[i] != null)
@@ -462,7 +468,9 @@ public class BattleEnemyController : MonoBehaviour
                 selectedSkillsPerButton[slotIndex] = null;
                 continue;
             }
-            EnemySkill_SO slotSkill = ResolveRandomSkillForSlot(roundPrefix, roundNumber, slotIndex, selectedRuleCounts, consumedRuleIndicesThisRound, selectedSkillCounts);
+            EnemySkill_SO slotSkill = Inner != null && Inner.HasPlan
+                ? Inner.SkillForSlot(slotIndex)
+                : ResolveRandomSkillForSlot(roundPrefix, roundNumber, slotIndex, selectedRuleCounts, consumedRuleIndicesThisRound, selectedSkillCounts);
             selectedSkillsPerButton[slotIndex] = slotSkill;
             if (slotSkill != null)
             {
@@ -647,6 +655,7 @@ public class BattleEnemyController : MonoBehaviour
     public void ActivateSelectedSkillForButton(SpeedButton button)
     {
         SelectedSkill = GetSelectedSkillForButton(button);
+        Inner?.BeginAction();
         activeAttackSkillPowerBonus = SelectedSkill != null && !SelectedSkill.IsDefenseSkill
             ? pendingNextAttackSkillPowerBonus
             : 0;
@@ -661,10 +670,17 @@ public class BattleEnemyController : MonoBehaviour
                 roundDamageReductionFromAttackHits + enemyData.roundDamageReductionPerAttackHit);
         }
 
-        return TakeDamage(amount, powerModifierAmount, originalReferenceDamage);
+        bool lampWasLit = !IsDead && Inner != null && Inner.RegisterDirectHit();
+        return ResolveDamage(amount, powerModifierAmount, originalReferenceDamage, BattleGamblerDamageSource.Normal, true, lampWasLit);
     }
 
     public int TakeDamage(int amount, int powerModifierAmount = 0, int originalReferenceDamage = -1, BattleGamblerDamageSource damageSource = BattleGamblerDamageSource.Normal)
+    {
+        return ResolveDamage(amount, powerModifierAmount, originalReferenceDamage, damageSource, false, false);
+    }
+
+    private int ResolveDamage(int amount, int powerModifierAmount, int originalReferenceDamage,
+        BattleGamblerDamageSource damageSource, bool attackDie, bool lampWasLit)
     {
         LastPowerModifierAmount = powerModifierAmount;
         if (IsDead)
@@ -684,6 +700,8 @@ public class BattleEnemyController : MonoBehaviour
 
         int originalDamage = originalReferenceDamage > 0 ? originalReferenceDamage : amount;
         amount = ApplyIncomingDamageStatusModifiers(amount);
+        if (attackDie && Inner != null)
+            amount = Inner.ApplyDirectHitLimit(amount, lampWasLit);
         amount = ApplyBaseDamageReduction(amount);
         if (HasImmuneStatus())
         {
@@ -1721,6 +1739,8 @@ public class BattleEnemyController : MonoBehaviour
     private SpeedButton ResolvePreferredTargetButton(SpeedButton sourceButton, List<SpeedButton> allyButtons)
     {
         EnemySkill_SO skill = GetSelectedSkillForButton(sourceButton);
+        if (Inner != null && Inner.TryGetTarget(skill, allyButtons, out SpeedButton priority))
+            return priority;
         if (skill == null || skill.targetPriorityMode == EnemySkill_SO.TargetPriorityMode.None)
             return null;
 
@@ -1782,7 +1802,7 @@ public class BattleEnemyController : MonoBehaviour
                 if (ally == null || ally.IsDead)
                     continue;
 
-                int allySpeed = Mathf.Max(0, ally.Speed);
+                int allySpeed = Mathf.Max(0, skill.innerMove == InnerMove.Fall ? allyButton.Speed : ally.Speed);
                 if (allySpeed < lowestSpeed)
                 {
                     lowestSpeed = allySpeed;

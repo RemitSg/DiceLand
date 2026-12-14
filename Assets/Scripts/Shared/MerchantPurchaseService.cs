@@ -109,6 +109,8 @@ public static class MerchantPurchaseService
         switch (offer.itemType)
         {
             case MerchantItemType.Loot:
+                if (offer.lootItem != null && offer.lootItem.excludeFromMerchants)
+                    return Failure(MerchantPurchaseFailureReason.InvalidContext, 0, offer.DisplayName, GameText.Get("ui.merchant_purchase.this_item_cannot_be_purchased", "无法购买该商品。"));
                 if (offer.lootItem == null)
                     return Failure(MerchantPurchaseFailureReason.MissingLootData, 0, offer.DisplayName, GameText.Get("ui.merchant_purchase.no_loot_is_configured_for_this_item", "商品未配置战利品。"));
                 break;

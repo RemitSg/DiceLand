@@ -143,10 +143,18 @@ public partial class SpeedButton : MonoBehaviour
     [SerializeField] private float dragStartThresholdPixels = 16f;
 
     // 战斗属性
+    private int? speedBeforeReversal;
     public int Speed
     {
         get => speed;
-        set { speed = value; UpdateSpeedText(); }
+        set { speedBeforeReversal = null; speed = value; UpdateSpeedText(); }
+    }
+
+    internal void ReverseSpeed(int sum)
+    {
+        speedBeforeReversal = speed;
+        speed = sum - speed;
+        UpdateSpeedText();
     }
 
     public bool IsInteractable
@@ -1608,9 +1616,11 @@ public partial class SpeedButton : MonoBehaviour
         if (speedText == null) return;
         ApplySpeedTextPresentation();
         var tmp = speedText.GetComponent<TextMeshPro>();
-        if (tmp != null) { tmp.text = speed.ToString(); return; }
+        string label = speedBeforeReversal.HasValue
+            ? $"<size=65%>{speedBeforeReversal.Value}→</size>{speed}" : speed.ToString();
+        if (tmp != null) { tmp.text = label; return; }
         var tmpUGUI = speedText.GetComponent<TextMeshProUGUI>();
-        if (tmpUGUI != null) tmpUGUI.text = speed.ToString();
+        if (tmpUGUI != null) tmpUGUI.text = label;
     }
 
     private void ApplySpeedTextPresentation()

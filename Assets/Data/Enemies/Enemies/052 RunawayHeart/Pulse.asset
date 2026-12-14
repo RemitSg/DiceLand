@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9e46a03f543ee42b520031321210bf, type: 3}
+  m_Name: "Pulse"
+  m_EditorClassIdentifier:
+  skillName: "搏动"
+  localizationKey: "skill.inner.pulse"
+  innerMove: 23
+  mechanicStatusData: {fileID: 0}
+  maxUsesPerEnemyRound: 1
+  description: "心脏循着滴血声弹起，绷紧的血管挡住了迎面的攻击。"
+  skillCategory: 0
+  energyCost: 0
+  transformEnemyToStageIndex: -1
+  allowedEnemyStages: []
+  targetPriorityMode: 5
+  targetPriorityStatusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
+  targetPriorityRequiredStacks: 1
+  minPower: 3
+  maxPower: 4
+  diceCount: 2
+  dicePowerRanges:
+  - minPower: 3
+    maxPower: 4
+  - minPower: 2
+    maxPower: 5
+  diceEffectSettings:
+  - damageEffects: []
+    statusEffects: []
+    powerModifiers:
+    - trigger: 3
+      useCondition: 1
+      condition: 3
+      targetStatusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
+      requiredStatusStacks: 1
+      requiredSpeedDifference: 2
+      powerBonus: 1
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  - damageEffects: []
+    statusEffects:
+    - trigger: 4
+      targetMode: 0
+      statusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
+      stackAmount: 1
+      applyTiming: 0
+      applyAfterRoundStarts: 1
+      applyRepeatCount: 1
+      randomTargetCount: 1
+    powerModifiers: []
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  diceSkillCategories: 0000000001000000

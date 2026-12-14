@@ -115,7 +115,7 @@ function embed(html, tab, directory, files) {
   const bootstrap = bridge.replace('/*__CATALOG_KEY__*/', JSON.stringify(tab));
   const lootPanel = tab === 'enemies'
     ? `<style>${enemyLootStyle}</style>\n<script>${battleLootScript}\n${enemyLootScript.replace('/*__BATTLE_LOOT__*/',
-      () => jsonForHtml({battle, names: lootNames, date: equipment.date}))}</script>\n`
+      () => jsonForHtml({battle, names: lootNames, date: equipment.date, revision: equipment.lootRevision}))}</script>\n`
     : '';
   // Keep the original filters and drawers but give the nested document a valid address
   // and let it report selections to the address bar of the combined catalog.

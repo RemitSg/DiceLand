@@ -14423,6 +14423,790 @@ MonoBehaviour:
     m_Key: enemy_group.white_snake.description
     m_Metadata:
       m_Items: []
+  - m_Id: 72000000000500
+    m_Key: enemy.inner.glider.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000501
+    m_Key: enemy.inner.glider.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000502
+    m_Key: enemy.inner.glider.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000503
+    m_Key: enemy.inner.glider.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000504
+    m_Key: loot.28.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000505
+    m_Key: loot.28.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000506
+    m_Key: enemy_group.46.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000507
+    m_Key: enemy_group.46.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000508
+    m_Key: skill.inner.forage.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000509
+    m_Key: skill.inner.forage.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000510
+    m_Key: skill.inner.cover.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000511
+    m_Key: skill.inner.cover.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000512
+    m_Key: skill.inner.dive.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000513
+    m_Key: skill.inner.dive.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000514
+    m_Key: enemy.inner.boiler.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000515
+    m_Key: enemy.inner.boiler.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000516
+    m_Key: enemy.inner.boiler.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000517
+    m_Key: enemy.inner.boiler.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000518
+    m_Key: loot.29.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000519
+    m_Key: loot.29.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000520
+    m_Key: enemy_group.47.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000521
+    m_Key: enemy_group.47.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000522
+    m_Key: skill.inner.smoke.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000523
+    m_Key: skill.inner.smoke.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000524
+    m_Key: skill.inner.stoke.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000525
+    m_Key: skill.inner.stoke.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000526
+    m_Key: skill.inner.boot.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000527
+    m_Key: skill.inner.boot.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000528
+    m_Key: skill.inner.furnace.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000529
+    m_Key: skill.inner.furnace.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000530
+    m_Key: skill.inner.vent.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000531
+    m_Key: skill.inner.vent.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000532
+    m_Key: enemy.inner.warrant.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000533
+    m_Key: enemy.inner.warrant.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000534
+    m_Key: enemy.inner.warrant.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000535
+    m_Key: enemy.inner.warrant.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000536
+    m_Key: loot.30.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000537
+    m_Key: loot.30.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000538
+    m_Key: enemy_group.48.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000539
+    m_Key: enemy_group.48.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000540
+    m_Key: skill.inner.identify.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000541
+    m_Key: skill.inner.identify.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000542
+    m_Key: skill.inner.collect.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000543
+    m_Key: skill.inner.collect.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000544
+    m_Key: skill.inner.curl.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000545
+    m_Key: skill.inner.curl.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000546
+    m_Key: enemy.inner.lighthouse.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000547
+    m_Key: enemy.inner.lighthouse.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000548
+    m_Key: enemy.inner.lighthouse.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000549
+    m_Key: enemy.inner.lighthouse.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000550
+    m_Key: loot.31.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000551
+    m_Key: loot.31.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000552
+    m_Key: enemy_group.49.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000553
+    m_Key: enemy_group.49.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000554
+    m_Key: skill.inner.pincer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000555
+    m_Key: skill.inner.pincer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000556
+    m_Key: skill.inner.ebb.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000557
+    m_Key: skill.inner.ebb.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000558
+    m_Key: skill.inner.surge.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000559
+    m_Key: skill.inner.surge.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000560
+    m_Key: enemy.inner.mushroom.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000561
+    m_Key: enemy.inner.mushroom.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000562
+    m_Key: enemy.inner.mushroom.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000563
+    m_Key: enemy.inner.mushroom.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000564
+    m_Key: loot.32.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000565
+    m_Key: loot.32.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000566
+    m_Key: enemy_group.50.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000567
+    m_Key: enemy_group.50.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000568
+    m_Key: skill.inner.spores.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000569
+    m_Key: skill.inner.spores.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000570
+    m_Key: skill.inner.hold.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000571
+    m_Key: skill.inner.hold.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000572
+    m_Key: skill.inner.sneeze.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000573
+    m_Key: skill.inner.sneeze.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000574
+    m_Key: enemy.inner.storm.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000575
+    m_Key: enemy.inner.storm.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000576
+    m_Key: enemy.inner.storm.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000577
+    m_Key: enemy.inner.storm.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000578
+    m_Key: loot.33.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000579
+    m_Key: loot.33.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000580
+    m_Key: enemy_group.51.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000581
+    m_Key: enemy_group.51.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000582
+    m_Key: skill.inner.shower.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000583
+    m_Key: skill.inner.shower.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000584
+    m_Key: skill.inner.staticcharge.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000585
+    m_Key: skill.inner.staticcharge.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000586
+    m_Key: skill.inner.rumble.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000587
+    m_Key: skill.inner.rumble.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000588
+    m_Key: skill.inner.lightning.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000589
+    m_Key: skill.inner.lightning.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000590
+    m_Key: enemy.inner.heart.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000591
+    m_Key: enemy.inner.heart.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000592
+    m_Key: enemy.inner.heart.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000593
+    m_Key: enemy.inner.heart.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000594
+    m_Key: loot.34.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000595
+    m_Key: loot.34.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000596
+    m_Key: enemy_group.52.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000597
+    m_Key: enemy_group.52.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000598
+    m_Key: skill.inner.leap.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000599
+    m_Key: skill.inner.leap.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000600
+    m_Key: skill.inner.pulse.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000601
+    m_Key: skill.inner.pulse.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000602
+    m_Key: skill.inner.reflow.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000603
+    m_Key: skill.inner.reflow.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000604
+    m_Key: enemy.inner.angel.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000605
+    m_Key: enemy.inner.angel.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000606
+    m_Key: enemy.inner.angel.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000607
+    m_Key: enemy.inner.angel.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000608
+    m_Key: loot.35.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000609
+    m_Key: loot.35.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000610
+    m_Key: enemy_group.53.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000611
+    m_Key: enemy_group.53.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000612
+    m_Key: skill.inner.chart.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000613
+    m_Key: skill.inner.chart.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000614
+    m_Key: skill.inner.rescue.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000615
+    m_Key: skill.inner.rescue.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000616
+    m_Key: skill.inner.retest.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000617
+    m_Key: skill.inner.retest.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000618
+    m_Key: enemy.inner.king.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000619
+    m_Key: enemy.inner.king.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000620
+    m_Key: enemy.inner.king.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000621
+    m_Key: enemy.inner.king.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000622
+    m_Key: loot.36.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000623
+    m_Key: loot.36.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000624
+    m_Key: enemy_group.54.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000625
+    m_Key: enemy_group.54.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000626
+    m_Key: skill.inner.step.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000627
+    m_Key: skill.inner.step.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000628
+    m_Key: skill.inner.castle.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000629
+    m_Key: skill.inner.castle.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000630
+    m_Key: skill.inner.loneking.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000631
+    m_Key: skill.inner.loneking.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000632
+    m_Key: enemy.inner.boxer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000633
+    m_Key: enemy.inner.boxer.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000634
+    m_Key: enemy.inner.boxer.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000635
+    m_Key: enemy.inner.boxer.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000636
+    m_Key: loot.37.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000637
+    m_Key: loot.37.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000638
+    m_Key: enemy_group.55.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000639
+    m_Key: enemy_group.55.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000640
+    m_Key: skill.inner.jab.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000641
+    m_Key: skill.inner.jab.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000642
+    m_Key: skill.inner.guard.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000643
+    m_Key: skill.inner.guard.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000644
+    m_Key: skill.inner.swing.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000645
+    m_Key: skill.inner.swing.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000646
+    m_Key: skill.inner.heavy.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000647
+    m_Key: skill.inner.heavy.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000648
+    m_Key: skill.inner.feint.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000649
+    m_Key: skill.inner.feint.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000650
+    m_Key: enemy.inner.dragon.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000651
+    m_Key: enemy.inner.dragon.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000652
+    m_Key: enemy.inner.dragon.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000653
+    m_Key: enemy.inner.dragon.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000654
+    m_Key: loot.38.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000655
+    m_Key: loot.38.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000656
+    m_Key: enemy_group.56.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000657
+    m_Key: enemy_group.56.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000658
+    m_Key: skill.inner.ink.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000659
+    m_Key: skill.inner.ink.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000660
+    m_Key: skill.inner.blank.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000661
+    m_Key: skill.inner.blank.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000662
+    m_Key: skill.inner.scales.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000663
+    m_Key: skill.inner.scales.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000664
+    m_Key: skill.inner.ascend.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000665
+    m_Key: skill.inner.ascend.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000666
+    m_Key: skill.inner.thunder.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000667
+    m_Key: skill.inner.thunder.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000668
+    m_Key: skill.inner.painteye.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000669
+    m_Key: skill.inner.painteye.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000670
+    m_Key: enemy.inner.moon.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000671
+    m_Key: enemy.inner.moon.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000672
+    m_Key: enemy.inner.moon.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000673
+    m_Key: enemy.inner.moon.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000674
+    m_Key: loot.39.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000675
+    m_Key: loot.39.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000676
+    m_Key: enemy_group.57.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000677
+    m_Key: enemy_group.57.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000678
+    m_Key: skill.inner.shatter.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000679
+    m_Key: skill.inner.shatter.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000680
+    m_Key: skill.inner.orbit.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000681
+    m_Key: skill.inner.orbit.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000682
+    m_Key: skill.inner.pull.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000683
+    m_Key: skill.inner.pull.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000684
+    m_Key: skill.inner.fall.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000685
+    m_Key: skill.inner.fall.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000686
+    m_Key: enemy.inner.pawn.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000687
+    m_Key: enemy.inner.pawn.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000688
+    m_Key: enemy.inner.pawn.passive.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000689
+    m_Key: enemy.inner.pawn.passive.0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000690
+    m_Key: loot.40.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000691
+    m_Key: loot.40.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000692
+    m_Key: skill.inner.advance.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000693
+    m_Key: skill.inner.advance.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000694
+    m_Key: skill.inner.diagonal.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72000000000695
+    m_Key: skill.inner.diagonal.description
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

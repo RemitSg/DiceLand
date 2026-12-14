@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "TraineeAngel"
+  m_EditorClassIdentifier:
+  innerKind: 8
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 53
+  enemyName: "实习天使"
+  localizationKey: "enemy.inner.angel"
+  baseHP: 34
+  minSpeed: 2
+  maxSpeed: 5
+  baseSpeedButtonCount: 2
+  enemySprite: {fileID: 21300000, guid: 7c60ac7229bf484f081172c55e15e0f6, type: 3}
+  stageSprites: []
+  battleStartGrantedAllySkills: []
+  enemyDescription: "天堂职场喜剧。她把急救流程夹在光环上。第一行写着「优先处理伤势最重者」。第二行被夹子挡住了。"
+  passiveDescriptions:
+  - passiveName: "一视同仁"
+    displayColorType: 2
+    description: "救护时生命比例相同则优先治疗玩家，再按队伍顺序选择。全部满血时跳过治疗。若玩家实际恢复生命，记录该角色并获得「误诊」章，持续至下回合结束。"
+  enemyVisualScale: 0.62
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: be29d5da8ed4d74283cd18b2a26b1c16, type: 2}
+  - {fileID: 11400000, guid: a48229e68e8ad295639a122135234a5d, type: 2}
+  - {fileID: 11400000, guid: fd8d9e135cbe0c9859706f0c98712770, type: 2}

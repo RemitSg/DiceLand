@@ -9,6 +9,7 @@ public class BattleAllyController : MonoBehaviour
     [SerializeField] private List<SpeedButton> speedButtons = new List<SpeedButton>();
 
     public int Speed { get; private set; }
+    internal void ReverseSpeed(int sum) => Speed = InnerEnemyState.ReverseSpeed(SpeedButtons, sum, Speed);
     public int CurrentHP { get; private set; }
     public int MaxHP { get; private set; }
     public int PersistentMaxHP { get; private set; }
@@ -476,6 +477,11 @@ public class BattleAllyController : MonoBehaviour
             temporarySkills.Add(skill);
 
         temporarySkillsOverrideWeaponPool |= replaceWeaponSkills;
+    }
+
+    internal void RevokeTemporarySkill(EnemySkill_SO skill)
+    {
+        temporarySkills.Remove(skill);
     }
 
     public bool IsTemporarySkill(EnemySkill_SO skill)

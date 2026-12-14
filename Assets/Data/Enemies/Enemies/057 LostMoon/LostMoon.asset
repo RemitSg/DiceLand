@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "LostMoon"
+  m_EditorClassIdentifier:
+  innerKind: 12
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 57
+  enemyName: "走失的月亮"
+  localizationKey: "enemy.inner.moon"
+  baseHP: 50
+  minSpeed: 2
+  maxSpeed: 6
+  baseSpeedButtonCount: 3
+  enemySprite: {fileID: 21300000, guid: c8b4e7c750db074b4bbaa9ce82924ecf, type: 3}
+  stageSprites: []
+  battleStartGrantedAllySkills: []
+  enemyDescription: "宇宙异象。一颗小月亮卡在离地三尺的地方，坑洞里还有一把插歪的小旗。夜色一变，脚边的石头开始往天上掉。"
+  passiveDescriptions:
+  - passiveName: "引力倒转"
+    displayColorType: 2
+    description: "偶数回合速度修正后，全场各速度槽的速度变为最高速度与最低速度之和减去原速度。按翻转后的速度选择目标并结算。"
+  enemyVisualScale: 0.69
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: 3e7513e2dfa1e5aa76f274a64858b932, type: 2}
+  - {fileID: 11400000, guid: cbe2f9f5ad86c1682141542c1519f8b8, type: 2}
+  - {fileID: 11400000, guid: d7bfc01174c15565d21be043e666dd1f, type: 2}
+  - {fileID: 11400000, guid: 7b8fd2bbc21d14ae99e77a77e2129209, type: 2}

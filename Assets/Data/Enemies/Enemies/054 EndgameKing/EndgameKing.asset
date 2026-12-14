@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "EndgameKing"
+  m_EditorClassIdentifier:
+  innerKind: 9
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 54
+  enemyName: "残局黑王"
+  localizationKey: "enemy.inner.king"
+  baseHP: 32
+  minSpeed: 2
+  maxSpeed: 5
+  baseSpeedButtonCount: 2
+  enemySprite: {fileID: 21300000, guid: a5ef62a6c1b52948aa4d2a88724e8186, type: 3}
+  stageSprites: []
+  battleStartGrantedAllySkills: []
+  enemyDescription: "国际象棋。只剩三枚黑棋的棋盘立了起来。国王站在原地，两个小兵的影子已经戴上了王冠。"
+  passiveDescriptions:
+  - passiveName: "将死"
+    displayColorType: 2
+    description: "黑王死亡时战斗胜利。左、右棋兵分别于第 3、4 回合开始时升变为后，保留当前生命和状态。"
+  enemyVisualScale: 0.57
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: c16c3341e11b825422e2a3219bd3e9a6, type: 2}
+  - {fileID: 11400000, guid: 433316b786358e74b30a2d39f63dda6c, type: 2}
+  - {fileID: 11400000, guid: 1763119d2ab2b05dc93d8516588fa0fd, type: 2}

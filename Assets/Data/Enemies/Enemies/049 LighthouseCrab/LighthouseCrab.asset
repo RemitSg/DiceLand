@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "LighthouseCrab"
+  m_EditorClassIdentifier:
+  innerKind: 4
+  innerPassiveStatus: {fileID: 0}
+  enemyID: 49
+  enemyName: "灯塔寄居蟹"
+  localizationKey: "enemy.inner.lighthouse"
+  baseHP: 36
+  minSpeed: 1
+  maxSpeed: 3
+  baseSpeedButtonCount: 2
+  enemySprite: {fileID: 21300000, guid: 2daba0b78c5181fee3b99e42e0034943, type: 3}
+  stageSprites: []
+  battleStartGrantedAllySkills: []
+  enemyDescription: "海岸奇观。礁石上的灯塔一夜之间向东挪了六里。守塔人直到退潮，才发现地基下露出八条腿。"
+  passiveDescriptions:
+  - passiveName: "转灯"
+    displayColorType: 2
+    description: "每回合首次被玩家攻击骰直接命中时，该次伤害减少 3 点，最低为 0，随后熄灯。状态伤害和追加伤害不受影响。"
+  enemyVisualScale: 0.622
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: fcc02ede052deeffa9c0882354965fe9, type: 2}
+  - {fileID: 11400000, guid: 10474ddedb44ff6474afdc959028c69b, type: 2}
+  - {fileID: 11400000, guid: b54604f55f9b63599865b8991e3dcb67, type: 2}

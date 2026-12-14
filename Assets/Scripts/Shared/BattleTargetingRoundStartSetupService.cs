@@ -52,6 +52,7 @@ public static class BattleTargetingRoundStartSetupService
             if (enemy == null || enemy.IsDead)
                 continue;
 
+            enemy.Inner?.PlanRound(currentRound, opposingAllies, enemies);
             applyStatusDrivenStageTransition?.Invoke(enemy);
             ApplyReflectionSpeedButtonPassive(enemy, previousAllyDiceTotal, currentRound);
             enemy.GenerateRandomSpeed();

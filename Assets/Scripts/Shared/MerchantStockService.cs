@@ -10,7 +10,10 @@ public static class MerchantStockService
 
     public static void EnsureStock(BoardTileData tile, MerchantCatalog_SO catalog, RunState state, DifficultyConfig_SO difficulty)
     {
-        if (tile == null || tile.tileType != MapTileType.Merchant || tile.merchantStockGenerated || catalog == null) return;
+        if (tile == null || tile.tileType != MapTileType.Merchant) return;
+        tile.merchantOffers?.RemoveAll(offer => offer != null && offer.itemType == MerchantItemType.Loot
+            && offer.lootItem != null && offer.lootItem.excludeFromMerchants);
+        if (tile.merchantStockGenerated || catalog == null) return;
         if (tile.sourceSpecialDungeon != null) { tile.merchantStockGenerated = true; return; }
         TryGenerateInitialStock(tile, catalog, state, difficulty, CreateRandom(tile, tile.merchantRefreshCount));
     }

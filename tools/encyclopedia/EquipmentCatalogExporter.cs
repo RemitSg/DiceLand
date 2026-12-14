@@ -70,6 +70,7 @@ public static class EquipmentCatalogExporter
                         path = AssetDatabase.GetAssetPath(asset),
                         saveId = asset.saveId,
                         inShop = shopLoot.Contains(asset),
+                        excludeFromMerchants = asset.excludeFromMerchants,
                         icon = ReadIcon(asset.icon)
                     }).ToArray(),
                 battleLoot = ReadBattleLoot()
@@ -258,6 +259,7 @@ public static class EquipmentCatalogExporter
         public int assetId;
         public string path, saveId;
         public bool inShop;
+        public bool excludeFromMerchants;
         public SpriteRecord icon;
     }
 

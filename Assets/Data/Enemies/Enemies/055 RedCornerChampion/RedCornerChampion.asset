@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31f9a7cafcec2b04b98f8307bada87d0, type: 3}
+  m_Name: "RedCornerChampion"
+  m_EditorClassIdentifier:
+  innerKind: 10
+  innerPassiveStatus: {fileID: 11400000, guid: d7f98e43df6b46d7a67f2b97cb5d7ed2, type: 2}
+  enemyID: 55
+  enemyName: "红角拳王"
+  localizationKey: "enemy.inner.boxer"
+  baseHP: 49
+  minSpeed: 3
+  maxSpeed: 6
+  baseSpeedButtonCount: 3
+  enemySprite: {fileID: 21300000, guid: 60017a908255d44312549c477153addb, type: 3}
+  stageSprites: []
+  battleStartGrantedAllySkills: []
+  enemyDescription: "职业拳击。老拳手的腰带上嵌着一块翻页计分牌。每次有人格挡成功，台下就传来两声掌声，尽管观众席是空的。"
+  passiveDescriptions:
+  - passiveName: "裁判记分"
+    displayColorType: 2
+    description: "每 3 回合为一局。前两回合与拳王拼点，攻击骰获胜得 1 分，防御骰获胜得 2 分。第 3 回合领先方全体获得 1 层临时强壮，平分时双方均不获得。"
+  enemyVisualScale: 0.69
+  enemyForestAmbientBoost: 0.38
+  skillPool:
+  - {fileID: 11400000, guid: 4ef14cefcebe30dc360464406930e061, type: 2}
+  - {fileID: 11400000, guid: 9e42b2b7312749d80c67cf49d0b61f5f, type: 2}
+  - {fileID: 11400000, guid: 4ea4b07760489cbedc339b8f5551a16d, type: 2}
+  - {fileID: 11400000, guid: 962bf46d56b99feaf517072346358b01, type: 2}
+  - {fileID: 11400000, guid: bc3cc0750d547460116a0f0b5f57956b, type: 2}

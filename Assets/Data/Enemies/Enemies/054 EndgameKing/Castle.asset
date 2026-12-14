@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9e46a03f543ee42b520031321210bf, type: 3}
+  m_Name: "Castle"
+  m_EditorClassIdentifier:
+  skillName: "易位"
+  localizationKey: "skill.inner.castle"
+  innerMove: 29
+  mechanicStatusData: {fileID: 11400000, guid: d9960fbafac14cf6b9c6bd093fd9293f, type: 2}
+  maxUsesPerEnemyRound: 1
+  description: "黑王扬起披风，掩着受损的棋子换了个身位。"
+  skillCategory: 1
+  energyCost: 0
+  transformEnemyToStageIndex: -1
+  allowedEnemyStages: []
+  targetPriorityMode: 0
+  targetPriorityStatusData: {fileID: 0}
+  targetPriorityRequiredStacks: 1
+  minPower: 4
+  maxPower: 6
+  diceCount: 1
+  dicePowerRanges:
+  - minPower: 4
+    maxPower: 6
+  diceEffectSettings:
+  - damageEffects: []
+    statusEffects: []
+    powerModifiers: []
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  diceSkillCategories: 01000000

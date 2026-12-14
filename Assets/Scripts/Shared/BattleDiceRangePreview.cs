@@ -128,6 +128,15 @@ internal sealed class BattleDiceRangePreview
             int skillUsePower = BattlePowerModifierService.EvaluatePowerModifier(skill, i, EnemySkill_SO.DiceEffectTrigger.OnSkillUse,
                 powerModifierSelfSpeed, powerModifierTargetSpeed, selfByAsset, selfById, targetByAsset, targetById, opposingSkill, hasTarget,
                 (name, bonus) => RecordSkill(name, bonus, bonus));
+            if (!isAlly && enemy.Inner != null)
+            {
+                int bonus = enemy.Inner.PowerBonus(skill, i, targetAlly);
+                if (bonus != 0)
+                {
+                    RecordSkill(skill.LocalizedName, bonus, bonus);
+                    skillUsePower += bonus;
+                }
+            }
             int actionPower = 0;
             if (willRoll)
             {

@@ -26,7 +26,7 @@ function splitSkill(skill) {
   return {...skill, dice, rules, energy, search: normalize([skill.name, skill.english?.name, skill.english?.description, skill.detail, ...skill.roles].join(' '))};
 }
 
-const placementLabels = ['外圈普通', '外圈精英', '中圈普通', '中圈精英', 'Boss池'];
+const placementLabels = ['外圈普通', '外圈精英', '中圈普通', '中圈精英', '内圈普通', '内圈精英', 'Boss池'];
 const dungeonReference = text => /特殊副本/.test(text);
 const categories = [
   {key: 'all', label: '全部敌人'},

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9e46a03f543ee42b520031321210bf, type: 3}
+  m_Name: "Advance"
+  m_EditorClassIdentifier:
+  skillName: "进一格"
+  localizationKey: "skill.inner.advance"
+  innerMove: 31
+  mechanicStatusData: {fileID: 0}
+  maxUsesPerEnemyRound: 1
+  description: "棋兵迈过格线，离对岸又近了一步。"
+  skillCategory: 0
+  energyCost: 0
+  transformEnemyToStageIndex: -1
+  allowedEnemyStages: 01000000
+  targetPriorityMode: 1
+  targetPriorityStatusData: {fileID: 11400000, guid: a676db03e598850478a3bed23f9109a4, type: 2}
+  targetPriorityRequiredStacks: 1
+  minPower: 2
+  maxPower: 5
+  diceCount: 1
+  dicePowerRanges:
+  - minPower: 2
+    maxPower: 5
+  diceEffectSettings:
+  - damageEffects: []
+    statusEffects: []
+    powerModifiers:
+    - trigger: 3
+      useCondition: 1
+      condition: 3
+      targetStatusData: {fileID: 11400000, guid: a676db03e598850478a3bed23f9109a4, type: 2}
+      requiredStatusStacks: 1
+      requiredSpeedDifference: 2
+      powerBonus: 1
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  diceSkillCategories: 00000000

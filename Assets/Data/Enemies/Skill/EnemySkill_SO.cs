@@ -750,6 +750,7 @@ public class EnemySkill_SO : ScriptableObject
     [Tooltip("Skill display name.")]
     public string skillName = "Basic Attack";
     public string localizationKey;
+    public InnerMove innerMove;
     public BattleSkillMechanic mechanic;
     public EnemyData_SO mechanicEnemyData;
     public BattleStatus_SO mechanicStatusData;

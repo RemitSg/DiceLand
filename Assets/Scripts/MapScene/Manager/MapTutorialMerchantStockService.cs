@@ -31,7 +31,7 @@ public static class MapTutorialMerchantStockService
             for (int i = 0; i < tutorialBlueprint.materialRequirements.Count; i++)
             {
                 CraftingMaterialRequirement requirement = tutorialBlueprint.materialRequirements[i];
-                if (requirement == null || requirement.lootItem == null)
+                if (requirement == null || !LootItem_SO.CanBeSoldByMerchant(requirement.lootItem))
                     continue;
 
                 int amount = Mathf.Max(1, requirement.amount);
