@@ -39,7 +39,7 @@ MonoBehaviour:
   - passiveName: "心律"
     displayColorType: 2
     description: "回合开始时结算持续状态后，若剩余生命为奇数，进入收缩，速度 4 ~ 6。若为偶数，进入舒张，速度 1 ~ 3。"
-  enemyVisualScale: 0.579
+  enemyVisualScale: 0.552
   enemyForestAmbientBoost: 0.38
   skillPool:
   - {fileID: 11400000, guid: f74c579a5430afda21cb8706bad89afb, type: 2}

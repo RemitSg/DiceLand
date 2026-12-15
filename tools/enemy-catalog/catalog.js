@@ -309,7 +309,7 @@ function renderDetail(enemy) {
     ${enemy.description ? `<p class="description">${highlight(enemy.description)}</p>` : ''}
     ${enemy.english ? `<p class="description" lang="en">${highlight(enemy.english.description)}</p>` : ''}
     <div class="phase-list" aria-label="各形态速度与速度槽">
-      ${enemy.stages.map(stage => `<div class="phase"><strong>${escape(stage.name)}</strong><span>速度 ${escape(stage.speed)}</span><span>${stage.slots} 个速度槽</span></div>`).join('')}
+      ${enemy.stages.map(stage => `<div class="phase"><strong>${stage.portrait ? portrait(stage) : ''}${escape(stage.name)}</strong><span>速度 ${escape(stage.speed)}</span><span>${stage.slots} 个速度槽</span></div>`).join('')}
     </div>
   </section>
   <section id="skills" class="drawer-section">
@@ -392,8 +392,8 @@ function renderPrint() {
 
 $('enemy-total').textContent = enemies.length;
 $('skill-total').textContent = data.summary.related_unique_skills;
-const contentRevision = data.summary.latest_content_revision;
-$('snapshot-date').textContent = contentRevision ? `${contentRevision.date} 增量更新` : `${data.date} 数据快照`;
+const latestDate = [data.summary.latest_content_revision?.date, data.summary.latest_art_revision?.date].filter(Boolean).sort().at(-1);
+$('snapshot-date').textContent = latestDate ? `${latestDate} 增量更新` : `${data.date} 数据快照`;
 $('coverage').textContent = data.summary.coverage || `收录 ${data.date} 快照中的 ${enemies.length} 个敌人资产与 ${data.summary.related_unique_skills} 个关联技能。${data.date === '2026-10-26' ? '血孢子沿用此快照中的数值。' : ''}`;
 const statusRevision = data.summary.latest_status_mechanics_revision;
 if (statusRevision) $('coverage').textContent += ` ${statusRevision.date} 增量复核：${statusRevision.enemyNumbers.map(number => String(number).padStart(3, '0')).join('、')} 的眩晕机制。${statusRevision.scope}`;

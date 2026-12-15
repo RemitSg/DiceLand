@@ -39,7 +39,7 @@ MonoBehaviour:
   - passiveName: "超压"
     displayColorType: 2
     description: "同一回合内被玩家的攻击骰直接命中 4 次，下回合停机，速度固定为 1，仅保留 1 个速度槽。每场战斗最多触发 1 次。"
-  enemyVisualScale: 0.642
+  enemyVisualScale: 0.621
   enemyForestAmbientBoost: 0.38
   skillPool:
   - {fileID: 11400000, guid: 39688696c767150998db72c162aaf458, type: 2}

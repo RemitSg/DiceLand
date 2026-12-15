@@ -180,6 +180,9 @@ body:has(.drawer[open]) { overflow: hidden; }
 .phase-list { display: grid; gap: 6px; margin-top: 10px; }
 .phase { display: grid; grid-template-columns: minmax(90px, 1fr) 1fr 1fr; gap: 8px; padding: 8px 12px; border-radius: 6px; background: #e9eee2; font-size: 12px; }
 .phase span { color: var(--muted); }
+.phase:has(.portrait) { align-items: center; }
+.phase strong:has(.portrait) { display: flex; align-items: center; gap: 8px; }
+.phase .portrait { width: 52px; height: 52px; padding: 3px; }
 .rule-block { padding: 12px 15px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
 .rule-block + .rule-block { margin-top: 8px; }
 .rule-block h4 { margin: 0 0 6px; font-size: 12px; color: #536c58; }

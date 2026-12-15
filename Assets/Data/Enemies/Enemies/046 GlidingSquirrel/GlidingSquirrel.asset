@@ -29,7 +29,7 @@ MonoBehaviour:
   - passiveName: "兜住风"
     displayColorType: 2
     description: "「掠食」或「掩护」的攻击骰命中时，下回合改用「俯冲」。两只鼯鼠分别判定，不能连续俯冲。"
-  enemyVisualScale: 0.508
+  enemyVisualScale: 0.529
   enemyForestAmbientBoost: 0.38
   skillPool:
   - {fileID: 11400000, guid: 9254f64c1323ac122de3c6ec37df67c9, type: 2}

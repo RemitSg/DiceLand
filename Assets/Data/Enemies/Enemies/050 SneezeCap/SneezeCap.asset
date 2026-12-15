@@ -29,7 +29,7 @@ MonoBehaviour:
   - passiveName: "阿嚏！"
     displayColorType: 2
     description: "死亡时对其余存活的喷嚏菇各造成 3 点伤害。若战斗继续，下回合开始时使所有玩家角色获得 1 层中毒，中毒效果每回合最多触发 1 次。"
-  enemyVisualScale: 0.421
+  enemyVisualScale: 0.386
   enemyForestAmbientBoost: 0.38
   skillPool:
   - {fileID: 11400000, guid: 98087d117c4040961dbeddb47444f10b, type: 2}

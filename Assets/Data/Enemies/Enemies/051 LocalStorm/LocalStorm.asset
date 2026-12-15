@@ -29,7 +29,7 @@ MonoBehaviour:
   - passiveName: "强对流"
     displayColorType: 2
     description: "每名玩家角色每回合首次使用实际消耗至少 3 点能量的技能时，获得 2 层电流。按折扣后的实际消耗判定。"
-  enemyVisualScale: 0.627
+  enemyVisualScale: 0.692
   enemyForestAmbientBoost: 0.38
   skillPool:
   - {fileID: 11400000, guid: 4e4302a8dd596fe2105fcb192384066c, type: 2}

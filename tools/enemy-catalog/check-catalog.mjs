@@ -77,6 +77,17 @@ try {
   equal(new Set(await ids()), new Set(catalog.enemies.filter(enemy => enemy.number >= 37 && enemy.number <= 40).map(enemy => enemy.guid)));
   await fill('id:3001');
   equal(await ids(), [catalog.enemies.find(enemy => enemy.enemy_id === 3001).guid]);
+  const pawn = catalog.enemies.find(enemy => enemy.enemy_id === 5401);
+  await fill('id:5401');
+  await card(pawn.guid).click();
+  const phases = page.locator('#overview .phase img');
+  const stageImages = await phases.evaluateAll(images => Promise.all(images.map(async image => {
+    await image.decode();
+    return image.src;
+  })));
+  equal(stageImages, pawn.raw.stageSprites.map(stage => embedded.portraits[stage.stageSprite.guid]), '棋兵形态按升变顺序显示');
+  equal(new Set(stageImages).size, 2, '兵与后的立绘不同');
+  await page.locator('#close').click();
   await fill('#015');
   const twins = catalog.enemies.filter(enemy => enemy.number === 15);
   equal(new Set(await ids()), new Set(twins.map(enemy => enemy.guid)));

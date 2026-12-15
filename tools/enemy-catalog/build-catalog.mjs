@@ -42,7 +42,15 @@ assert.equal(snapshots.enemyCatalog.relatedUniqueSkills, uniqueSkills.size);
 assert.equal(snapshots.enemyCatalog.snapshotDate, catalog.summary.timestamp.slice(0, 10));
 
 const portraits = {};
-for (const guid of new Set(enemies.map(enemy => enemy.portrait).filter(Boolean))) {
+const portraitGuids = new Set(enemies.map(enemy => enemy.portrait).filter(Boolean));
+for (const {name, raw, stages} of catalog.enemies) {
+  for (const [index, stage] of stages.entries()) {
+    if (!stage.portrait) continue;
+    assert.equal(stage.portrait, raw.stageSprites[index].stageSprite.guid, `${name}「${stage.name}」形态立绘与资产不一致`);
+    portraitGuids.add(stage.portrait);
+  }
+}
+for (const guid of portraitGuids) {
   const sourcePath = sources[guid];
   assert.ok(sourcePath, `缺少 Sprite 源路径 ${guid}`);
   const bytes = await sharp(path.join(root, sourcePath)).trim()

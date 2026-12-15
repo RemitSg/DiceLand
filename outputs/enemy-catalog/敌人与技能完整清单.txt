@@ -1,5 +1,7 @@
 DiceLand：当前全部敌人和技能明细
 
+2026-12-15 美术增量。重绘内层 046–057 和 5401 的 14 张战斗立绘，含棋兵升变形态。按新轮廓校准 5 个敌人的显示倍率。立绘沿用原路径和 GUID。技能数值与投放规则不变。 同步 028–040 的 13 张掉落图标。仍收录 66 个敌人资产与 186 个关联技能，其余历史条目未重新导出。
+
 2026-12-14 内层增量。新增 8 组普通、4 组精英和 13 种禁售素材。累计 66 个敌人资产、65 个不同名称、186 个关联技能。其余历史记录未全量复核。
 主菜单图鉴按打包依赖重建，收录新敌人与新素材各 13 项。事件 031 已退出随机池，041–043 不在本次打包索引内，资产与离线记录保留。
 
@@ -3233,6 +3235,7 @@ GUID：4fb49cd5b05910aa69c4a808c3772662
 所属敌群：树梢滑翔 [兜风鼯鼠 ×2，groupID=46，Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset，GUID 897d434b227ed3be27d569a987b76f34]
 速属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset（GUID 897d434b227ed3be27d569a987b76f34）的 attributes，引用 Assets/Data/Loots/Attributes/Speed_Attribute.asset（GUID 9aa4715be30964e45af4e11e1cc3d447）。
 立绘：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/GlidingSquirrel.png（GUID 07ff11bac6bd96139faeb43d18d2fa67）
+战斗立绘倍率为 0.529（enemyVisualScale）。
 描述：林间野生动物。它把松果塞进腮帮子里当配重。飞得太快时，整张脸会被风吹到耳朵后面。
 英文：Gliding Squirrel — It stuffs pinecones into its cheeks for ballast. At top speed its face winds up somewhere behind its ears.
 
@@ -3311,6 +3314,7 @@ GUID：6737af8962c41f00187221dea469048f
 所属敌群：停工事故 [七号锅炉 ×1，groupID=47，Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset，GUID 8670d3717689059f3f83f57ffa077de0]
 炎属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset（GUID 8670d3717689059f3f83f57ffa077de0）的 attributes，引用 Assets/Data/Loots/Attributes/Flame_Attribute.asset（GUID c85c62eb0dfa0e84ca95b032b4718a50）。
 立绘：Assets/Data/Enemies/Enemies/047 BoilerSeven/BoilerSeven.png（GUID 3d4a1741a669699ef4c592326bb847df）
+战斗立绘倍率为 0.621（enemyVisualScale）。
 描述：蒸汽工业。它从废厂里拆下四只铁靴，拖着一段断管走了出来。出厂铭牌上写着「禁止敲打」。
 英文：Boiler No. 7 — It stole four iron boots from an abandoned factory and walked out dragging a broken pipe. Its brass plate reads “Do not strike.”
 
@@ -3418,6 +3422,7 @@ GUID：6b818299bceb0cf65ce25dd45ed5e717
 所属敌群：悬赏栏 [活通缉令 ×1，groupID=48，Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset，GUID dba3f024daa8953415ea4f8fcbca7c7b]
 暗属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset（GUID dba3f024daa8953415ea4f8fcbca7c7b）的 attributes，引用 Assets/Data/Loots/Attributes/Dark_Attribute.asset（GUID d1b4ed53851df2549bd58022556ca4be）。
 立绘：Assets/Data/Enemies/Enemies/048 LivingWarrant/LivingWarrant.png（GUID 691db163a4b4789b93108bccb9c4db3e）
+战斗立绘倍率为 0.594（enemyVisualScale）。
 描述：西部悬赏。一张被风吹走的通缉令，画像的位置挖了个洞。一支炭笔从背后探出来，等着给人画胡子。
 英文：Living Wanted Poster — A runaway wanted poster with a hole where the portrait should be. A charcoal pencil peeks out from behind, waiting to draw a mustache.
 
@@ -3495,6 +3500,7 @@ GUID：b29be6ea5d17e41f9b112c87bdcd2da0
 所属敌群：会走的海岸线 [灯塔寄居蟹 ×1，groupID=49，Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset，GUID 8697b526649913ea9a5b44b5252bf005]
 水属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset（GUID 8697b526649913ea9a5b44b5252bf005）的 attributes，引用 Assets/Data/Loots/Attributes/Water_Attribute.asset（GUID 10b5292773e80184294cee26c42baca4）。
 立绘：Assets/Data/Enemies/Enemies/049 LighthouseCrab/LighthouseCrab.png（GUID 2daba0b78c5181fee3b99e42e0034943）
+战斗立绘倍率为 0.622（enemyVisualScale）。
 描述：海岸奇观。礁石上的灯塔一夜之间向东挪了六里。守塔人直到退潮，才发现地基下露出八条腿。
 英文：Lighthouse Hermit Crab — The lighthouse moved six miles east overnight. Only at low tide did the keeper spot the eight legs underneath.
 
@@ -3575,6 +3581,7 @@ GUID：1411dbc5bcec7dd89b69ceece10f398d
 所属敌群：地下菌床 [喷嚏菇 ×3，groupID=50，Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset，GUID 624128de66e810f98973577619177a8d]
 毒属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset（GUID 624128de66e810f98973577619177a8d）的 attributes，引用 Assets/Data/Loots/Attributes/Poison_Attribute.asset（GUID d4ed7fcdaf0e4f7fa153118a4219a68f）。
 立绘：Assets/Data/Enemies/Enemies/050 SneezeCap/SneezeCap.png（GUID 688d7701cf6d1cd2792ad50dacb68625）
+战斗立绘倍率为 0.386（enemyVisualScale）。
 描述：地下菌群。三顶菌伞共用一条菌丝。左边那只鼻子痒，右边那只已经把眼睛闭上了。
 英文：Sneeze Cap — Three caps share one thread of mycelium. The one on the left gets an itchy nose and the one on the right has already closed its eyes.
 
@@ -3653,6 +3660,7 @@ GUID：8c12632144506a181ca824d71c525750
 所属敌群：方圆三步 [局部雷雨 ×1，groupID=51，Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset，GUID 41e7cb2ab03f1b53c1b211c153a32818]
 电属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset（GUID 41e7cb2ab03f1b53c1b211c153a32818）的 attributes，引用 Assets/Data/Loots/Attributes/Electricity_Attribute.asset（GUID a742c086ed6eff94596369d54c93b633）。
 立绘：Assets/Data/Enemies/Enemies/051 LocalStorm/LocalStorm.png（GUID aff7b83441765045b0fe0f1ac8d66861）
+战斗立绘倍率为 0.692（enemyVisualScale）。
 描述：异常天气。一朵小到只够淋湿一个人的乌云。你刚把伞借给队友，它就飘到了队友头上。
 英文：Local Thunderstorm — A rain cloud just big enough to drench one person. As soon as you lend someone your umbrella, it follows them.
 
@@ -3747,6 +3755,7 @@ GUID：f517f92c92a43f29b831aefc714ac2df
 所属敌群：急诊室失物 [出逃心脏 ×1，groupID=52，Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset，GUID 0c83add380eddffb38caf55534e76b91]
 血属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset（GUID 0c83add380eddffb38caf55534e76b91）的 attributes，引用 Assets/Data/Loots/Attributes/Blood_Attribute.asset（GUID 7410f76d819bb1845b5681798475b133）。
 立绘：Assets/Data/Enemies/Enemies/052 RunawayHeart/RunawayHeart.png（GUID 074a04ca724cce775b72ca6e7e998c26）
+战斗立绘倍率为 0.552（enemyVisualScale）。
 描述：怪诞医学。病床空了，病号服还在。一颗心脏拖着听诊器蹦下楼梯，每跳一步，地上就多一道心电图。
 英文：Runaway Heart — An empty hospital gown lies on the bed. A heart bounces down the stairs trailing a stethoscope, leaving a cardiogram on every step.
 
@@ -3826,6 +3835,7 @@ GUID：ca2e79f617fda2db2c283154803d25c5
 所属敌群：第一次值班 [实习天使 ×1，groupID=53，Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset，GUID 066ba32844b48e1782a8c40041e73500]
 光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset（GUID 066ba32844b48e1782a8c40041e73500）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
 立绘：Assets/Data/Enemies/Enemies/053 TraineeAngel/TraineeAngel.png（GUID 7c60ac7229bf484f081172c55e15e0f6）
+战斗立绘倍率为 0.62（enemyVisualScale）。
 描述：天堂职场喜剧。她把急救流程夹在光环上。第一行写着「优先处理伤势最重者」。第二行被夹子挡住了。
 英文：Angel Intern — Her halo holds the first aid instructions. The first line says to treat the worst injury first. The clip covers the second line.
 
@@ -3905,6 +3915,7 @@ GUID：13ac074123e50bbdc2e67442154e6ada
 所属敌群：一步之遥 [残局黑王 ×1、棋兵 ×2，groupID=54，Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset，GUID b621a6947eb5c8912241bf56db043592]
 无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
 立绘：Assets/Data/Enemies/Enemies/054 EndgameKing/EndgameKing.png（GUID a5ef62a6c1b52948aa4d2a88724e8186）
+战斗立绘倍率为 0.57（enemyVisualScale）。
 描述：国际象棋。只剩三枚黑棋的棋盘立了起来。国王站在原地，两个小兵的影子已经戴上了王冠。
 英文：Black King — The chessboard stands on end. Three black pieces remain. The king stands still, but both pawns already cast crowned shadows.
 
@@ -3983,6 +3994,7 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 所属敌群：空场冠军赛 [红角拳王 ×1，groupID=55，Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset，GUID 6ceafaef7c62a01baad224d55e074f40]
 血属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset（GUID 6ceafaef7c62a01baad224d55e074f40）的 attributes，引用 Assets/Data/Loots/Attributes/Blood_Attribute.asset（GUID 7410f76d819bb1845b5681798475b133）。
 立绘：Assets/Data/Enemies/Enemies/055 RedCornerChampion/RedCornerChampion.png（GUID 60017a908255d44312549c477153addb）
+战斗立绘倍率为 0.69（enemyVisualScale）。
 描述：职业拳击。老拳手的腰带上嵌着一块翻页计分牌。每次有人格挡成功，台下就传来两声掌声，尽管观众席是空的。
 英文：Red Corner Champion — The old boxer wears a scoreboard on his belt. Every successful block draws two claps from the empty seats.
 
@@ -4093,6 +4105,7 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 所属敌群：最后一笔 [壁上墨龙 ×1，groupID=56，Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset，GUID cc12adb7c01b56e18d47e2d5e9fcc6bf]
 暗属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset（GUID cc12adb7c01b56e18d47e2d5e9fcc6bf）的 attributes，引用 Assets/Data/Loots/Attributes/Dark_Attribute.asset（GUID d1b4ed53851df2549bd58022556ca4be）。
 立绘：Assets/Data/Enemies/Enemies/056 InkDragon/InkDragon.png（GUID f2ba873b7c5bb5f012b8b6f1380087cd）
+战斗立绘倍率为 0.71（enemyVisualScale）。
 描述：水墨神话。两只眼睛处各留了一圈白。画师倒在墙根，手里的笔却悬在半空，笔尖还挂着最后一滴墨。
 英文：Ink Dragon — Two empty circles mark the eyes. The painter lies at the foot of the wall, but the brush still hangs in midair, holding one final drop of ink.
 
@@ -4223,6 +4236,7 @@ GUID：a29efeaa0f731f6cfa565c5b1d6210eb
 所属敌群：低空月食 [走失的月亮 ×1，groupID=57，Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset，GUID c2a7bdb7771c97b9d3e9d37be71f9c1f]
 光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset（GUID c2a7bdb7771c97b9d3e9d37be71f9c1f）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
 立绘：Assets/Data/Enemies/Enemies/057 LostMoon/LostMoon.png（GUID c8b4e7c750db074b4bbaa9ce82924ecf）
+战斗立绘倍率为 0.69（enemyVisualScale）。
 描述：宇宙异象。一颗小月亮卡在离地三尺的地方，坑洞里还有一把插歪的小旗。夜色一变，脚边的石头开始往天上掉。
 英文：Lost Moon — A small moon hangs three feet off the ground. A crooked flag sticks out of a crater. At dusk pebbles start falling skyward.
 
@@ -4316,6 +4330,7 @@ GUID：a7b671ca10630d302729b64f24cccfa4
 所属敌群：一步之遥 [残局黑王 ×1、棋兵 ×2，groupID=54，Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset，GUID b621a6947eb5c8912241bf56db043592]
 无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
 立绘：Assets/Data/Enemies/Enemies/5401 ChessPawn/ChessPawn.png（GUID 44cead1e2f4b7a213b257e8ebb2509af）
+战斗立绘倍率为 0.36（enemyVisualScale），兵与后共用该倍率。
 描述：它在棋盘边缘停了一下，终于轮到它选自己的名字了。
 英文：Pawn — It pauses at the edge of the board. At last it can choose its own name.
 

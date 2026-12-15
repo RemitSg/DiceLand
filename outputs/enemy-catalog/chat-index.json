@@ -1468,7 +1468,8 @@
       "俯冲"
     ],
     "granted_to_player": [],
-    "enemy_visual_scale": 0.508,
+    "enemy_visual_scale": 0.529,
+    "visual_scale_note": "战斗立绘倍率为 0.529（enemyVisualScale）。",
     "english_name": "Gliding Squirrel",
     "english_skills": [
       "Forage",
@@ -1508,7 +1509,8 @@
       "泄压"
     ],
     "granted_to_player": [],
-    "enemy_visual_scale": 0.642,
+    "enemy_visual_scale": 0.621,
+    "visual_scale_note": "战斗立绘倍率为 0.621（enemyVisualScale）。",
     "english_name": "Boiler No. 7",
     "english_skills": [
       "Smoke Vent",
@@ -1606,7 +1608,8 @@
       "大喷嚏"
     ],
     "granted_to_player": [],
-    "enemy_visual_scale": 0.421,
+    "enemy_visual_scale": 0.386,
+    "visual_scale_note": "战斗立绘倍率为 0.386（enemyVisualScale）。",
     "english_name": "Sneeze Cap",
     "english_skills": [
       "Spore Dust",
@@ -1639,7 +1642,8 @@
       "落雷"
     ],
     "granted_to_player": [],
-    "enemy_visual_scale": 0.627,
+    "enemy_visual_scale": 0.692,
+    "visual_scale_note": "战斗立绘倍率为 0.692（enemyVisualScale）。",
     "english_name": "Local Thunderstorm",
     "english_skills": [
       "Rain Shower",
@@ -1678,7 +1682,8 @@
       "回流"
     ],
     "granted_to_player": [],
-    "enemy_visual_scale": 0.579,
+    "enemy_visual_scale": 0.552,
+    "visual_scale_note": "战斗立绘倍率为 0.552（enemyVisualScale）。",
     "english_name": "Runaway Heart",
     "english_skills": [
       "Heart Leap",
@@ -1876,12 +1881,14 @@
       {
         "number": 1,
         "name": "兵",
+        "portrait": "44cead1e2f4b7a213b257e8ebb2509af",
         "speed": "1–3",
         "slots": 1
       },
       {
         "number": 2,
         "name": "后",
+        "portrait": "31f66c55ab7c6aac2b651f87fb98b3a1",
         "speed": "4–6",
         "slots": 1
       }
@@ -1895,6 +1902,7 @@
     ],
     "granted_to_player": [],
     "enemy_visual_scale": 0.36,
+    "visual_scale_note": "战斗立绘倍率为 0.36（enemyVisualScale），兵与后共用该倍率。",
     "english_name": "Pawn",
     "english_skills": [
       "Advance",
