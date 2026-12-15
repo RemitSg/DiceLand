@@ -144,6 +144,8 @@ public class EnemyData_SO : ScriptableObject
 
     public InnerEnemyKind innerKind;
     public BattleStatus_SO innerPassiveStatus;
+    [Tooltip("Alternate idle while an inner passive is active. Does not change the stage, speed or skill pool.")]
+    public Sprite innerPassiveSprite;
     public int enemyID;
     public string enemyName;
     public string localizationKey;

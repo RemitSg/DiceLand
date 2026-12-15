@@ -112,6 +112,49 @@ public sealed class InnerEnemyBattleTests
     }
 
     [Test]
+    public void EachEnemyDieHasItsOwnPoseAndOnlyTheDragonChangesWhenPainted()
+    {
+        var poses = new HashSet<Sprite>();
+        foreach (var data in Groups.SelectMany(g => g.enemies).Distinct())
+        {
+            if (data.StageCount > 1)
+                Assert.AreNotSame(data.GetStageSprite(0), data.GetStageSprite(1), data.name);
+            foreach (var skill in data.skillPool)
+            {
+                Assert.AreEqual(skill.diceCount, skill.dicePresentationSettings.Length, skill.name);
+                for (int i = 0; i < skill.diceCount; i++)
+                {
+                    var fx = skill.GetDicePresentationSettings(i);
+                    var pose = fx.skillSpriteOverride;
+                    Assert.NotNull(pose, skill.name);
+                    Assert.IsTrue(poses.Add(pose), pose.name);
+                    Assert.AreNotSame(data.enemySprite, pose);
+                    Assert.AreEqual(data.enemySprite.rect.size, pose.rect.size, pose.name);
+                    Assert.AreEqual(data.enemySprite.pivot, pose.pivot, pose.name);
+                    Assert.AreEqual(data.enemySprite.pixelsPerUnit, pose.pixelsPerUnit, pose.name);
+                    Assert.IsTrue(fx.overrideSkillSpriteDuration);
+                    Assert.AreEqual(0.5f, fx.skillSpriteDuration);
+                }
+            }
+        }
+        Assert.AreEqual(79, poses.Count);
+
+        StartFight(56);
+        var paint = ally.GetAvailableSkills().Single(s => s.innerMove == InnerMove.PaintEye);
+        Assert.IsNull(paint.GetDicePresentationSettings(0).skillSpriteOverride);
+        var slot = ally.SpeedButtons[0];
+        Assert.IsTrue(ally.SetSelectedSkillIndexForButton(slot, Array.IndexOf(ally.GetAvailableSkills(), paint)));
+        Assert.IsTrue(slot.TryAssignTarget(Enemy.SpeedButtons[0]));
+        ally.ActivateSelectedSkillForButton(slot);
+        Assert.AreSame(Enemy.enemyData.enemySprite, Enemy.GetCurrentStageSprite());
+        Invoke("OnInnerPlayerAction", ally, Enemy, slot);
+        Assert.NotNull(Enemy.enemyData.innerPassiveSprite);
+        Assert.AreSame(Enemy.enemyData.innerPassiveSprite, Enemy.GetCurrentStageSprite());
+        Assert.AreEqual(0, Enemy.CurrentStageIndex);
+        Assert.AreEqual(2, Enemy.TakeAttackDiceDamage(8, 0, 8));
+    }
+
+    [Test]
     public void ExclusiveDropsAreUniqueGuaranteedAndCannotBeBoughtEvenFromSavedStock()
     {
         var catalogue = AssetDatabase.LoadAssetAtPath<MerchantCatalog_SO>("Assets/Data/Economy/MerchantCatalog.asset");
@@ -211,7 +254,9 @@ public sealed class InnerEnemyBattleTests
         Next();
         Assert.AreEqual(InnerMove.Dive, Move());
         Assert.AreEqual(InnerMove.Dive, Move(0, 1));
+        Assert.IsTrue(foes.All(e => e.GetCurrentStageSprite() == e.enemyData.innerPassiveSprite));
         Next();
+        Assert.IsTrue(foes.All(e => e.GetCurrentStageSprite() == e.enemyData.enemySprite));
         Assert.AreEqual(InnerMove.Forage, Move());
         Assert.AreEqual(InnerMove.Cover, Move(0, 1));
     }
@@ -226,11 +271,13 @@ public sealed class InnerEnemyBattleTests
         Assert.AreEqual(0, ally.GetStatusStacks("targetTemp"));
         Next();
         Assert.AreEqual(1, ally.GetStatusStacks("targetTemp"));
+        Assert.AreSame(Enemy.enemyData.innerPassiveSprite, Enemy.GetCurrentStageSprite());
         int before = ally.CurrentHP;
         Trigger(1, 1, EnemySkill_SO.DiceEffectTrigger.OnHit);
         Assert.AreEqual(before - 2, ally.CurrentHP);
         Next();
         Assert.AreEqual(0, ally.GetStatusStacks("targetTemp"));
+        Assert.AreSame(Enemy.enemyData.enemySprite, Enemy.GetCurrentStageSprite());
     }
 
     [Test]
@@ -328,10 +375,12 @@ public sealed class InnerEnemyBattleTests
         Assert.AreEqual(1, Enemy.Speed);
         Assert.AreEqual(1, Enemy.SpeedButtons.Count);
         Assert.AreEqual(InnerMove.Vent, Move());
+        Assert.AreSame(Enemy.enemyData.GetStageSprite(1), Enemy.GetCurrentStageSprite());
         int hp = Enemy.CurrentHP;
         Next();
         Assert.AreEqual(hp - 3, Enemy.CurrentHP);
         Assert.AreEqual(InnerMove.Furnace, Move(2));
+        Assert.AreSame(Enemy.enemyData.innerPassiveSprite, Enemy.GetCurrentStageSprite());
         for (int i = 0; i < 4; i++) Enemy.TakeAttackDiceDamage(1, 0, 1);
         Next();
         Assert.AreEqual(3, Enemy.SpeedButtons.Count);
@@ -343,10 +392,13 @@ public sealed class InnerEnemyBattleTests
         StartFight(49);
         Assert.AreEqual(InnerMove.Ebb, Move(1));
         Assert.AreEqual(3, Enemy.TakeDamage(3));
+        Assert.AreSame(Enemy.enemyData.enemySprite, Enemy.GetCurrentStageSprite());
         Assert.AreEqual(0, Enemy.TakeAttackDiceDamage(2, 0, 2));
+        Assert.AreSame(Enemy.enemyData.innerPassiveSprite, Enemy.GetCurrentStageSprite());
         Assert.AreEqual(4, Enemy.TakeAttackDiceDamage(4, 0, 4));
         Next();
         Assert.AreEqual(InnerMove.Ebb, Move(1));
+        Assert.AreSame(Enemy.enemyData.enemySprite, Enemy.GetCurrentStageSprite());
         Next();
         Assert.AreEqual(InnerMove.Surge, Move(1));
     }
@@ -375,6 +427,7 @@ public sealed class InnerEnemyBattleTests
         Assert.AreEqual(InnerMove.Leap, Move());
         Next();
         Assert.AreEqual(InnerMove.Reflow, Move());
+        Assert.AreSame(Enemy.enemyData.GetStageSprite(1), Enemy.GetCurrentStageSprite());
         Assert.LessOrEqual(Enemy.Speed, 3);
     }
 
@@ -420,6 +473,7 @@ public sealed class InnerEnemyBattleTests
         Next();
         Assert.IsFalse(ally.IsTemporarySkill(skill));
         Assert.AreEqual(1, Enemy.CurrentStageIndex);
+        Assert.AreSame(Enemy.enemyData.GetStageSprite(1), Enemy.GetCurrentStageSprite());
         Assert.AreEqual(2, Enemy.SpeedButtons.Count);
         Assert.AreEqual(10, Enemy.TakeAttackDiceDamage(10, 0, 10));
     }

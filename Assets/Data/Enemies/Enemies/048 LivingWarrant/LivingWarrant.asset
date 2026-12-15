@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   innerKind: 3
   innerPassiveStatus: {fileID: 11400000, guid: a676db03e598850478a3bed23f9109a4, type: 2}
+  innerPassiveSprite: {fileID: 21300000, guid: a79bf36b30b229acf1c2cc6d274df30b, type: 3}
   enemyID: 48
   enemyName: "活通缉令"
   localizationKey: "enemy.inner.warrant"

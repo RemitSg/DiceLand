@@ -311,6 +311,9 @@ function renderDetail(enemy) {
     <div class="phase-list" aria-label="各形态速度与速度槽">
       ${enemy.stages.map(stage => `<div class="phase"><strong>${stage.portrait ? portrait(stage) : ''}${escape(stage.name)}</strong><span>速度 ${escape(stage.speed)}</span><span>${stage.slots} 个速度槽</span></div>`).join('')}
     </div>
+    ${enemy.passive_visual ? `<div class="passive-visual">${portrait(enemy.passive_visual)}
+      <div><strong>${escape(enemy.passive_visual.label)}</strong><div>${escape(enemy.passive_visual.condition)}</div></div>
+    </div>` : ''}
   </section>
   <section id="skills" class="drawer-section">
     <div class="section-heading"><h3>技能</h3><p>${enemy.skills.length} 个关联技能</p></div>
@@ -392,7 +395,8 @@ function renderPrint() {
 
 $('enemy-total').textContent = enemies.length;
 $('skill-total').textContent = data.summary.related_unique_skills;
-const latestDate = [data.summary.latest_content_revision?.date, data.summary.latest_art_revision?.date].filter(Boolean).sort().at(-1);
+const latestDate = [data.summary.latest_content_revision?.date, data.summary.latest_art_revision?.date,
+  data.summary.latest_presentation_revision?.date].filter(Boolean).sort().at(-1);
 $('snapshot-date').textContent = latestDate ? `${latestDate} 增量更新` : `${data.date} 数据快照`;
 $('coverage').textContent = data.summary.coverage || `收录 ${data.date} 快照中的 ${enemies.length} 个敌人资产与 ${data.summary.related_unique_skills} 个关联技能。${data.date === '2026-10-26' ? '血孢子沿用此快照中的数值。' : ''}`;
 const statusRevision = data.summary.latest_status_mechanics_revision;

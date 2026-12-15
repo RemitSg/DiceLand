@@ -46,6 +46,7 @@ public class BattleEnemyController : MonoBehaviour
     public event Action<BattleEnemyController> Died;
     public event Action<BattleEnemyController, int> BurnChanged;
     public event Action<BattleEnemyController> StatusChanged;
+    internal event Action<SpriteRenderer> StageVisualChanging;
 
     private readonly List<BattleStatusRuntimeEntry> statusEntries = new List<BattleStatusRuntimeEntry>();
     private readonly List<PendingBattleStatusApplication> pendingStatusApplications = new List<PendingBattleStatusApplication>();
@@ -821,7 +822,17 @@ public class BattleEnemyController : MonoBehaviour
 
     public Sprite GetCurrentStageSprite()
     {
+        if (Inner?.PassiveSprite != null)
+            return Inner.PassiveSprite;
         return enemyData != null ? enemyData.GetStageSprite(CurrentStageIndex) : null;
+    }
+
+    internal void RefreshPassiveVisual(Sprite previousIdle)
+    {
+        // Passive variants use the same canvas and pivot. Let any die pose finish first.
+        SpriteRenderer renderer = FindPrimaryBodyRenderer(transform);
+        if (renderer != null && renderer.sprite == previousIdle)
+            renderer.sprite = GetCurrentStageSprite();
     }
 
     private int ApplyIncomingDamageStatusModifiers(int baseDamage)
@@ -2064,6 +2075,8 @@ public class BattleEnemyController : MonoBehaviour
         if (renderer == null)
             return;
 
+        // End any temporary die pose before deriving the new stage's scale and anchor.
+        StageVisualChanging?.Invoke(renderer);
         Sprite sprite = GetCurrentStageSprite();
         renderer.sprite = sprite;
         if (sprite != null)

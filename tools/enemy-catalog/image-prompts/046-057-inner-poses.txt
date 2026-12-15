@@ -1,0 +1,205 @@
+DiceLand 内层逐骰姿态、阶段与被动态立绘 · 2026-12-15
+使用内置 ImageGen，透明背景。每张图集分别输入下列通用提示及分组提示，参考图为游戏内正式待机立绘。
+分组按角色排列，墨龙分成墙上、离墙两组。棋兵与黑王同组。格号从 1 开始，按行从左到右计数。
+只列出实际使用的格子。正式精灵图按比例适配 512 × 512 透明画布，落地角色对齐足底，保留原有朝向和像素密度。
+79 张技能姿态分别挂在对应骰子上。3 张第二阶段立绘由 stageSprites 选择，5 张被动态立绘由 innerPassiveSprite 选择。
+玩家发动「点睛」后使用墨龙的「朱笔点睛」立绘，下一回合离墙时切换为「离墙」立绘。
+
+通用提示
+Use case: identity-preserve. One production transparent PNG combat pose atlas for the indie game DiceLand. MATCH the supplied character reference EXACTLY in every cell: same silhouette details, palette, proportions and Japanese dark-fantasy RPG ink style, fine black line, sharply cel shaded, no added design elements. Draw a series of different expressive ACTION POSES of the SAME character. Each must read as a distinct pose even when tiny. Each faces LEFT. Include whole character from top to bottom with all limbs, tails, effects and feet. NEAT GRID, no border. Every sprite isolated at its cell center, fits well INSIDE its square with 12% EMPTY TRANSPARENT PADDING ALL FOUR SIDES. Leave clearly empty horizontal and vertical gutters for automatic cutting. Never clip or touch the adjacent character. All effects drawn close to the body. NO floor, scenery, shadows on ground, text, label, UI, watermark, frames or guide lines. Fully transparent alpha background.
+
+046 GlidingSquirrel
+Assets/Data/Enemies/Enemies/046 GlidingSquirrel/GlidingSquirrel.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+Grey brown red-eyed flying squirrel with bushy plume tail and torn blue-gray wing membranes, bulging acorn cheeks.
+Row one left to right: 1 flat low skimming snarl, one foreclaw reaching forward with three claw marks. 2 air-braking, body twisted up, folding both membranes in tightly around chest, tail flips up. 3 crouched behind a single enormous tail curved around its front like a furry shield.
+Row two left to right: 4 turns and lunges to bite left, mouth wide, claws gathered underneath, tail curves down. 5 steep nose-down dive to lower left, its two gliding membranes fully flared into a kite. 6 final diving strike, limbs streamlined, incisors out, narrow silhouette with a few cool gray speed strokes behind. One complete animal per cell, generous empty margins.
+格 1  掠食 第 1 骰  掠翅扑抓  Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Forage_1.png
+格 2  掠食 第 2 骰  收翼急停  Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Forage_2.png
+格 3  掩护 第 1 骰  卷尾掩护  Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Cover_1.png
+格 4  掩护 第 2 骰  回身反咬  Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Cover_2.png
+格 5  俯冲 第 1 骰  展翼下扑  Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Dive_1.png
+格 6  俯冲 第 2 骰  贴地疾掠  Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Dive_2.png
+
+047 BoilerSeven
+Assets/Data/Enemies/Enemies/047 BoilerSeven/BoilerSeven.png
+SQUARE 1:1 PNG. Exactly NINE full sprites. 3 equal columns x 3 equal rows, evenly spaced.
+Walking riveted iron boiler beast, exactly the same four angular mechanical legs, hot grille and bent chimney, gauge, brass plumbing, 7 plate as the reference. No face.
+Top row: 1 bends forward blasting dark sooty smoke with red sparks left out of the pipe. 2 crouches and deflects with an iron shovel of coal held on a hinged arm over the grate. 3 leans back and thrusts one glowing red hot boot far forward in a kick.
+Middle row: 4 casts the hinged furnace grate wide open revealing bright coals. 5 spreads its legs, open door emits one fierce orange jet to the left. 6 mostly collapsed, with a short violent hiss of white steam blasting from its safety valve, fire nearly out.
+Bottom row: 7 Shutdown idle: COLD DARK lifeless grille, no light or smoke. Pressure gauge shattered and bent, all four legs folded and body sunken all the way down. 8 running with broken pressure gauge but legs upright, renewed fire. 9 running under extreme pressure, a few red sparks. Keep every pose contained.
+格 1  排烟 第 1 骰  弯管排烟  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Smoke_1.png
+格 2  上煤 第 1 骰  铲煤架挡  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Stoke_1.png
+格 3  铁靴 第 1 骰  铁靴前踢  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Boot_1.png
+格 4  开炉 第 1 骰  拍开炉门  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Furnace_1.png
+格 5  开炉 第 2 骰  烈焰喷发  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Furnace_2.png
+格 6  泄压 第 1 骰  泄压喷汽  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Vent_1.png
+格 7  停机  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Shutdown.png
+
+048 LivingWarrant
+Assets/Data/Enemies/Enemies/048 LivingWarrant/LivingWarrant.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+Possessed parchment warrant. Keep antique dirty off-white sheet with head shaped hole of empty transparent space, narrow black frame motifs, three small stars below, long torn paper fingers and single thick black charcoal pencil.
+Top row left to right: 1 Lunges, charcoal pencil darts diagonally down left making a curved black stroke. 2 Wide blocking formation, parchment opens completely facing the camera and curls in at bottom, pencil upright. 3 Charcoal pencil has drawn a rough dark ring around a mysterious shadowy featureless head in the hole, paper leaping forward.
+Bottom row: 4 Parchment folds into a V striking with two long reaching sharp claws leftward. 5 Curls defensively into a tight upright scroll on the left, paper talons wrapped around like a fist. 6 Snaps open horizontally like a whip, left paper corner stabs sharply left. Keep starring motifs tiny, no words.
+格 1  验明正身 第 1 骰  炭笔描边  Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Identify_1.png
+格 2  验明正身 第 2 骰  展纸格挡  Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Identify_2.png
+格 3  领赏 第 1 骰  圈定画像  Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Collect_1.png
+格 4  领赏 第 2 骰  双角扑卷  Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Collect_2.png
+格 5  卷边 第 1 骰  卷边缠挡  Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Curl_1.png
+格 6  卷边 第 2 骰  弹纸抽击  Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Curl_2.png
+
+049 LighthouseCrab
+Assets/Data/Enemies/Enemies/049 LighthouseCrab/LighthouseCrab.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+The exact same dark rust-red spiky hermit crab carrying a whole stone lighthouse with glowing amber lamp and hanging olive kelp.
+Top row from left: 1 standing high, swings one giant open claw forward in long horizontal swipe. 2 crouched low, its powerful claw clamped shut in a crescent of turquoise spray. 3 tucks body behind both crossed folded shield-like claws, little foam curving back.
+Bottom row: 4 defensive counter, braces low with a claw hooked up like a trap just inside a curling retreating wave. 5 tower light sweeps a short golden beam to left, a single rising teal wave on the left. 6 lunges with both claws as a cresting foamy wave rolls down-left over its back, tower stays fully visible. Contain the water and all appendages in each cell.
+格 1  横钳 第 1 骰  横钳扫水  Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Pincer_1.png
+格 2  横钳 第 2 骰  合钳回击  Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Pincer_2.png
+格 3  退潮 第 1 骰  双钳抱守  Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Ebb_1.png
+格 4  退潮 第 2 骰  回钳架挡  Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Ebb_2.png
+格 5  潮涌 第 1 骰  灯扫浪起  Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Surge_1.png
+格 6  潮涌 第 2 骰  卷浪扑击  Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Surge_2.png
+
+050 SneezeCap
+Assets/Data/Enemies/Enemies/050 SneezeCap/SneezeCap.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+The fungal creature as supplied with one large torn dusty-purple cap and smaller caps from a twisted ivory root body. No eyes or face, same pair of holes that release spores.
+Top row: 1 stem tilted forward exhaling a cone of golden pollen to left. 2 compresses into a very low sturdy mushroom dome protecting roots with its cap. 3 sudden rising burst, swollen pale gills and a short puff of yellow powder on the left.
+Bottom row: 4 Huge inhalation, bent back, mushroom cap flipped up revealing radiating gills and levitating roots. 5 Giant sneeze, entire body recoils to right, roots flung into the air behind a vivid compact blast of mustard spores to left. 6 upright shudder after sneezing. Each is an isolated body, with very clear gaps.
+格 1  喷粉 第 1 骰  抖伞喷粉  Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Spores_1.png
+格 2  憋气 第 1 骰  压伞屏息  Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Hold_1.png
+格 3  憋气 第 2 骰  鼓褶反喷  Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Hold_2.png
+格 4  大喷嚏 第 1 骰  翻伞蓄势  Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Sneeze_1.png
+格 5  大喷嚏 第 2 骰  离地喷嚏  Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Sneeze_2.png
+
+051 LocalStorm
+Assets/Data/Enemies/Enemies/051 LocalStorm/LocalStorm.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+The provided dark indigo angular storm cloud elemental. Draw distinct dynamic silhouettes, preserve blue-white and violet lighting. Keep cloud and its discharges complete and concise in each cell. NO eyes, characters, face, floor or water level.
+Top row: 1 streamlined fast cloud shooting a spray of long diagonal blue rain shards to lower left, no main lightning bolt. 2 tall upright cloud with dense curving shield-like electrified rain curtain in front of it. 3 compact swirling cluster of clouds ringed by fine jagged blue static sparks reaching left.
+Bottom row: 4 almost circular dark clouds swelling apart with a flash of white-blue inside and thin concussive rings. 5 bolts merge into one intense thick forked bolt plunging down-left from tightly packed thunderhead. 6 aftershock with dim sparks. Large gaps, tips of effects neatly contained.
+格 1  阵雨 第 1 骰  斜雨疾落  Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Shower_1.png
+格 2  阵雨 第 2 骰  雨幕护身  Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Shower_2.png
+格 3  静电 第 1 骰  电弧缠绕  Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/StaticCharge_1.png
+格 4  闷雷 第 1 骰  云心震响  Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Rumble_1.png
+格 5  落雷 第 1 骰  引雷下击  Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Lightning_1.png
+
+052 RunawayHeart
+Assets/Data/Enemies/Enemies/052 RunawayHeart/RunawayHeart.png
+SQUARE 1:1 PNG. Exactly NINE full sprites. 3 equal columns x 3 equal rows, evenly spaced.
+Same stylized animated dark-crimson heart monster with brass stethoscope wound around it and curved vessel limbs. No face, no gore. Keep reddish glow sharp and close.
+Row 1: 1 coils up tightly for a leap, a short red zigzag of energy to its right. 2 extends, beating violently as it rams diagonally toward left, stethoscope trailing back. 3 Springs upward tilted left above stretched vessel-legs, pronounced angular scarlet ECG heartbeat on the left.
+Row 2: 4 vessels intertwine in front as a taut crimson shield with the stethoscope pressed flat. 5 pulls dark veins around itself into a closed protective cocoon. 6 unfurls from the compressed state sending out a thick vessel like a whip lashing left.
+Row 3: 7 alternate IDLE relaxed full expanded phase: horizontal broad swollen deep burgundy heart almost plum purple, a very low muted ECG line, veins relaxed, long curly vessel feet hanging down placidly, soft pale blue-violet vein highlights instead of vivid red, stethoscope hanging slack. 8 relaxed phase variant glowing cool blue veins. 9 contracted phase, narrow elongated and bright red highlights. No extras.
+格 1  猛跳 第 1 骰  蜷缩蓄跳  Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Leap_1.png
+格 2  猛跳 第 2 骰  猛跃冲撞  Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Leap_2.png
+格 3  搏动 第 1 骰  纵身搏动  Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Pulse_1.png
+格 4  搏动 第 2 骰  绷脉格挡  Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Pulse_2.png
+格 5  回流 第 1 骰  收脉回护  Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Reflow_1.png
+格 6  回流 第 2 骰  血管鞭扫  Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Reflow_2.png
+格 8  舒张  Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Relaxed.png
+
+053 TraineeAngel
+Assets/Data/Enemies/Enemies/053 TraineeAngel/TraineeAngel.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+One and the same young adult angel field medic, keep adult proportions 7 heads tall and complete dark boots. Match her ash-brown bob, clipped note on delicate brass halo, dark teal medical book with pale cross, tall ivory coat, feather wings, satchel, gloves, long dark teal scarf. Always facing left, keep wings compact.
+Top row: 1 steps and swings closed book down toward left in an emphatic sweeping blow. 2 braces behind book held vertically in front of her face like a shield. 3 kneels down on one knee offering healing with an extended gloved hand, tiny golden light, unfurling bandage ribbon.
+Bottom row: 4 lunges left with medical book thrust forward in both hands. 5 standing sternly with open book in one hand casting a red circular seal in front with other outstretched palm. 6 decisive wide stance, thrusting an open palm toward left, book tucked under other arm, a few gold radiating lines and feathers. No other figures or letters. No cropping.
+格 1  敲病历板 第 1 骰  挥板下击  Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Chart_1.png
+格 2  敲病历板 第 2 骰  病历挡面  Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Chart_2.png
+格 3  紧急救护 第 1 骰  跪地救护  Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Rescue_1.png
+格 4  紧急救护 第 2 骰  推板复查  Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Rescue_2.png
+格 5  补考 第 1 骰  翻页盖章  Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Retest_1.png
+格 6  补考 第 2 骰  前掌示范  Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Retest_2.png
+
+054 残局黑王与 5401 棋兵
+Assets/Data/Enemies/Enemies/054 EndgameKing/EndgameKing.png
+Assets/Data/Enemies/Enemies/5401 ChessPawn/ChessPawn.png
+Assets/Data/Enemies/Enemies/5401 ChessPawn/PromotedQueen.png
+SQUARE 1:1 PNG. Exactly NINE full sprites. 3 equal columns x 3 equal rows, evenly spaced.
+Attached references in order: 1 black chess KING with weathered stone profile, cross crown and burgundy cape; 2 PAWN, simple black orb scratched red slit; 3 faceless tall QUEEN spiked brass tiara. Solid chess pieces, NO HANDS, no legs. Preserve black stone chess bases. One figure per cell. Visual motion using sharp crimson energy, cloak, groundless small shards of black and ivory checkerboard tiles, strong lean.
+Top row all KING: 1 King tilts and rushes left cloak flutters high and back, small red speed marks. 2 King strikes down on tilted floating checkered tiles, angular black and white chips flying. 3 stands defending with his red cape swept up and around like a shield to the left.
+Middle row: 4 KING stern, a raised dislodged burning ruby crown levitating directly above his head. 5 KING bareheaded hurling the crown forwards over shattered checker tiles exploding leftwards. 6 PAWN from second image tilted forward, leaping one square toward left with red trail and a single black tile.
+Bottom row: 7 QUEEN lunging at an acute downward left diagonal, trailing ribbons and one scarlet streak above. 8 QUEEN sweeping back at the reverse angle straightening upward with crimson slash close to her base. 9 PAWN alternate dashing pose, red eye glowing. No duplicates inside a cell.
+格 1  王步 第 1 骰  王步进格  Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Step_1.png
+格 2  王步 第 2 骰  压碎棋格  Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Step_2.png
+格 3  易位 第 1 骰  扬袍掩护  Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Castle_1.png
+格 4  孤王 第 1 骰  脱冠蓄势  Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/LoneKing_1.png
+格 5  孤王 第 2 骰  掀盘掷冠  Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/LoneKing_2.png
+格 6  进一格 第 1 骰  进兵越线  Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Advance_1.png
+格 7  斜贯 第 1 骰  斜线贯穿  Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Diagonal_1.png
+格 8  斜贯 第 2 骰  折返横扫  Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Diagonal_2.png
+
+055 RedCornerChampion
+Assets/Data/Enemies/Enemies/055 RedCornerChampion/RedCornerChampion.png
+SQUARE 1:1 PNG. Exactly NINE full sprites. 3 equal columns x 3 equal rows, evenly spaced.
+Single veteran adult human male boxer. Accurate anatomy, preserve absolutely the same face, hairline, black sleeveless shirt, wrapped wrists, two burgundy padded boxing gloves, huge dull brass title belt, torn red boxing shorts, wrapped shins, dark laced boots. Each pose includes BOTH BOOTS, gloves, whole athlete with generous margins. Arena game sprite set. No other character, props or scenery. Distinct readable silhouettes in the direction of a fighting game player to screen LEFT.
+Top row: 1 fast straight left jab at shoulder height. 2 second jab ducking low with arm straight out. 3 tight defensive high guard, two gloves shielding his face, weight on back leg.
+Middle row: 4 crouching inside counter uppercut thrusting glove upwards. 5 side hook, front knee bent, torso twisting across, one glove at chest. 6 opposite hook, his back three-quarter view toward us, head still facing left, weight shifting onto left leg.
+Bottom row: 7 lunging power punch, leaning forward far into long stride, one glove fully extended with a short ivory speed stroke. 8 big overhand downward blow, steps in with trailing foot raised. 9 bobs back gracefully in a tight defensive stance, balanced on back leg and extended front boot just touching ground. No gloves or boots outside the cells.
+格 1  刺拳 第 1 骰  直拳速刺  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Jab_1.png
+格 2  刺拳 第 2 骰  低身补刺  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Jab_2.png
+格 3  抱架 第 1 骰  双臂抱架  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Guard_1.png
+格 4  抱架 第 2 骰  俯身反击  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Guard_2.png
+格 5  摆拳 第 1 骰  侧身摆拳  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Swing_1.png
+格 6  摆拳 第 2 骰  转身回摆  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Swing_2.png
+格 7  重拳 第 1 骰  踏步重击  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Heavy_1.png
+格 8  重拳 第 2 骰  过顶压拳  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Heavy_2.png
+格 9  试探步 第 1 骰  虚步后仰  Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Feint_1.png
+
+056 InkDragon
+Assets/Data/Enemies/Enemies/056 InkDragon/InkDragon.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+Wall form. Chinese ink dragon, black flowing brushwork mane and scale details, fine pale belly, dark antlers, floating brush and small jade ornaments exactly as provided. Full coiling body and tapering tail. First FIVE poses have completely blank white eyes.
+Top row: 1 head high, sweeping tail casts a crescent stroke of black ink towards left. 2 head dives left low and spits bold jet black ink splash from snout. 3 folds body into incomplete circle, torso dissolving into dry brush strokes around a large hole of blank space, protective ring.
+Bottom row: 4 uncoils toward left in long low S, some free black scales flying out. 5 loops back on itself, curved low volley of jade-tinted scales and brush flicks on the left. 6 PRE-TRANSFORMATION IDLE SAME S POSE AS REFERENCE, an intense vermilion-red painted eye now with pupil, single floating calligraphy brush at eye, a small fresh spot of red ink, whole body still black with restrained jade accents. No backgrounds.
+格 1  泼墨 第 1 骰  扫尾泼墨  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ink_1.png
+格 2  泼墨 第 2 骰  墨潮扑面  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ink_2.png
+格 3  留白 第 1 骰  围身留白  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Blank_1.png
+格 4  游鳞 第 1 骰  游鳞出画  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Scales_1.png
+格 5  游鳞 第 2 骰  卷鳞回扫  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Scales_2.png
+格 6  朱笔点睛  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Painted.png
+
+057 LostMoon
+Assets/Data/Enemies/Enemies/057 LostMoon/LostMoon.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+Exactly the same small suspended chipped stone moon and diagonal tattered burgundy pennant on top. Sharp faceted rocks, thin warm gold glowing fissures, limited effects close to it. No anthropomorphic face.
+Top row: 1 a triangular crag breaks off falling to left with gold trail. 2 much larger stone pulled outward from wide crescent crack, freshly parted chips hurtling down-left. 3 shield posture with heavy shards clustering into a stone arc guarding the left side of the moon.
+Bottom row: 4 fast forward sweeping orbit of rocks, curved bright golden elliptical trail whipping to left. 5 a vertical magnetic pull upwards, levitating rocks hanging dotted below the sphere, a few suspended pebbles and fine lines. 6 devastating tilted plummet, moon falling to lower left with a long upper-right golden-white comet tail, glowing bright cracks along lower edge. Keep every rock and flag inside its cell.
+格 1  碎星 第 1 骰  落石先发  Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Shatter_1.png
+格 2  碎星 第 2 骰  崩岩追击  Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Shatter_2.png
+格 3  环轨 第 1 骰  抱石环卫  Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Orbit_1.png
+格 4  环轨 第 2 骰  飞岩折返  Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Orbit_2.png
+格 5  牵引 第 1 骰  引石上浮  Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Pull_1.png
+格 6  坠月 第 1 骰  裂月下坠  Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Fall_1.png
+
+056 壁上墨龙 · 离墙
+Assets/Data/Enemies/Enemies/056 InkDragon/InkDragon.png
+LANDSCAPE 3:2. Exactly SIX poses. 3 equal columns x 2 equal rows.
+Ascended living form of the supplied Chinese ink dragon. Keep precise angular ink shape and black mane, long whiskers, thin horns, silver belly and jade ornaments. Its eyes have been painted bright vermilion with pupils; the body is now alive, powerful, airborne with vivid jade-green highlights and teal and white vapor around claws. The brush is gone. No ground or wall. Preserve slim long S-shaped body and tapering tail wound into each square.
+Top row: 1 charges out of a pale turquoise cloud, head down and jaws open facing left. 2 a defensive complete circle of coiled black scales and jade wind. 3 reaching forward from the coils with a single dramatic foreclaw outstretched towards left, talons lit.
+Bottom row: 4 upright gathered snake shape, horns crackling with teal electricity with flashing red eye and whiskers. 5 dragon plunging down to left with a jagged blue-white lightning bolt from mouth. 6 NEW AIRBORNE STAGE IDLE, head high turned left, vivid vermilion pupils, long black angular body in vertical S posture with 4 free clawed feet, some small curling turquoise white wisps under tail, no lightning. Keep bodies disconnected.
+格 1  腾云 第 1 骰  穿云突进  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_1.png
+格 2  腾云 第 2 骰  盘鳞挡击  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_2.png
+格 3  腾云 第 3 骰  探爪回击  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_3.png
+格 4  惊雷 第 1 骰  须角蓄雷  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Thunder_1.png
+格 5  惊雷 第 2 骰  霹雳俯击  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Thunder_2.png
+格 6  离墙  Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Airborne.png
+
+被动状态
+Assets/Data/Enemies/Enemies/046 GlidingSquirrel/GlidingSquirrel.png
+Assets/Data/Enemies/Enemies/047 BoilerSeven/BoilerSeven.png
+Assets/Data/Enemies/Enemies/048 LivingWarrant/LivingWarrant.png
+Assets/Data/Enemies/Enemies/049 LighthouseCrab/LighthouseCrab.png
+Square atlas 2 columns x 2 rows. FOUR DIFFERENT full sprites. Large transparent gutters.
+These are FOUR DIFFERENT alternate idle sprites, one matching each supplied original image IN ORDER. Carefully preserve each original's size, linework, warm ink shading, contours and facing direction, and do ONLY the edit described.
+UPPER LEFT reference 1: the same gray squirrel lifting higher with wing membranes open wide like taut sails, curling pale blue-gray gust of wind under each patagium. Teal wind fully charged about to dive. Do not move feet off body.
+UPPER RIGHT reference 2: The same boiler beast standing exactly as in the original on all four iron legs, chimney releasing dark smoke, flame in grille hot orange. Now its brass pressure gauge on top is SHATTERED with a large black fracture in its white face, glass broken, needle sticking out; same 7 plate.
+LOWER LEFT reference 3: The SAME wanted poster, same exact orientation with curled paper claws and pencil behind. Its portrait hole is now filled by an unmistakable black ink head-and-shoulders silhouette with a rough vermilion pencil circle and diagonal cross marking the face. Three dark stars, no text.
+LOWER RIGHT reference 4: Match the exact red-brown crab with raised pincer carrying a striped stone lighthouse in the EXACT SAME pose, except its light is EXTINGUISHED. Entire glass lantern is dark black and dull gray and a tiny wisp of gray smoke trails out. NO yellow or light in the tower.
+格 1  张膜蓄势  Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Tailwind.png
+格 2  压力表碎  Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/BrokenGauge.png
+格 3  画像锁定  Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Marked.png
+格 4  塔灯熄灭  Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Unlit.png

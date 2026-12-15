@@ -3465,6 +3465,7 @@ public partial class BattleButton : MonoBehaviour
             ApplyEnemySingleAttackSkillUseEffects(enemy, ally, i);
             if (!presentationPlan.ShouldPlayPresentation)
             {
+                yield return PlayUnopposedEnemyGuard(enemy, i);
                 BattleLog(BattleSingleAttackLogService.FormatDefenseOnly(
                     i,
                     "敌方余骰单方面",
@@ -3619,6 +3620,16 @@ public partial class BattleButton : MonoBehaviour
         yield return ShowTutorialReactionIfNeeded(TutorialBattleEventType.AllyOneSidedAttackResolved);
     }
 
+    private IEnumerator PlayUnopposedEnemyGuard(BattleEnemyController enemy, int die)
+    {
+        if (headlessExecution || battlePresentationSystem == null || enemy == null || enemy.IsDead || enemy.Inner == null)
+            yield break;
+
+        var fx = enemy.GetDicePresentationSettings(die);
+        if (fx.skillSpriteOverride != null)
+            yield return battlePresentationSystem.PlayDefensePose(enemy.transform, fx);
+    }
+
     private IEnumerator ResolveEnemySingleAttackAction(
         BattleEnemyController enemy, BattleAllyController targetAlly, SpeedButton enemyButton, SpeedButton targetButton)
     {
@@ -3648,6 +3659,7 @@ public partial class BattleButton : MonoBehaviour
                     yield break;
 
                 ApplyEnemySingleAttackSkillUseEffects(enemy, targetAlly, i);
+                yield return PlayUnopposedEnemyGuard(enemy, i);
                 BattleLog($"第 {i + 1} 段：{enemy.GetDebugDisplayName()}[{enemy.GetSelectedSkillDebugSummary()}] 为防御技能，本段仅触发【使用时】词条。");
             }
 
@@ -3685,6 +3697,7 @@ public partial class BattleButton : MonoBehaviour
             ApplyEnemySingleAttackSkillUseEffects(enemy, targetAlly, i);
             if (!presentationPlan.ShouldPlayPresentation)
             {
+                yield return PlayUnopposedEnemyGuard(enemy, i);
                 BattleLog(BattleSingleAttackLogService.FormatDefenseOnly(
                     i,
                     "敌方单方面攻击",

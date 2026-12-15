@@ -95,6 +95,16 @@ internal sealed class InnerEnemyState
     internal bool Collapsed { get; set; }
     internal bool CanPaint => Kind == InnerEnemyKind.Dragon && leaveWallRound == 0 && !owner.IsDead;
     internal int NextMinimumBonus { get; private set; }
+    internal Sprite PassiveSprite { get; private set; }
+
+    private void ShowPassive(bool active)
+    {
+        Sprite sprite = active ? owner.enemyData.innerPassiveSprite : null;
+        if (PassiveSprite == sprite) return;
+        Sprite previousIdle = owner.GetCurrentStageSprite();
+        PassiveSprite = sprite;
+        owner.RefreshPassiveVisual(previousIdle);
+    }
 
     internal static InnerEnemyState Create(BattleEnemyController enemy)
     {
@@ -139,19 +149,23 @@ internal sealed class InnerEnemyState
                     if (Alive(other, Kind) && other.FormationSlotIndex < owner.FormationSlotIndex)
                         lead = false;
                 SetPlan(round == diveRound ? Dive : lead ? Forage : Cover);
+                ShowPassive(round == diveRound);
                 break;
             case InnerEnemyKind.Boiler:
                 pressure = 0;
                 owner.TryTransitionToStage(ShutDown ? 1 : 0);
+                ShowPassive(shutdownRound > 0 && round > shutdownRound);
                 if (ShutDown) SetPlan(Vent);
                 else SetPlan(Smoke, Stoke, round % 3 == 0 ? Furnace : Boot);
                 break;
             case InnerEnemyKind.Warrant:
+                ShowPassive(recordedAlly != null && recordedRound == round);
                 SetPlan(Curl, odd ? Identify : Collect);
                 break;
             case InnerEnemyKind.Lighthouse:
                 SetPlan(Pincer, lit ? Surge : Ebb);
                 lit = true;
+                ShowPassive(false);
                 break;
             case InnerEnemyKind.Mushroom:
                 PlanMushrooms(enemies);
@@ -201,7 +215,10 @@ internal sealed class InnerEnemyState
                 break;
             case InnerEnemyKind.Dragon:
                 if (leaveWallRound == round)
+                {
+                    ShowPassive(false);
                     owner.TryTransitionToStage(1);
+                }
                 if (owner.CurrentStageIndex == 0) SetPlan(Ink, Blank, Scales);
                 else SetPlan(Ascend, Thunder);
                 break;
@@ -274,6 +291,7 @@ internal sealed class InnerEnemyState
             shutdownRound = round + 1;
         bool wasLit = lit;
         lit = false;
+        if (wasLit) ShowPassive(true);
         return wasLit;
     }
 
@@ -295,6 +313,7 @@ internal sealed class InnerEnemyState
         {
             recordedAlly = ally;
             recordedRound = round + 1;
+            ShowPassive(true);
             ally.QueueStatusForRoundStart(Passive, "targetTemp", "临时标记", 1, 1, 1);
         }
     }
@@ -307,11 +326,15 @@ internal sealed class InnerEnemyState
 
     internal void Paint()
     {
-        if (CanPaint) leaveWallRound = round + 1;
+        if (!CanPaint) return;
+        leaveWallRound = round + 1;
+        ShowPassive(true);
     }
 
     internal void BeginAction()
     {
+        if (owner.SelectedSkill?.innerMove == Dive)
+            ShowPassive(false);
         countered = false;
         firstHit = null;
         NextMinimumBonus = 0;
@@ -374,6 +397,7 @@ internal sealed class InnerEnemyState
             case Forage:
             case Cover:
                 diveRound = round + 1;
+                ShowPassive(true);
                 break;
             case Collect:
                 if (die == 1 && Marked(target)) target.TakeDamage(2);

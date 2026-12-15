@@ -55,6 +55,7 @@ public class BattlePresentationSystem : MonoBehaviour
     private struct SpriteSwapState
     {
         public SpriteRenderer renderer;
+        public BattleEnemyController enemy;
         public Sprite sprite;
         public Vector3 localPosition;
         public Quaternion localRotation;
@@ -1002,6 +1003,28 @@ public class BattlePresentationSystem : MonoBehaviour
             ApplyLineColor(secondary, WithAlpha(secondaryColor, 0f));
     }
 
+    public IEnumerator PlayDefensePose(Transform source, EnemySkill_SO.DicePresentationSettings fx)
+    {
+        if (source == null || fx.skillSpriteOverride == null || !isActiveAndEnabled)
+            yield break;
+
+        // No approach, attack contact, camera cut or damage callback for an unopposed guard.
+        float duration = fx.overrideSkillSpriteDuration ? Mathf.Max(0.01f, fx.skillSpriteDuration) : hitEffectDuration;
+        TriggerSkillSpriteSwap(source, fx, duration);
+        yield return new WaitForSeconds(duration);
+    }
+
+    private void CancelSpriteSwap(SpriteRenderer renderer)
+    {
+        if (!activeSpriteSwaps.TryGetValue(renderer, out ActiveSpriteSwap swap))
+            return;
+
+        if (swap.coroutine != null)
+            StopCoroutine(swap.coroutine);
+        RestoreSpriteSwapState(swap.originalState);
+        activeSpriteSwaps.Remove(renderer);
+    }
+
     private void TriggerSkillSpriteSwap(Transform source, EnemySkill_SO.DicePresentationSettings fx, float fallbackDuration)
     {
         bool useCharacterPose = fx.skillSpriteOverride == null && fx.characterAttackPose.sprite != null;
@@ -1018,19 +1041,13 @@ public class BattlePresentationSystem : MonoBehaviour
             ? Mathf.Max(0.01f, fx.skillSpriteDuration)
             : Mathf.Max(0.01f, fallbackDuration);
 
-        if (activeSpriteSwaps.TryGetValue(primaryRenderer, out ActiveSpriteSwap existingSwap))
-        {
-            if (existingSwap.coroutine != null)
-                StopCoroutine(existingSwap.coroutine);
-
-            RestoreSpriteSwapState(existingSwap.originalState);
-            activeSpriteSwaps.Remove(primaryRenderer);
-        }
+        CancelSpriteSwap(primaryRenderer);
 
         Transform spriteTransform = primaryRenderer.transform;
         SpriteSwapState state = new SpriteSwapState
         {
             renderer = primaryRenderer,
+            enemy = source.GetComponent<BattleEnemyController>(),
             sprite = primaryRenderer.sprite,
             localPosition = spriteTransform.localPosition,
             localRotation = spriteTransform.localRotation,
@@ -1042,6 +1059,9 @@ public class BattlePresentationSystem : MonoBehaviour
             weaponLocalPosition = weaponRoot != null ? weaponRoot.localPosition : Vector3.zero,
             weaponLocalRotation = weaponRoot != null ? weaponRoot.localRotation : Quaternion.identity
         };
+
+        if (state.enemy != null)
+            state.enemy.StageVisualChanging += CancelSpriteSwap;
 
         ActiveSpriteSwap swap = new ActiveSpriteSwap
         {
@@ -1107,11 +1127,15 @@ public class BattlePresentationSystem : MonoBehaviour
         weapon.AlignBattleGrip(handWorld, gripRotation);
     }
 
-    private static void RestoreSpriteSwapState(SpriteSwapState state)
+    private void RestoreSpriteSwapState(SpriteSwapState state)
     {
+        if (state.enemy != null)
+            state.enemy.StageVisualChanging -= CancelSpriteSwap;
         if (state.renderer != null)
         {
-            state.renderer.sprite = state.sprite;
+            state.renderer.sprite = state.enemy != null && state.enemy.Inner != null
+                ? state.enemy.GetCurrentStageSprite()
+                : state.sprite;
             if (state.restoreSpriteTransform)
             {
                 Transform restoreTransform = state.renderer.transform;

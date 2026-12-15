@@ -61,5 +61,13 @@
   "f2ba873b7c5bb5f012b8b6f1380087cd": "Assets/Data/Enemies/Enemies/056 InkDragon/InkDragon.png",
   "c8b4e7c750db074b4bbaa9ce82924ecf": "Assets/Data/Enemies/Enemies/057 LostMoon/LostMoon.png",
   "44cead1e2f4b7a213b257e8ebb2509af": "Assets/Data/Enemies/Enemies/5401 ChessPawn/ChessPawn.png",
-  "31f66c55ab7c6aac2b651f87fb98b3a1": "Assets/Data/Enemies/Enemies/5401 ChessPawn/PromotedQueen.png"
+  "31f66c55ab7c6aac2b651f87fb98b3a1": "Assets/Data/Enemies/Enemies/5401 ChessPawn/PromotedQueen.png",
+  "03e7b9100b188de0e941aed94b8b0a4e": "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Tailwind.png",
+  "27638cdb3161ce4b3e3e04fb54749dda": "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Shutdown.png",
+  "426a8fd5e6801ee82fd7db7a446b9503": "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/BrokenGauge.png",
+  "a79bf36b30b229acf1c2cc6d274df30b": "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Marked.png",
+  "7aa4abf46c63a67b61bd69cf07272977": "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Unlit.png",
+  "2f2843e99f63e4429d3faaa428eff826": "Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Relaxed.png",
+  "7ecf1b3c463e8cf2be264da7df7ad16e": "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Airborne.png",
+  "7c4608ae1cb64d07f312220a52ec52ce": "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Painted.png"
 }

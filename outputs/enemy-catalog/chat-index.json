@@ -1475,6 +1475,38 @@
       "Forage",
       "Cover",
       "Dive"
+    ],
+    "passive_visual": {
+      "portrait": "03e7b9100b188de0e941aed94b8b0a4e",
+      "label": "张膜蓄势",
+      "condition": "「掠食」或「掩护」的攻击骰命中后，命中的鼯鼠单独张开翼膜，发动「俯冲」时收起。若未能行动，在下一次正常选招时复原。",
+      "path": "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Tailwind.png"
+    },
+    "skill_presentations": [
+      {
+        "name": "掠食",
+        "guid": "9254f64c1323ac122de3c6ec37df67c9",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Forage_1.png",
+          "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Forage_2.png"
+        ]
+      },
+      {
+        "name": "掩护",
+        "guid": "c6bc2fd6d7d52bc8f80f30247be6f92f",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Cover_1.png",
+          "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Cover_2.png"
+        ]
+      },
+      {
+        "name": "俯冲",
+        "guid": "b7c4f75671fe720407b02553dcc6c956",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Dive_1.png",
+          "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Dive_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1489,13 +1521,15 @@
         "number": 1,
         "name": "运转",
         "speed": "1–4",
-        "slots": 3
+        "slots": 3,
+        "portrait": "3d4a1741a669699ef4c592326bb847df"
       },
       {
         "number": 2,
         "name": "停机",
         "speed": "1",
-        "slots": 1
+        "slots": 1,
+        "portrait": "27638cdb3161ce4b3e3e04fb54749dda"
       }
     ],
     "placement": [
@@ -1518,6 +1552,50 @@
       "Iron Boot",
       "Open Furnace",
       "Depressurize"
+    ],
+    "passive_visual": {
+      "portrait": "426a8fd5e6801ee82fd7db7a446b9503",
+      "label": "压力表碎",
+      "condition": "停机轮显示熄火趴伏的锅炉。下回合恢复运转后，压力表保持碎裂，本场无法再停机。",
+      "path": "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/BrokenGauge.png"
+    },
+    "skill_presentations": [
+      {
+        "name": "排烟",
+        "guid": "39688696c767150998db72c162aaf458",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Smoke_1.png"
+        ]
+      },
+      {
+        "name": "上煤",
+        "guid": "3969076f6d693c72e8dc33e3d64499dd",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Stoke_1.png"
+        ]
+      },
+      {
+        "name": "铁靴",
+        "guid": "3350b67bdad69a32b96e9bddcbe088bd",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Boot_1.png"
+        ]
+      },
+      {
+        "name": "开炉",
+        "guid": "c444898ff48c9dd1442e6c3e7a5b618b",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Furnace_1.png",
+          "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Furnace_2.png"
+        ]
+      },
+      {
+        "name": "泄压",
+        "guid": "c79e7d6012acc18eaac089f5a49e1ece",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Vent_1.png"
+        ]
+      }
     ]
   },
   {
@@ -1550,6 +1628,38 @@
       "Identity Check",
       "Collect Bounty",
       "Curled Edge"
+    ],
+    "passive_visual": {
+      "portrait": "a79bf36b30b229acf1c2cc6d274df30b",
+      "label": "画像锁定",
+      "condition": "玩家赢下「验明正身」第一骰时，空白通缉令变为朱圈画像。下一回合结束后恢复留白。",
+      "path": "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Marked.png"
+    },
+    "skill_presentations": [
+      {
+        "name": "验明正身",
+        "guid": "7305634cca72391979b5f7c2b29f1367",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Identify_1.png",
+          "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Identify_2.png"
+        ]
+      },
+      {
+        "name": "领赏",
+        "guid": "10aa94232efca13df7eb731d930d25aa",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Collect_1.png",
+          "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Collect_2.png"
+        ]
+      },
+      {
+        "name": "卷边",
+        "guid": "a93ad744e2e1c50844f5059fd85af440",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Curl_1.png",
+          "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Curl_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1582,6 +1692,38 @@
       "Sideways Snap",
       "Ebb Tide",
       "Tidal Surge"
+    ],
+    "passive_visual": {
+      "portrait": "7aa4abf46c63a67b61bd69cf07272977",
+      "label": "塔灯熄灭",
+      "condition": "本回合第一次受攻击骰直接命中后熄灯，即使伤害完全抵消也会切换。下回合开始时重新点亮。",
+      "path": "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Unlit.png"
+    },
+    "skill_presentations": [
+      {
+        "name": "横钳",
+        "guid": "fcc02ede052deeffa9c0882354965fe9",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Pincer_1.png",
+          "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Pincer_2.png"
+        ]
+      },
+      {
+        "name": "退潮",
+        "guid": "10474ddedb44ff6474afdc959028c69b",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Ebb_1.png",
+          "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Ebb_2.png"
+        ]
+      },
+      {
+        "name": "潮涌",
+        "guid": "b54604f55f9b63599865b8991e3dcb67",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Surge_1.png",
+          "Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Surge_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1615,6 +1757,31 @@
       "Spore Dust",
       "Hold Breath",
       "Great Sneeze"
+    ],
+    "skill_presentations": [
+      {
+        "name": "喷粉",
+        "guid": "98087d117c4040961dbeddb47444f10b",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Spores_1.png"
+        ]
+      },
+      {
+        "name": "憋气",
+        "guid": "71b88e95def185f73f56cf04b27120eb",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Hold_1.png",
+          "Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Hold_2.png"
+        ]
+      },
+      {
+        "name": "大喷嚏",
+        "guid": "9c92e826cd41d048a86c1a959ef5e50b",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Sneeze_1.png",
+          "Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Sneeze_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1650,6 +1817,37 @@
       "Static",
       "Rumble",
       "Lightning Strike"
+    ],
+    "skill_presentations": [
+      {
+        "name": "阵雨",
+        "guid": "4e4302a8dd596fe2105fcb192384066c",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Shower_1.png",
+          "Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Shower_2.png"
+        ]
+      },
+      {
+        "name": "静电",
+        "guid": "3e26bd209637ca17bf1e9fd0c8623c30",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/StaticCharge_1.png"
+        ]
+      },
+      {
+        "name": "闷雷",
+        "guid": "59b15f79900fe8a1abf4b2284c32012f",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Rumble_1.png"
+        ]
+      },
+      {
+        "name": "落雷",
+        "guid": "efaf4f09013e1329c56aa50fa9dd243a",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Lightning_1.png"
+        ]
+      }
     ]
   },
   {
@@ -1664,13 +1862,15 @@
         "number": 1,
         "name": "收缩",
         "speed": "4–6",
-        "slots": 2
+        "slots": 2,
+        "portrait": "074a04ca724cce775b72ca6e7e998c26"
       },
       {
         "number": 2,
         "name": "舒张",
         "speed": "1–3",
-        "slots": 2
+        "slots": 2,
+        "portrait": "2f2843e99f63e4429d3faaa428eff826"
       }
     ],
     "placement": [
@@ -1689,6 +1889,32 @@
       "Heart Leap",
       "Pulse",
       "Backflow"
+    ],
+    "skill_presentations": [
+      {
+        "name": "猛跳",
+        "guid": "f74c579a5430afda21cb8706bad89afb",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Leap_1.png",
+          "Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Leap_2.png"
+        ]
+      },
+      {
+        "name": "搏动",
+        "guid": "ea1cbdf7f04671f0107b69e871288029",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Pulse_1.png",
+          "Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Pulse_2.png"
+        ]
+      },
+      {
+        "name": "回流",
+        "guid": "e58aa0ddcac9bc8cda604d50debe80e9",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Reflow_1.png",
+          "Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Reflow_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1721,6 +1947,32 @@
       "Chart Tap",
       "First Aid",
       "Retest"
+    ],
+    "skill_presentations": [
+      {
+        "name": "敲病历板",
+        "guid": "be29d5da8ed4d74283cd18b2a26b1c16",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Chart_1.png",
+          "Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Chart_2.png"
+        ]
+      },
+      {
+        "name": "紧急救护",
+        "guid": "a48229e68e8ad295639a122135234a5d",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Rescue_1.png",
+          "Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Rescue_2.png"
+        ]
+      },
+      {
+        "name": "补考",
+        "guid": "fd8d9e135cbe0c9859706f0c98712770",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Retest_1.png",
+          "Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Retest_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1753,6 +2005,31 @@
       "King’s Step",
       "Castling",
       "Lone King"
+    ],
+    "skill_presentations": [
+      {
+        "name": "王步",
+        "guid": "c16c3341e11b825422e2a3219bd3e9a6",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Step_1.png",
+          "Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Step_2.png"
+        ]
+      },
+      {
+        "name": "易位",
+        "guid": "433316b786358e74b30a2d39f63dda6c",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Castle_1.png"
+        ]
+      },
+      {
+        "name": "孤王",
+        "guid": "1763119d2ab2b05dc93d8516588fa0fd",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/LoneKing_1.png",
+          "Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/LoneKing_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1789,6 +2066,47 @@
       "Hook",
       "Heavy Blow",
       "Feint"
+    ],
+    "skill_presentations": [
+      {
+        "name": "刺拳",
+        "guid": "4ef14cefcebe30dc360464406930e061",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Jab_1.png",
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Jab_2.png"
+        ]
+      },
+      {
+        "name": "抱架",
+        "guid": "9e42b2b7312749d80c67cf49d0b61f5f",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Guard_1.png",
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Guard_2.png"
+        ]
+      },
+      {
+        "name": "摆拳",
+        "guid": "4ea4b07760489cbedc339b8f5551a16d",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Swing_1.png",
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Swing_2.png"
+        ]
+      },
+      {
+        "name": "重拳",
+        "guid": "962bf46d56b99feaf517072346358b01",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Heavy_1.png",
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Heavy_2.png"
+        ]
+      },
+      {
+        "name": "试探步",
+        "guid": "bc3cc0750d547460116a0f0b5f57956b",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Feint_1.png"
+        ]
+      }
     ]
   },
   {
@@ -1803,13 +2121,15 @@
         "number": 1,
         "name": "纸上身",
         "speed": "1–3",
-        "slots": 3
+        "slots": 3,
+        "portrait": "f2ba873b7c5bb5f012b8b6f1380087cd"
       },
       {
         "number": 2,
         "name": "离墙",
         "speed": "4–6",
-        "slots": 2
+        "slots": 2,
+        "portrait": "7ecf1b3c463e8cf2be264da7df7ad16e"
       }
     ],
     "placement": [
@@ -1834,6 +2154,54 @@
       "Cloud Ascent",
       "Thunderclap",
       "Paint the Eye"
+    ],
+    "passive_visual": {
+      "portrait": "7c4608ae1cb64d07f312220a52ec52ce",
+      "label": "朱笔点睛",
+      "condition": "实际发动「点睛」后，墨龙睁开朱红眼睛，本回合仍在墙上。下回合开始时才腾空离墙，并解除直接伤害上限。",
+      "path": "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Painted.png"
+    },
+    "skill_presentations": [
+      {
+        "name": "泼墨",
+        "guid": "31bbd8925361b2dbb9d277c94fdd94ba",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ink_1.png",
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ink_2.png"
+        ]
+      },
+      {
+        "name": "留白",
+        "guid": "e0a796ebb2138398360f4e7db96ba9ca",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Blank_1.png"
+        ]
+      },
+      {
+        "name": "游鳞",
+        "guid": "33037a1f5607705da1f148acad99b6d5",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Scales_1.png",
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Scales_2.png"
+        ]
+      },
+      {
+        "name": "腾云",
+        "guid": "c4d64d2c94ac943d64aad48ea28604f2",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_1.png",
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_2.png",
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_3.png"
+        ]
+      },
+      {
+        "name": "惊雷",
+        "guid": "3a9b00ac4398bc0bf2c38570aa170c43",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Thunder_1.png",
+          "Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Thunder_2.png"
+        ]
+      }
     ]
   },
   {
@@ -1868,6 +2236,38 @@
       "Orbit",
       "Gravitational Pull",
       "Moonfall"
+    ],
+    "skill_presentations": [
+      {
+        "name": "碎星",
+        "guid": "3e7513e2dfa1e5aa76f274a64858b932",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Shatter_1.png",
+          "Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Shatter_2.png"
+        ]
+      },
+      {
+        "name": "环轨",
+        "guid": "cbe2f9f5ad86c1682141542c1519f8b8",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Orbit_1.png",
+          "Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Orbit_2.png"
+        ]
+      },
+      {
+        "name": "牵引",
+        "guid": "d7bfc01174c15565d21be043e666dd1f",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Pull_1.png"
+        ]
+      },
+      {
+        "name": "坠月",
+        "guid": "7b8fd2bbc21d14ae99e77a77e2129209",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Fall_1.png"
+        ]
+      }
     ]
   },
   {
@@ -1907,6 +2307,23 @@
     "english_skills": [
       "Advance",
       "Diagonal Sweep"
+    ],
+    "skill_presentations": [
+      {
+        "name": "进一格",
+        "guid": "aeda8d14539f7f1b16b388eab9067f77",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Advance_1.png"
+        ]
+      },
+      {
+        "name": "斜贯",
+        "guid": "9811210cf56799575c1aa5b357e365a2",
+        "sprites": [
+          "Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Diagonal_1.png",
+          "Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Diagonal_2.png"
+        ]
+      }
     ]
   }
 ]

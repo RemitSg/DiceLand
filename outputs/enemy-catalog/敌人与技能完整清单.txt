@@ -1,5 +1,8 @@
 DiceLand：当前全部敌人和技能明细
 
+2026-12-15 技能表现增量。内层 046–057、5401 的 46 个敌方技能共 79 颗骰子，各自绑定一张透明姿态图，每次播放 0.5 秒。补齐停机、舒张、离墙 3 张阶段立绘及 5 张被动态立绘。「点睛」改变墨龙外观，玩家沿用本人立绘。技能数值、投放和掉落沿用原配置。 敌人资产共 66 个，关联技能共 186 个。未重新导出其他历史内容。
+无对手的防御骰在原地播放已配置的动作，只执行原有使用时词条。技能姿态以当前形态为恢复目标，实际换形会中止旧姿态。
+
 2026-12-15 美术增量。重绘内层 046–057 和 5401 的 14 张战斗立绘，含棋兵升变形态。按新轮廓校准 5 个敌人的显示倍率。立绘沿用原路径和 GUID。技能数值与投放规则不变。 同步 028–040 的 13 张掉落图标。仍收录 66 个敌人资产与 186 个关联技能，其余历史条目未重新导出。
 
 2026-12-14 内层增量。新增 8 组普通、4 组精英和 13 种禁售素材。累计 66 个敌人资产、65 个不同名称、186 个关联技能。其余历史记录未全量复核。
@@ -3235,6 +3238,8 @@ GUID：4fb49cd5b05910aa69c4a808c3772662
 所属敌群：树梢滑翔 [兜风鼯鼠 ×2，groupID=46，Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset，GUID 897d434b227ed3be27d569a987b76f34]
 速属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset（GUID 897d434b227ed3be27d569a987b76f34）的 attributes，引用 Assets/Data/Loots/Attributes/Speed_Attribute.asset（GUID 9aa4715be30964e45af4e11e1cc3d447）。
 立绘：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/GlidingSquirrel.png（GUID 07ff11bac6bd96139faeb43d18d2fa67）
+「掠食」或「掩护」的攻击骰命中后，命中的鼯鼠单独张开翼膜，发动「俯冲」时收起。若未能行动，在下一次正常选招时复原。「张膜蓄势」立绘 Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Tailwind.png（GUID 03e7b9100b188de0e941aed94b8b0a4e）。
+战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.529（enemyVisualScale）。
 描述：林间野生动物。它把松果塞进腮帮子里当配重。飞得太快时，整张脸会被风吹到耳朵后面。
 英文：Gliding Squirrel — It stuffs pinecones into its cheeks for ballast. At top speed its face winds up somewhere behind its ears.
@@ -3252,6 +3257,8 @@ GUID：4fb49cd5b05910aa69c4a808c3772662
 
 1. 掠食（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Forage.asset（GUID 9254f64c1323ac122de3c6ec37df67c9）
+姿态图：第 1 颗骰子「掠翅扑抓」— Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Forage_1.png（GUID 60978d3584b420b4dae0f1b5fe7e5eda）
+姿态图：第 2 颗骰子「收翼急停」— Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Forage_2.png（GUID 50db71dca0125642d159f5953c7fc999）
 英文：Forage — The squirrel skims the trunk and tucks in its wings as it passes its prey.
 掠食
 技能：掠食
@@ -3270,6 +3277,8 @@ GUID：4fb49cd5b05910aa69c4a808c3772662
 
 2. 掩护（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Cover.asset（GUID c6bc2fd6d7d52bc8f80f30247be6f92f）
+姿态图：第 1 颗骰子「卷尾掩护」— Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Cover_1.png（GUID 6a2d3681b3d3b78f46abbb0efc216962）
+姿态图：第 2 颗骰子「回身反咬」— Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Cover_2.png（GUID 0abd09d529e4fcd57c7ca4d51ea01a71）
 英文：Cover — A bushy tail sweeps across its companion as it turns and bites the reaching hand.
 掩护
 技能：掩护
@@ -3287,6 +3296,8 @@ GUID：4fb49cd5b05910aa69c4a808c3772662
 
 3. 俯冲（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Dive.asset（GUID b7c4f75671fe720407b02553dcc6c956）
+姿态图：第 1 颗骰子「展翼下扑」— Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Dive_1.png（GUID 24530cbed311070f00fd997c0b15c691）
+姿态图：第 2 颗骰子「贴地疾掠」— Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Dive_2.png（GUID a530b3524ea209fd0a956646a0f7a0e7）
 英文：Dive — The membrane snaps shut and the squirrel plummets from the canopy.
 俯冲
 技能：俯冲
@@ -3314,6 +3325,9 @@ GUID：6737af8962c41f00187221dea469048f
 所属敌群：停工事故 [七号锅炉 ×1，groupID=47，Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset，GUID 8670d3717689059f3f83f57ffa077de0]
 炎属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset（GUID 8670d3717689059f3f83f57ffa077de0）的 attributes，引用 Assets/Data/Loots/Attributes/Flame_Attribute.asset（GUID c85c62eb0dfa0e84ca95b032b4718a50）。
 立绘：Assets/Data/Enemies/Enemies/047 BoilerSeven/BoilerSeven.png（GUID 3d4a1741a669699ef4c592326bb847df）
+运转与停机使用不同立绘，泄压结束后仍保持停机，直到下一回合恢复运转。「停机」立绘 Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Shutdown.png（GUID 27638cdb3161ce4b3e3e04fb54749dda）。
+停机轮显示熄火趴伏的锅炉。下回合恢复运转后，压力表保持碎裂，本场无法再停机。「压力表碎」立绘 Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/BrokenGauge.png（GUID 426a8fd5e6801ee82fd7db7a446b9503）。
+战斗表现：5 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.621（enemyVisualScale）。
 描述：蒸汽工业。它从废厂里拆下四只铁靴，拖着一段断管走了出来。出厂铭牌上写着「禁止敲打」。
 英文：Boiler No. 7 — It stole four iron boots from an abandoned factory and walked out dragging a broken pipe. Its brass plate reads “Do not strike.”
@@ -3331,6 +3345,7 @@ GUID：6737af8962c41f00187221dea469048f
 
 1. 排烟（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Smoke.asset（GUID 39688696c767150998db72c162aaf458）
+姿态图：第 1 颗骰子「弯管排烟」— Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Smoke_1.png（GUID 671a4acbbbbd09336180eb33ccb23979）
 英文：Smoke Vent — The bent pipe coughs twice and belches black smoke studded with sparks.
 排烟
 技能：排烟
@@ -3348,6 +3363,7 @@ GUID：6737af8962c41f00187221dea469048f
 
 2. 上煤（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Stoke.asset（GUID 3969076f6d693c72e8dc33e3d64499dd）
+姿态图：第 1 颗骰子「铲煤架挡」— Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Stoke_1.png（GUID 169eaf3db2304c22a4f6e3f563b1d925）
 英文：Stoke — A shovel turns aside a heavy blow and tips coal into the firebox.
 上煤
 技能：上煤
@@ -3364,6 +3380,7 @@ GUID：6737af8962c41f00187221dea469048f
 
 3. 铁靴（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Boot.asset（GUID 3350b67bdad69a32b96e9bddcbe088bd）
+姿态图：第 1 颗骰子「铁靴前踢」— Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Boot_1.png（GUID 7b495391c0b1b75691f253d0d1458762）
 英文：Iron Boot — A glowing boot stamps a smoking footprint into the floor.
 铁靴
 技能：铁靴
@@ -3380,6 +3397,8 @@ GUID：6737af8962c41f00187221dea469048f
 
 4. 开炉（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Furnace.asset（GUID c444898ff48c9dd1442e6c3e7a5b618b）
+姿态图：第 1 颗骰子「拍开炉门」— Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Furnace_1.png（GUID 21aee7dd3a52b6db67d9057779c99e1e）
+姿态图：第 2 颗骰子「烈焰喷发」— Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Furnace_2.png（GUID 7cb81809aa4946cb1926ba1ceb952e5e）
 英文：Open Furnace — The door flies open. A second wave of heat rolls out behind the first.
 开炉
 技能：开炉
@@ -3398,6 +3417,7 @@ GUID：6737af8962c41f00187221dea469048f
 
 5. 泄压（普通技能池，按内层回合规则选招，阶段 2）
 资产：Assets/Data/Enemies/Enemies/047 BoilerSeven/Vent.asset（GUID c79e7d6012acc18eaac089f5a49e1ece）
+姿态图：第 1 颗骰子「泄压喷汽」— Assets/Data/Enemies/Enemies/047 BoilerSeven/Poses/Vent_1.png（GUID 6c78b2fc1c7e84da7e41244072cca855）
 英文：Depressurize — The valve pops out with a shriek. The boiler sags into a cloud of steam.
 泄压
 技能：泄压
@@ -3422,6 +3442,8 @@ GUID：6b818299bceb0cf65ce25dd45ed5e717
 所属敌群：悬赏栏 [活通缉令 ×1，groupID=48，Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset，GUID dba3f024daa8953415ea4f8fcbca7c7b]
 暗属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset（GUID dba3f024daa8953415ea4f8fcbca7c7b）的 attributes，引用 Assets/Data/Loots/Attributes/Dark_Attribute.asset（GUID d1b4ed53851df2549bd58022556ca4be）。
 立绘：Assets/Data/Enemies/Enemies/048 LivingWarrant/LivingWarrant.png（GUID 691db163a4b4789b93108bccb9c4db3e）
+玩家赢下「验明正身」第一骰时，空白通缉令变为朱圈画像。下一回合结束后恢复留白。「画像锁定」立绘 Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Marked.png（GUID a79bf36b30b229acf1c2cc6d274df30b）。
+战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.594（enemyVisualScale）。
 描述：西部悬赏。一张被风吹走的通缉令，画像的位置挖了个洞。一支炭笔从背后探出来，等着给人画胡子。
 英文：Living Wanted Poster — A runaway wanted poster with a hole where the portrait should be. A charcoal pencil peeks out from behind, waiting to draw a mustache.
@@ -3439,6 +3461,8 @@ GUID：6b818299bceb0cf65ce25dd45ed5e717
 
 1. 验明正身（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/048 LivingWarrant/Identify.asset（GUID 7305634cca72391979b5f7c2b29f1367）
+姿态图：第 1 颗骰子「炭笔描边」— Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Identify_1.png（GUID 960bdca5819ccdf99fcc05c549468a21）
+姿态图：第 2 颗骰子「展纸格挡」— Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Identify_2.png（GUID 98e77ad78235d42a8f17557ab271a7e8）
 英文：Identity Check — The poster unfurls as a pencil traces the visitor’s jaw.
 验明正身
 技能：验明正身
@@ -3456,6 +3480,8 @@ GUID：6b818299bceb0cf65ce25dd45ed5e717
 
 2. 领赏（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/048 LivingWarrant/Collect.asset（GUID 10aa94232efca13df7eb731d930d25aa）
+姿态图：第 1 颗骰子「圈定画像」— Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Collect_1.png（GUID 7a064ff221380fa2bdfa4c42361ef07f）
+姿态图：第 2 颗骰子「双角扑卷」— Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Collect_2.png（GUID f0cae8e1a773d0bf450e0c58a5d4b0da）
 英文：Collect Bounty — Charcoal circles the face. Both corners curl toward the same person.
 领赏
 技能：领赏
@@ -3475,6 +3501,8 @@ GUID：6b818299bceb0cf65ce25dd45ed5e717
 
 3. 卷边（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/048 LivingWarrant/Curl.asset（GUID a93ad744e2e1c50844f5059fd85af440）
+姿态图：第 1 颗骰子「卷边缠挡」— Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Curl_1.png（GUID dd02ab64ec727c7db5a177c5be6bb224）
+姿态图：第 2 颗骰子「弹纸抽击」— Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Curl_2.png（GUID 751b6fb7d2ac4c184ec53719a1c1cac4）
 英文：Curled Edge — One corner catches a hand. The other snaps against its knuckles.
 卷边
 技能：卷边
@@ -3500,6 +3528,8 @@ GUID：b29be6ea5d17e41f9b112c87bdcd2da0
 所属敌群：会走的海岸线 [灯塔寄居蟹 ×1，groupID=49，Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset，GUID 8697b526649913ea9a5b44b5252bf005]
 水属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset（GUID 8697b526649913ea9a5b44b5252bf005）的 attributes，引用 Assets/Data/Loots/Attributes/Water_Attribute.asset（GUID 10b5292773e80184294cee26c42baca4）。
 立绘：Assets/Data/Enemies/Enemies/049 LighthouseCrab/LighthouseCrab.png（GUID 2daba0b78c5181fee3b99e42e0034943）
+本回合第一次受攻击骰直接命中后熄灯，即使伤害完全抵消也会切换。下回合开始时重新点亮。「塔灯熄灭」立绘 Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Unlit.png（GUID 7aa4abf46c63a67b61bd69cf07272977）。
+战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.622（enemyVisualScale）。
 描述：海岸奇观。礁石上的灯塔一夜之间向东挪了六里。守塔人直到退潮，才发现地基下露出八条腿。
 英文：Lighthouse Hermit Crab — The lighthouse moved six miles east overnight. Only at low tide did the keeper spot the eight legs underneath.
@@ -3517,6 +3547,8 @@ GUID：b29be6ea5d17e41f9b112c87bdcd2da0
 
 1. 横钳（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/049 LighthouseCrab/Pincer.asset（GUID fcc02ede052deeffa9c0882354965fe9）
+姿态图：第 1 颗骰子「横钳扫水」— Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Pincer_1.png（GUID 60ccaabf9a0bea6e504cd6e7ca763b1a）
+姿态图：第 2 颗骰子「合钳回击」— Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Pincer_2.png（GUID 2a76d3429f78253dea5fe96ac805e13a）
 英文：Sideways Snap — A claw sweeps the shore, then snaps back through the spray.
 横钳
 技能：横钳
@@ -3536,6 +3568,8 @@ GUID：b29be6ea5d17e41f9b112c87bdcd2da0
 
 2. 退潮（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/049 LighthouseCrab/Ebb.asset（GUID 10474ddedb44ff6474afdc959028c69b）
+姿态图：第 1 颗骰子「双钳抱守」— Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Ebb_1.png（GUID 3c87e6fa8dcecad453150122811a4cbb）
+姿态图：第 2 颗骰子「回钳架挡」— Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Ebb_2.png（GUID efbe430b84e4fedb81523f4c08b77718）
 英文：Ebb Tide — The retreating wave reveals a pincer closing under the rocks.
 退潮
 技能：退潮
@@ -3554,6 +3588,8 @@ GUID：b29be6ea5d17e41f9b112c87bdcd2da0
 
 3. 潮涌（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/049 LighthouseCrab/Surge.asset（GUID b54604f55f9b63599865b8991e3dcb67）
+姿态图：第 1 颗骰子「灯扫浪起」— Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Surge_1.png（GUID 346eba675ca56c046b0931e53aba9abd）
+姿态图：第 2 颗骰子「卷浪扑击」— Assets/Data/Enemies/Enemies/049 LighthouseCrab/Poses/Surge_2.png（GUID 332a08643414ef7d96c35347a684e2fb）
 英文：Tidal Surge — A beam crosses the water. Two waves follow the trail of wet footprints.
 潮涌
 技能：潮涌
@@ -3581,6 +3617,7 @@ GUID：1411dbc5bcec7dd89b69ceece10f398d
 所属敌群：地下菌床 [喷嚏菇 ×3，groupID=50，Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset，GUID 624128de66e810f98973577619177a8d]
 毒属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset（GUID 624128de66e810f98973577619177a8d）的 attributes，引用 Assets/Data/Loots/Attributes/Poison_Attribute.asset（GUID d4ed7fcdaf0e4f7fa153118a4219a68f）。
 立绘：Assets/Data/Enemies/Enemies/050 SneezeCap/SneezeCap.png（GUID 688d7701cf6d1cd2792ad50dacb68625）
+战斗表现：3 招共 5 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.386（enemyVisualScale）。
 描述：地下菌群。三顶菌伞共用一条菌丝。左边那只鼻子痒，右边那只已经把眼睛闭上了。
 英文：Sneeze Cap — Three caps share one thread of mycelium. The one on the left gets an itchy nose and the one on the right has already closed its eyes.
@@ -3598,6 +3635,7 @@ GUID：1411dbc5bcec7dd89b69ceece10f398d
 
 1. 喷粉（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/050 SneezeCap/Spores.asset（GUID 98087d117c4040961dbeddb47444f10b）
+姿态图：第 1 颗骰子「抖伞喷粉」— Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Spores_1.png（GUID 9896263bb681bba5ae7470277b0694fd）
 英文：Spore Dust — A cap quivers and a fine powder tickles the nose.
 喷粉
 技能：喷粉
@@ -3615,6 +3653,8 @@ GUID：1411dbc5bcec7dd89b69ceece10f398d
 
 2. 憋气（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/050 SneezeCap/Hold.asset（GUID 71b88e95def185f73f56cf04b27120eb）
+姿态图：第 1 颗骰子「压伞屏息」— Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Hold_1.png（GUID 57b794ecec04cb99bdbbfb77a097cd45）
+姿态图：第 2 颗骰子「鼓褶反喷」— Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Hold_2.png（GUID f66762bad1740735fb921742fabb0dd4）
 英文：Hold Breath — The cap presses down until a bulge forms between the gills.
 憋气
 技能：憋气
@@ -3634,6 +3674,8 @@ GUID：1411dbc5bcec7dd89b69ceece10f398d
 
 3. 大喷嚏（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/050 SneezeCap/Sneeze.asset（GUID 9c92e826cd41d048a86c1a959ef5e50b）
+姿态图：第 1 颗骰子「翻伞蓄势」— Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Sneeze_1.png（GUID ae40c31c1f956f0408aa6f66b5baf63e）
+姿态图：第 2 颗骰子「离地喷嚏」— Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Sneeze_2.png（GUID 0fb7c895fc42948f92800d834267b6b9）
 英文：Great Sneeze — The last cap flips inside out, blowing its roots clear of the earth.
 大喷嚏
 技能：大喷嚏
@@ -3660,6 +3702,7 @@ GUID：8c12632144506a181ca824d71c525750
 所属敌群：方圆三步 [局部雷雨 ×1，groupID=51，Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset，GUID 41e7cb2ab03f1b53c1b211c153a32818]
 电属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset（GUID 41e7cb2ab03f1b53c1b211c153a32818）的 attributes，引用 Assets/Data/Loots/Attributes/Electricity_Attribute.asset（GUID a742c086ed6eff94596369d54c93b633）。
 立绘：Assets/Data/Enemies/Enemies/051 LocalStorm/LocalStorm.png（GUID aff7b83441765045b0fe0f1ac8d66861）
+战斗表现：4 招共 5 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.692（enemyVisualScale）。
 描述：异常天气。一朵小到只够淋湿一个人的乌云。你刚把伞借给队友，它就飘到了队友头上。
 英文：Local Thunderstorm — A rain cloud just big enough to drench one person. As soon as you lend someone your umbrella, it follows them.
@@ -3677,6 +3720,8 @@ GUID：8c12632144506a181ca824d71c525750
 
 1. 阵雨（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/051 LocalStorm/Shower.asset（GUID 4e4302a8dd596fe2105fcb192384066c）
+姿态图：第 1 颗骰子「斜雨疾落」— Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Shower_1.png（GUID 8931c1876de3be1ee2cc1185f3b97873）
+姿态图：第 2 颗骰子「雨幕护身」— Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Shower_2.png（GUID 5c1dff945378dd0fd889b73023b5bf5f）
 英文：Rain Shower — Drops strike the ground and weave a crackling curtain of rain.
 阵雨
 技能：阵雨
@@ -3695,6 +3740,7 @@ GUID：8c12632144506a181ca824d71c525750
 
 2. 静电（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/051 LocalStorm/StaticCharge.asset（GUID 3e26bd209637ca17bf1e9fd0c8623c30）
+姿态图：第 1 颗骰子「电弧缠绕」— Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/StaticCharge_1.png（GUID 7e00cf669ef40f26097642803c30f3b2）
 英文：Static — A spark climbs a sleeve, standing every fiber on end.
 静电
 技能：静电
@@ -3713,6 +3759,7 @@ GUID：8c12632144506a181ca824d71c525750
 
 3. 闷雷（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/051 LocalStorm/Rumble.asset（GUID 59b15f79900fe8a1abf4b2284c32012f）
+姿态图：第 1 颗骰子「云心震响」— Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Rumble_1.png（GUID cfb48991be1245361ab655b03695e734）
 英文：Rumble — The cloud flashes. A muffled boom fills the chest.
 闷雷
 技能：闷雷
@@ -3729,6 +3776,7 @@ GUID：8c12632144506a181ca824d71c525750
 
 4. 落雷（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/051 LocalStorm/Lightning.asset（GUID efaf4f09013e1329c56aa50fa9dd243a）
+姿态图：第 1 颗骰子「引雷下击」— Assets/Data/Enemies/Enemies/051 LocalStorm/Poses/Lightning_1.png（GUID 611d6926bb044096b9c6339b6dd45999）
 英文：Lightning Strike — White light plunges from the cloud along a trail of sparks.
 落雷
 技能：落雷
@@ -3755,6 +3803,8 @@ GUID：f517f92c92a43f29b831aefc714ac2df
 所属敌群：急诊室失物 [出逃心脏 ×1，groupID=52，Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset，GUID 0c83add380eddffb38caf55534e76b91]
 血属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset（GUID 0c83add380eddffb38caf55534e76b91）的 attributes，引用 Assets/Data/Loots/Attributes/Blood_Attribute.asset（GUID 7410f76d819bb1845b5681798475b133）。
 立绘：Assets/Data/Enemies/Enemies/052 RunawayHeart/RunawayHeart.png（GUID 074a04ca724cce775b72ca6e7e998c26）
+回合开始确定阶段后，收缩时显示红色心脉，舒张时显示蓝紫色心脉。回合中生命奇偶变化不会提前换图。「舒张」立绘 Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Relaxed.png（GUID 2f2843e99f63e4429d3faaa428eff826）。
+战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.552（enemyVisualScale）。
 描述：怪诞医学。病床空了，病号服还在。一颗心脏拖着听诊器蹦下楼梯，每跳一步，地上就多一道心电图。
 英文：Runaway Heart — An empty hospital gown lies on the bed. A heart bounces down the stairs trailing a stethoscope, leaving a cardiogram on every step.
@@ -3772,6 +3822,8 @@ GUID：f517f92c92a43f29b831aefc714ac2df
 
 1. 猛跳（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/052 RunawayHeart/Leap.asset（GUID f74c579a5430afda21cb8706bad89afb）
+姿态图：第 1 颗骰子「蜷缩蓄跳」— Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Leap_1.png（GUID 3e6337273bcf4da1225b682be931edca）
+姿态图：第 2 颗骰子「猛跃冲撞」— Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Leap_2.png（GUID fe9d77fa4401998956e88119593126ea）
 英文：Heart Leap — The heart contracts. A second beat strikes the open wound.
 猛跳
 技能：猛跳
@@ -3790,6 +3842,8 @@ GUID：f517f92c92a43f29b831aefc714ac2df
 
 2. 搏动（普通技能池，按内层回合规则选招，阶段 1 / 2）
 资产：Assets/Data/Enemies/Enemies/052 RunawayHeart/Pulse.asset（GUID ea1cbdf7f04671f0107b69e871288029）
+姿态图：第 1 颗骰子「纵身搏动」— Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Pulse_1.png（GUID 2c27552c587dd8e47408a57a29fc82f1）
+姿态图：第 2 颗骰子「绷脉格挡」— Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Pulse_2.png（GUID c2a7be8d7a6b8d8d104dc899a01d36e1）
 英文：Pulse — It springs toward the drip of blood, stretching its vessels into a guard.
 搏动
 技能：搏动
@@ -3809,6 +3863,8 @@ GUID：f517f92c92a43f29b831aefc714ac2df
 
 3. 回流（普通技能池，按内层回合规则选招，阶段 2）
 资产：Assets/Data/Enemies/Enemies/052 RunawayHeart/Reflow.asset（GUID e58aa0ddcac9bc8cda604d50debe80e9）
+姿态图：第 1 颗骰子「收脉回护」— Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Reflow_1.png（GUID 4cdaa340bef85c003639ee1dfc0dc6f5）
+姿态图：第 2 颗骰子「血管鞭扫」— Assets/Data/Enemies/Enemies/052 RunawayHeart/Poses/Reflow_2.png（GUID ba730b2d7de3aa0b359248a9a72ed473）
 英文：Backflow — The vessels curl around the atrium and lash outward as blood returns.
 回流
 技能：回流
@@ -3835,6 +3891,7 @@ GUID：ca2e79f617fda2db2c283154803d25c5
 所属敌群：第一次值班 [实习天使 ×1，groupID=53，Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset，GUID 066ba32844b48e1782a8c40041e73500]
 光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset（GUID 066ba32844b48e1782a8c40041e73500）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
 立绘：Assets/Data/Enemies/Enemies/053 TraineeAngel/TraineeAngel.png（GUID 7c60ac7229bf484f081172c55e15e0f6）
+战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.62（enemyVisualScale）。
 描述：天堂职场喜剧。她把急救流程夹在光环上。第一行写着「优先处理伤势最重者」。第二行被夹子挡住了。
 英文：Angel Intern — Her halo holds the first aid instructions. The first line says to treat the worst injury first. The clip covers the second line.
@@ -3852,6 +3909,8 @@ GUID：ca2e79f617fda2db2c283154803d25c5
 
 1. 敲病历板（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/053 TraineeAngel/Chart.asset（GUID be29d5da8ed4d74283cd18b2a26b1c16）
+姿态图：第 1 颗骰子「挥板下击」— Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Chart_1.png（GUID 9c504a894aa5e6d76bcbef4a98518283）
+姿态图：第 2 颗骰子「病历挡面」— Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Chart_2.png（GUID 7ece8bdd15424ddb8bbc1342a1e12e00）
 英文：Chart Tap — She swings the clipboard and quickly hides behind it.
 敲病历板
 技能：敲病历板
@@ -3870,6 +3929,8 @@ GUID：ca2e79f617fda2db2c283154803d25c5
 
 2. 紧急救护（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/053 TraineeAngel/Rescue.asset（GUID a48229e68e8ad295639a122135234a5d）
+姿态图：第 1 颗骰子「跪地救护」— Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Rescue_1.png（GUID 2914181648cdc9339411c574abfc65d4）
+姿态图：第 2 颗骰子「推板复查」— Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Rescue_2.png（GUID b970f450aeb4bb2007a3829b274c1785）
 英文：First Aid — She finishes the dressing before remembering to check the bed number.
 紧急救护
 技能：紧急救护
@@ -3888,6 +3949,8 @@ GUID：ca2e79f617fda2db2c283154803d25c5
 
 3. 补考（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/053 TraineeAngel/Retest.asset（GUID fd8d9e135cbe0c9859706f0c98712770）
+姿态图：第 1 颗骰子「翻页盖章」— Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Retest_1.png（GUID e153a599c5cda07c39b57ef5c45dd669）
+姿态图：第 2 颗骰子「前掌示范」— Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Retest_2.png（GUID 5373bfac601110915518e15a50aac349）
 英文：Retest — She turns to the page with the red stamp and repeats the demonstration.
 补考
 技能：补考
@@ -3915,6 +3978,7 @@ GUID：13ac074123e50bbdc2e67442154e6ada
 所属敌群：一步之遥 [残局黑王 ×1、棋兵 ×2，groupID=54，Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset，GUID b621a6947eb5c8912241bf56db043592]
 无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
 立绘：Assets/Data/Enemies/Enemies/054 EndgameKing/EndgameKing.png（GUID a5ef62a6c1b52948aa4d2a88724e8186）
+战斗表现：3 招共 5 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.57（enemyVisualScale）。
 描述：国际象棋。只剩三枚黑棋的棋盘立了起来。国王站在原地，两个小兵的影子已经戴上了王冠。
 英文：Black King — The chessboard stands on end. Three black pieces remain. The king stands still, but both pawns already cast crowned shadows.
@@ -3932,6 +3996,8 @@ GUID：13ac074123e50bbdc2e67442154e6ada
 
 1. 王步（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/054 EndgameKing/Step.asset（GUID c16c3341e11b825422e2a3219bd3e9a6）
+姿态图：第 1 颗骰子「王步进格」— Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Step_1.png（GUID 2261e38f05f54a921e76461957a97a40）
+姿态图：第 2 颗骰子「压碎棋格」— Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Step_2.png（GUID a30bf932316cfd70f1dea711eae6d9a1）
 英文：King’s Step — The king moves one square and the whole board tilts.
 王步
 技能：王步
@@ -3951,6 +4017,7 @@ GUID：13ac074123e50bbdc2e67442154e6ada
 
 2. 易位（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/054 EndgameKing/Castle.asset（GUID 433316b786358e74b30a2d39f63dda6c）
+姿态图：第 1 颗骰子「扬袍掩护」— Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/Castle_1.png（GUID 39504c502627edd432746aedd5bc5633）
 英文：Castling — The king raises his cape and shelters a wounded piece as it moves.
 易位
 技能：易位
@@ -3968,6 +4035,8 @@ GUID：13ac074123e50bbdc2e67442154e6ada
 
 3. 孤王（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/054 EndgameKing/LoneKing.asset（GUID 1763119d2ab2b05dc93d8516588fa0fd）
+姿态图：第 1 颗骰子「脱冠蓄势」— Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/LoneKing_1.png（GUID 681680e8c28ff80b1e4469c1b4658dbe）
+姿态图：第 2 颗骰子「掀盘掷冠」— Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/LoneKing_2.png（GUID e078060288f2baec89ef9aa12dd77fb7）
 英文：Lone King — He takes off his crown and tears up the last rank with his own hands.
 孤王
 技能：孤王
@@ -3994,6 +4063,7 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 所属敌群：空场冠军赛 [红角拳王 ×1，groupID=55，Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset，GUID 6ceafaef7c62a01baad224d55e074f40]
 血属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset（GUID 6ceafaef7c62a01baad224d55e074f40）的 attributes，引用 Assets/Data/Loots/Attributes/Blood_Attribute.asset（GUID 7410f76d819bb1845b5681798475b133）。
 立绘：Assets/Data/Enemies/Enemies/055 RedCornerChampion/RedCornerChampion.png（GUID 60017a908255d44312549c477153addb）
+战斗表现：5 招共 9 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.69（enemyVisualScale）。
 描述：职业拳击。老拳手的腰带上嵌着一块翻页计分牌。每次有人格挡成功，台下就传来两声掌声，尽管观众席是空的。
 英文：Red Corner Champion — The old boxer wears a scoreboard on his belt. Every successful block draws two claps from the empty seats.
@@ -4011,6 +4081,8 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 
 1. 刺拳（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Jab.asset（GUID 4ef14cefcebe30dc360464406930e061）
+姿态图：第 1 颗骰子「直拳速刺」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Jab_1.png（GUID 1c99b32956a5c9231e3343e6d070e06a）
+姿态图：第 2 颗骰子「低身补刺」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Jab_2.png（GUID 772be3e6b7f1dc5263ca787e595a51ce）
 英文：Jab — A quick second punch slips past the raised arm.
 刺拳
 技能：刺拳
@@ -4028,6 +4100,8 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 
 2. 抱架（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Guard.asset（GUID 9e42b2b7312749d80c67cf49d0b61f5f）
+姿态图：第 1 颗骰子「双臂抱架」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Guard_1.png（GUID 3ff66eb16071abb5df9f597c9740a2ad）
+姿态图：第 2 颗骰子「俯身反击」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Guard_2.png（GUID f859757546f59a93efa9a92b40f3c48b）
 英文：High Guard — The champion covers his jaw and counters as his opponent draws back.
 抱架
 技能：抱架
@@ -4045,6 +4119,8 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 
 3. 摆拳（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Swing.asset（GUID 4ea4b07760489cbedc339b8f5551a16d）
+姿态图：第 1 颗骰子「侧身摆拳」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Swing_1.png（GUID 11d2ce0a6da4178b58fa4ce7aed6bd3f）
+姿态图：第 2 颗骰子「转身回摆」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Swing_2.png（GUID 3c945536220976ae5fbc29089e2f5ee1）
 英文：Hook — Left and right gloves slip around the guard and hit the same spot.
 摆拳
 技能：摆拳
@@ -4063,6 +4139,8 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 
 4. 重拳（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Heavy.asset（GUID 962bf46d56b99feaf517072346358b01）
+姿态图：第 1 颗骰子「踏步重击」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Heavy_1.png（GUID 7662bd057c0cc861929e3a8c7cf48d1b）
+姿态图：第 2 颗骰子「过顶压拳」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Heavy_2.png（GUID 88e759447801efc56ba8dfdc499b802b）
 英文：Heavy Blow — He leans his weight into the first punch and steps in for a second.
 重拳
 技能：重拳
@@ -4080,6 +4158,7 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 
 5. 试探步（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/055 RedCornerChampion/Feint.asset（GUID bc3cc0750d547460116a0f0b5f57956b）
+姿态图：第 1 颗骰子「虚步后仰」— Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Feint_1.png（GUID 88dfb3688a598dbefad58fe501689ab2）
 英文：Feint — A tap of the champion’s foot draws his opponent half a step forward.
 试探步
 技能：试探步
@@ -4105,6 +4184,9 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 所属敌群：最后一笔 [壁上墨龙 ×1，groupID=56，Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset，GUID cc12adb7c01b56e18d47e2d5e9fcc6bf]
 暗属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset（GUID cc12adb7c01b56e18d47e2d5e9fcc6bf）的 attributes，引用 Assets/Data/Loots/Attributes/Dark_Attribute.asset（GUID d1b4ed53851df2549bd58022556ca4be）。
 立绘：Assets/Data/Enemies/Enemies/056 InkDragon/InkDragon.png（GUID f2ba873b7c5bb5f012b8b6f1380087cd）
+纸上身和离墙各有独立立绘。离墙后的「腾云」与「惊雷」使用带朱瞳和青色云气的姿态。「离墙」立绘 Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Airborne.png（GUID 7ecf1b3c463e8cf2be264da7df7ad16e）。
+实际发动「点睛」后，墨龙睁开朱红眼睛，本回合仍在墙上。下回合开始时才腾空离墙，并解除直接伤害上限。「朱笔点睛」立绘 Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Painted.png（GUID 7c4608ae1cb64d07f312220a52ec52ce）。
+战斗表现：5 招共 10 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.71（enemyVisualScale）。
 描述：水墨神话。两只眼睛处各留了一圈白。画师倒在墙根，手里的笔却悬在半空，笔尖还挂着最后一滴墨。
 英文：Ink Dragon — Two empty circles mark the eyes. The painter lies at the foot of the wall, but the brush still hangs in midair, holding one final drop of ink.
@@ -4122,6 +4204,8 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 
 1. 泼墨（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/056 InkDragon/Ink.asset（GUID 31bbd8925361b2dbb9d277c94fdd94ba）
+姿态图：第 1 颗骰子「扫尾泼墨」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ink_1.png（GUID 0c256e9963623c47034eb2079589511e）
+姿态图：第 2 颗骰子「墨潮扑面」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ink_2.png（GUID e4eaafd0b8396118397a5f2b4813e36e）
 英文：Ink Splash — A flick of the dragon’s tail overturns the inkstone.
 泼墨
 技能：泼墨
@@ -4140,6 +4224,7 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 
 2. 留白（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/056 InkDragon/Blank.asset（GUID e0a796ebb2138398360f4e7db96ba9ca）
+姿态图：第 1 颗骰子「围身留白」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Blank_1.png（GUID 3f5389714f59f716776559e4f714acf0）
 英文：Negative Space — The brush lifts and a blow lands in the empty space of the painting.
 留白
 技能：留白
@@ -4156,6 +4241,8 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 
 3. 游鳞（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/056 InkDragon/Scales.asset（GUID 33037a1f5607705da1f148acad99b6d5）
+姿态图：第 1 颗骰子「游鳞出画」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Scales_1.png（GUID 7ffd3007902f5b433bcaf1f820ec99a0）
+姿态图：第 2 颗骰子「卷鳞回扫」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Scales_2.png（GUID 0c09e3c8c8e87453b5891cf4f78f9dee）
 英文：Drifting Scales — Ink scales slip past an ankle and swim back into the wall.
 游鳞
 技能：游鳞
@@ -4174,6 +4261,9 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 
 4. 腾云（普通技能池，按内层回合规则选招，阶段 2）
 资产：Assets/Data/Enemies/Enemies/056 InkDragon/Ascend.asset（GUID c4d64d2c94ac943d64aad48ea28604f2）
+姿态图：第 1 颗骰子「穿云突进」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_1.png（GUID 67d3b227279fa0604f8d6c62218ae31f）
+姿态图：第 2 颗骰子「盘鳞挡击」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_2.png（GUID a7e8b832dbebeb83804bae18bef41431）
+姿态图：第 3 颗骰子「探爪回击」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Ascend_3.png（GUID 70d18cfc45b74bcc67971134b99912e0）
 英文：Cloud Ascent — The dragon bursts through the clouds, coils to block and strikes back with a claw.
 腾云
 技能：腾云
@@ -4193,6 +4283,8 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 
 5. 惊雷（普通技能池，按内层回合规则选招，阶段 2）
 资产：Assets/Data/Enemies/Enemies/056 InkDragon/Thunder.asset（GUID 3a9b00ac4398bc0bf2c38570aa170c43）
+姿态图：第 1 颗骰子「须角蓄雷」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Thunder_1.png（GUID c169492a7663203c6f1181cf2f238833）
+姿态图：第 2 颗骰子「霹雳俯击」— Assets/Data/Enemies/Enemies/056 InkDragon/Poses/Thunder_2.png（GUID cc706c38713c21f01a098812333f5d11）
 英文：Thunderclap — Its whiskers twitch. Thunder cracks twice in the low clouds.
 惊雷
 技能：惊雷
@@ -4211,6 +4303,7 @@ GUID：932bba423eb8f24b6d84792e662f30eb
 
 6. 点睛（授予玩家：加入全队临时技能池，阶段 1）
 资产：Assets/Data/Enemies/Enemies/056 InkDragon/PaintEye.asset（GUID 16b93c19c2285ef614b9fe522a85cf04）
+技能表现：实际发动「点睛」后，墨龙睁开朱红眼睛，本回合仍在墙上。下回合开始时才腾空离墙，并解除直接伤害上限。玩家立绘不变。
 英文：Paint the Eye — The dragon blinks the moment the brush touches its eye.
 点睛
 技能：点睛
@@ -4236,6 +4329,7 @@ GUID：a29efeaa0f731f6cfa565c5b1d6210eb
 所属敌群：低空月食 [走失的月亮 ×1，groupID=57，Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset，GUID c2a7bdb7771c97b9d3e9d37be71f9c1f]
 光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset（GUID c2a7bdb7771c97b9d3e9d37be71f9c1f）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
 立绘：Assets/Data/Enemies/Enemies/057 LostMoon/LostMoon.png（GUID c8b4e7c750db074b4bbaa9ce82924ecf）
+战斗表现：4 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.69（enemyVisualScale）。
 描述：宇宙异象。一颗小月亮卡在离地三尺的地方，坑洞里还有一把插歪的小旗。夜色一变，脚边的石头开始往天上掉。
 英文：Lost Moon — A small moon hangs three feet off the ground. A crooked flag sticks out of a crater. At dusk pebbles start falling skyward.
@@ -4253,6 +4347,8 @@ GUID：a29efeaa0f731f6cfa565c5b1d6210eb
 
 1. 碎星（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/057 LostMoon/Shatter.asset（GUID 3e7513e2dfa1e5aa76f274a64858b932）
+姿态图：第 1 颗骰子「落石先发」— Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Shatter_1.png（GUID b4c0a947e067c9ae1bab981f8c6f61ed）
+姿态图：第 2 颗骰子「崩岩追击」— Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Shatter_2.png（GUID 6ac746c5ad1488456eacf16b8da516c8）
 英文：Shattered Stars — Two rocks break free and fall one after the other.
 碎星
 技能：碎星
@@ -4271,6 +4367,8 @@ GUID：a29efeaa0f731f6cfa565c5b1d6210eb
 
 2. 环轨（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/057 LostMoon/Orbit.asset（GUID cbe2f9f5ad86c1682141542c1519f8b8）
+姿态图：第 1 颗骰子「抱石环卫」— Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Orbit_1.png（GUID 8dafd2d3122bda0916bd23ab8aab4aca）
+姿态图：第 2 颗骰子「飞岩折返」— Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Orbit_2.png（GUID c0fccb28b8a644e21bf37aa1b5e63d28）
 英文：Orbit — A stone swings around the moon, blocks a blow and retraces its path.
 环轨
 技能：环轨
@@ -4288,6 +4386,7 @@ GUID：a29efeaa0f731f6cfa565c5b1d6210eb
 
 3. 牵引（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/057 LostMoon/Pull.asset（GUID d7bfc01174c15565d21be043e666dd1f）
+姿态图：第 1 颗骰子「引石上浮」— Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Pull_1.png（GUID e0838ae82c4acb28fca06b84e3e86b31）
 英文：Gravitational Pull — The moon tugs at the rubble, slowing itself down.
 牵引
 技能：牵引
@@ -4304,6 +4403,7 @@ GUID：a29efeaa0f731f6cfa565c5b1d6210eb
 
 4. 坠月（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/057 LostMoon/Fall.asset（GUID 7b8fd2bbc21d14ae99e77a77e2129209）
+姿态图：第 1 颗骰子「裂月下坠」— Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Fall_1.png（GUID aac7dd3f194b1bbbe448db17b9381cea）
 英文：Moonfall — The round shadow grows until the whole moon falls from overhead.
 坠月
 技能：坠月
@@ -4330,6 +4430,7 @@ GUID：a7b671ca10630d302729b64f24cccfa4
 所属敌群：一步之遥 [残局黑王 ×1、棋兵 ×2，groupID=54，Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset，GUID b621a6947eb5c8912241bf56db043592]
 无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
 立绘：Assets/Data/Enemies/Enemies/5401 ChessPawn/ChessPawn.png（GUID 44cead1e2f4b7a213b257e8ebb2509af）
+战斗表现：2 招共 3 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
 战斗立绘倍率为 0.36（enemyVisualScale），兵与后共用该倍率。
 描述：它在棋盘边缘停了一下，终于轮到它选自己的名字了。
 英文：Pawn — It pauses at the edge of the board. At last it can choose its own name.
@@ -4348,6 +4449,7 @@ GUID：a7b671ca10630d302729b64f24cccfa4
 
 1. 进一格（普通技能池，按内层回合规则选招，阶段 1）
 资产：Assets/Data/Enemies/Enemies/5401 ChessPawn/Advance.asset（GUID aeda8d14539f7f1b16b388eab9067f77）
+姿态图：第 1 颗骰子「进兵越线」— Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Advance_1.png（GUID 4cdc7f25436913ae49a798bc9bbba90c）
 英文：Advance — One square closer to the far side.
 进一格
 技能：进一格
@@ -4365,6 +4467,8 @@ GUID：a7b671ca10630d302729b64f24cccfa4
 
 2. 斜贯（普通技能池，按内层回合规则选招，阶段 2）
 资产：Assets/Data/Enemies/Enemies/5401 ChessPawn/Diagonal.asset（GUID 9811210cf56799575c1aa5b357e365a2）
+姿态图：第 1 颗骰子「斜线贯穿」— Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Diagonal_1.png（GUID d6493406488db2df6408601f0d3302d1）
+姿态图：第 2 颗骰子「折返横扫」— Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Diagonal_2.png（GUID dfad2d96a4c55e2ad3fdcd40fcedee14）
 英文：Diagonal Sweep — The new queen’s shadow cuts across the board and crosses the same square on the way back.
 斜贯
 技能：斜贯

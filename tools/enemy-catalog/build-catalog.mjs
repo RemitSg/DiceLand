@@ -43,7 +43,11 @@ assert.equal(snapshots.enemyCatalog.snapshotDate, catalog.summary.timestamp.slic
 
 const portraits = {};
 const portraitGuids = new Set(enemies.map(enemy => enemy.portrait).filter(Boolean));
-for (const {name, raw, stages} of catalog.enemies) {
+for (const {name, raw, stages, passive_visual} of catalog.enemies) {
+  if (passive_visual) {
+    assert.equal(passive_visual.portrait, raw.innerPassiveSprite.guid, `${name}被动立绘与资产不一致`);
+    portraitGuids.add(passive_visual.portrait);
+  }
   for (const [index, stage] of stages.entries()) {
     if (!stage.portrait) continue;
     assert.equal(stage.portrait, raw.stageSprites[index].stageSprite.guid, `${name}「${stage.name}」形态立绘与资产不一致`);
@@ -57,6 +61,15 @@ for (const guid of portraitGuids) {
     .resize(220, 220, {fit: 'inside', withoutEnlargement: true})
     .webp({quality: 86}).toBuffer();
   portraits[guid] = `data:image/webp;base64,${bytes.toString('base64')}`;
+}
+
+for (const {skills} of catalog.enemies) {
+  for (const skill of skills) {
+    for (const pose of skill.presentations || []) {
+      const fx = skill.raw.dicePresentationSettings[pose.die - 1];
+      assert.equal(pose.sprite_guid, fx.skillSpriteOverride.guid, `${skill.name}第 ${pose.die} 骰姿态与资产不一致`);
+    }
+  }
 }
 
 const skillArt = {};

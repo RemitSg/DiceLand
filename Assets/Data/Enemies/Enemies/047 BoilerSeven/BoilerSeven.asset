@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   innerKind: 2
   innerPassiveStatus: {fileID: 0}
+  innerPassiveSprite: {fileID: 21300000, guid: 426a8fd5e6801ee82fd7db7a446b9503, type: 3}
   enemyID: 47
   enemyName: "七号锅炉"
   localizationKey: "enemy.inner.boiler"
@@ -29,7 +30,7 @@ MonoBehaviour:
     maxSpeedOverride: 4
     speedButtonCountOverride: 3
   - stageName: "停机"
-    stageSprite: {fileID: 21300000, guid: 3d4a1741a669699ef4c592326bb847df, type: 3}
+    stageSprite: {fileID: 21300000, guid: 27638cdb3161ce4b3e3e04fb54749dda, type: 3}
     minSpeedOverride: 1
     maxSpeedOverride: 1
     speedButtonCountOverride: 1

@@ -88,6 +88,16 @@ try {
   equal(stageImages, pawn.raw.stageSprites.map(stage => embedded.portraits[stage.stageSprite.guid]), '棋兵形态按升变顺序显示');
   equal(new Set(stageImages).size, 2, '兵与后的立绘不同');
   await page.locator('#close').click();
+  const dragon = catalog.enemies.find(enemy => enemy.enemy_id === 56);
+  await fill('腾云');
+  await card(dragon.guid).click();
+  const ascend = dragon.skills.find(skill => skill.name === '腾云');
+  const poses = page.locator(`[data-skill="${ascend.guid}"] .skill-art img`);
+  equal(await poses.evaluateAll(images => images.map(image => image.src)),
+    ascend.raw.dicePresentationSettings.map(fx => embedded.skillArt[fx.skillSpriteOverride.guid]), '腾云逐骰姿态');
+  equal(await page.locator('#overview .passive-visual img').getAttribute('src'),
+    embedded.portraits[dragon.raw.innerPassiveSprite.guid], '点睛后显示墨龙的待机变化');
+  await page.locator('#close').click();
   await fill('#015');
   const twins = catalog.enemies.filter(enemy => enemy.number === 15);
   equal(new Set(await ids()), new Set(twins.map(enemy => enemy.guid)));
