@@ -1507,7 +1507,9 @@
           "Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Dive_2.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "森林战场按画面左右分配两只鼯鼠的位置。左侧先用「掠食」，右侧先用「掩护」，两只分别判定是否蓄势。",
+    "mechanics_reviewed_at": "2026-12-30"
   },
   {
     "number": 47,
@@ -1632,7 +1634,7 @@
     "passive_visual": {
       "portrait": "a79bf36b30b229acf1c2cc6d274df30b",
       "label": "画像锁定",
-      "condition": "玩家赢下「验明正身」第一骰时，空白通缉令变为朱圈画像。下一回合结束后恢复留白。",
+      "condition": "玩家赢下「验明正身」第一骰时，空白通缉令变为朱圈画像。下一回合结束时恢复留白，并清除姓名提示。",
       "path": "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Marked.png"
     },
     "skill_presentations": [
@@ -1660,7 +1662,9 @@
           "Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Curl_2.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "「领赏」所在回合结束时，画像与姓名提示一起清除。等待下一回合时已恢复留白。",
+    "mechanics_reviewed_at": "2026-12-30"
   },
   {
     "number": 49,
@@ -1782,7 +1786,9 @@
           "Assets/Data/Enemies/Enemies/050 SneezeCap/Poses/Sneeze_2.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "森林战场按画面从左到右分配三只喷嚏菇的位置，中间一只按镜头中的间距居中。「憋气」从最左侧开始，轮换时跳过已倒下的位置。",
+    "mechanics_reviewed_at": "2026-12-30"
   },
   {
     "number": 51,
@@ -1973,7 +1979,9 @@
           "Assets/Data/Enemies/Enemies/053 TraineeAngel/Poses/Retest_2.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "「补考」所在回合结束时清除「误诊」记录和姓名提示。刚完成救护的回合结束时保留记录。",
+    "mechanics_reviewed_at": "2026-12-30"
   },
   {
     "number": 54,
@@ -2030,7 +2038,9 @@
           "Assets/Data/Enemies/Enemies/054 EndgameKing/Poses/LoneKing_2.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "森林战场从左到右依次为左兵、黑王、右兵。黑王在镜头里居中，给两侧棋兵的速度数字留出位置。左兵先升变。",
+    "mechanics_reviewed_at": "2026-12-30"
   },
   {
     "number": 55,
@@ -2107,7 +2117,9 @@
           "Assets/Data/Enemies/Enemies/055 RedCornerChampion/Poses/Feint_1.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "本局第 3 回合出招时保留前两回合的比分。该回合结束后，计分牌立即清零，等待下一局。",
+    "mechanics_reviewed_at": "2026-12-30"
   },
   {
     "number": 56,
@@ -2268,7 +2280,9 @@
           "Assets/Data/Enemies/Enemies/057 LostMoon/Poses/Fall_1.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "倒转时，每个速度槽分两行显示速度，上方小字标出原速度，下方大字显示结算速度。下回合重新掷速后恢复单行。",
+    "mechanics_reviewed_at": "2026-12-30"
   },
   {
     "number": 5401,
@@ -2324,6 +2338,8 @@
           "Assets/Data/Enemies/Enemies/5401 ChessPawn/Poses/Diagonal_2.png"
         ]
       }
-    ]
+    ],
+    "battle_presentation_note": "棋兵按森林战场的画面位置区分左右。第 3 回合升变的是左兵，第 4 回合升变的是右兵。",
+    "mechanics_reviewed_at": "2026-12-30"
   }
 ]

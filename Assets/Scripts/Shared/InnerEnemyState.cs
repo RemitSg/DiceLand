@@ -204,7 +204,6 @@ internal sealed class InnerEnemyState
                 break;
             case InnerEnemyKind.Boxer:
                 int bout = round % 3;
-                if (bout == 1) playerScore = boxerScore = 0;
                 if (bout == 0 && boxerScore > playerScore)
                     owner.AddStatus(Passive, "strength", "临时强壮", 1);
                 if (bout == 0 && playerScore > boxerScore && allies != null)
@@ -342,6 +341,20 @@ internal sealed class InnerEnemyState
 
     private bool Marked(BattleAllyController target) => recordedRound == round && target != null &&
         target == recordedAlly && target.GetStatusStacks(Passive) > 0;
+
+    internal void EndRound()
+    {
+        if (Kind == InnerEnemyKind.Boxer && round % 3 == 0)
+            playerScore = boxerScore = 0;
+
+        // Keep a new portrait or diagnosis until its follow-up round has actually ended.
+        if (recordedRound <= 0 || recordedRound != round) return;
+
+        recordedAlly = null;
+        recordedRound = 0;
+        if (Kind == InnerEnemyKind.Warrant)
+            ShowPassive(false);
+    }
 
     internal int PowerBonus(EnemySkill_SO skill, int die, BattleAllyController target)
     {

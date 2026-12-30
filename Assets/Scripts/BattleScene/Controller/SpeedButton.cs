@@ -1617,7 +1617,7 @@ public partial class SpeedButton : MonoBehaviour
         ApplySpeedTextPresentation();
         var tmp = speedText.GetComponent<TextMeshPro>();
         string label = speedBeforeReversal.HasValue
-            ? $"<size=65%>{speedBeforeReversal.Value}→</size>{speed}" : speed.ToString();
+            ? $"<size=55%>{speedBeforeReversal.Value}↓</size>\n{speed}" : speed.ToString();
         if (tmp != null) { tmp.text = label; return; }
         var tmpUGUI = speedText.GetComponent<TextMeshProUGUI>();
         if (tmpUGUI != null) tmpUGUI.text = label;
@@ -1629,7 +1629,11 @@ public partial class SpeedButton : MonoBehaviour
         if (speedText == null)
             return;
 
-        speedText.transform.localPosition = speedTextLocalOffset;
+        // Stack the old speed above the current value so adjacent slots remain legible.
+        Vector3 offset = speedTextLocalOffset;
+        if (speedBeforeReversal.HasValue)
+            offset.y += 0.32f;
+        speedText.transform.localPosition = offset;
 
         TextMeshPro tmp = speedText.GetComponent<TextMeshPro>();
         if (tmp != null)
@@ -1655,7 +1659,7 @@ public partial class SpeedButton : MonoBehaviour
             tmpUGUI.alignment = TextAlignmentOptions.Center;
 
             RectTransform rect = tmpUGUI.rectTransform;
-            rect.anchoredPosition3D = speedTextLocalOffset;
+            rect.anchoredPosition3D = offset;
         }
     }
 

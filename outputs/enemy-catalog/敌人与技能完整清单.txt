@@ -1,5 +1,7 @@
 DiceLand：当前全部敌人和技能明细
 
+2026-12-30 内层战斗表现修订。校正鼯鼠、喷嚏菇和黑王棋组在森林战场的左右顺序。通缉令画像与实习天使的误诊提示在生效回合结束时清除。拳王每局第 3 回合结束时清零比分。月亮倒转速度时分行显示原值和结算值。 本次更新 8 个敌人条目。仍收录 66 个敌人资产与 186 个关联技能，技能数值、投放及掉落不变，其他历史条目未重新导出。
+
 2026-12-15 技能表现增量。内层 046–057、5401 的 46 个敌方技能共 79 颗骰子，各自绑定一张透明姿态图，每次播放 0.5 秒。补齐停机、舒张、离墙 3 张阶段立绘及 5 张被动态立绘。「点睛」改变墨龙外观，玩家沿用本人立绘。技能数值、投放和掉落沿用原配置。 敌人资产共 66 个，关联技能共 186 个。未重新导出其他历史内容。
 无对手的防御骰在原地播放已配置的动作，只执行原有使用时词条。技能姿态以当前形态为恢复目标，实际换形会中止旧姿态。
 
@@ -3240,6 +3242,7 @@ GUID：4fb49cd5b05910aa69c4a808c3772662
 立绘：Assets/Data/Enemies/Enemies/046 GlidingSquirrel/GlidingSquirrel.png（GUID 07ff11bac6bd96139faeb43d18d2fa67）
 「掠食」或「掩护」的攻击骰命中后，命中的鼯鼠单独张开翼膜，发动「俯冲」时收起。若未能行动，在下一次正常选招时复原。「张膜蓄势」立绘 Assets/Data/Enemies/Enemies/046 GlidingSquirrel/Poses/Tailwind.png（GUID 03e7b9100b188de0e941aed94b8b0a4e）。
 战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+森林战场按画面左右分配两只鼯鼠的位置。左侧先用「掠食」，右侧先用「掩护」，两只分别判定是否蓄势。
 战斗立绘倍率为 0.529（enemyVisualScale）。
 描述：林间野生动物。它把松果塞进腮帮子里当配重。飞得太快时，整张脸会被风吹到耳朵后面。
 英文：Gliding Squirrel — It stuffs pinecones into its cheeks for ballast. At top speed its face winds up somewhere behind its ears.
@@ -3442,8 +3445,9 @@ GUID：6b818299bceb0cf65ce25dd45ed5e717
 所属敌群：悬赏栏 [活通缉令 ×1，groupID=48，Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset，GUID dba3f024daa8953415ea4f8fcbca7c7b]
 暗属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset（GUID dba3f024daa8953415ea4f8fcbca7c7b）的 attributes，引用 Assets/Data/Loots/Attributes/Dark_Attribute.asset（GUID d1b4ed53851df2549bd58022556ca4be）。
 立绘：Assets/Data/Enemies/Enemies/048 LivingWarrant/LivingWarrant.png（GUID 691db163a4b4789b93108bccb9c4db3e）
-玩家赢下「验明正身」第一骰时，空白通缉令变为朱圈画像。下一回合结束后恢复留白。「画像锁定」立绘 Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Marked.png（GUID a79bf36b30b229acf1c2cc6d274df30b）。
+玩家赢下「验明正身」第一骰时，空白通缉令变为朱圈画像。下一回合结束时恢复留白，并清除姓名提示。「画像锁定」立绘 Assets/Data/Enemies/Enemies/048 LivingWarrant/Poses/Marked.png（GUID a79bf36b30b229acf1c2cc6d274df30b）。
 战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+「领赏」所在回合结束时，画像与姓名提示一起清除。等待下一回合时已恢复留白。
 战斗立绘倍率为 0.594（enemyVisualScale）。
 描述：西部悬赏。一张被风吹走的通缉令，画像的位置挖了个洞。一支炭笔从背后探出来，等着给人画胡子。
 英文：Living Wanted Poster — A runaway wanted poster with a hole where the portrait should be. A charcoal pencil peeks out from behind, waiting to draw a mustache.
@@ -3618,6 +3622,7 @@ GUID：1411dbc5bcec7dd89b69ceece10f398d
 毒属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset（GUID 624128de66e810f98973577619177a8d）的 attributes，引用 Assets/Data/Loots/Attributes/Poison_Attribute.asset（GUID d4ed7fcdaf0e4f7fa153118a4219a68f）。
 立绘：Assets/Data/Enemies/Enemies/050 SneezeCap/SneezeCap.png（GUID 688d7701cf6d1cd2792ad50dacb68625）
 战斗表现：3 招共 5 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+森林战场按画面从左到右分配三只喷嚏菇的位置，中间一只按镜头中的间距居中。「憋气」从最左侧开始，轮换时跳过已倒下的位置。
 战斗立绘倍率为 0.386（enemyVisualScale）。
 描述：地下菌群。三顶菌伞共用一条菌丝。左边那只鼻子痒，右边那只已经把眼睛闭上了。
 英文：Sneeze Cap — Three caps share one thread of mycelium. The one on the left gets an itchy nose and the one on the right has already closed its eyes.
@@ -3892,6 +3897,7 @@ GUID：ca2e79f617fda2db2c283154803d25c5
 光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset（GUID 066ba32844b48e1782a8c40041e73500）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
 立绘：Assets/Data/Enemies/Enemies/053 TraineeAngel/TraineeAngel.png（GUID 7c60ac7229bf484f081172c55e15e0f6）
 战斗表现：3 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+「补考」所在回合结束时清除「误诊」记录和姓名提示。刚完成救护的回合结束时保留记录。
 战斗立绘倍率为 0.62（enemyVisualScale）。
 描述：天堂职场喜剧。她把急救流程夹在光环上。第一行写着「优先处理伤势最重者」。第二行被夹子挡住了。
 英文：Angel Intern — Her halo holds the first aid instructions. The first line says to treat the worst injury first. The clip covers the second line.
@@ -3979,6 +3985,7 @@ GUID：13ac074123e50bbdc2e67442154e6ada
 无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
 立绘：Assets/Data/Enemies/Enemies/054 EndgameKing/EndgameKing.png（GUID a5ef62a6c1b52948aa4d2a88724e8186）
 战斗表现：3 招共 5 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+森林战场从左到右依次为左兵、黑王、右兵。黑王在镜头里居中，给两侧棋兵的速度数字留出位置。左兵先升变。
 战斗立绘倍率为 0.57（enemyVisualScale）。
 描述：国际象棋。只剩三枚黑棋的棋盘立了起来。国王站在原地，两个小兵的影子已经戴上了王冠。
 英文：Black King — The chessboard stands on end. Three black pieces remain. The king stands still, but both pawns already cast crowned shadows.
@@ -4064,6 +4071,7 @@ GUID：a0c43208a062a9d7cd99dbda30acd5f6
 血属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset（GUID 6ceafaef7c62a01baad224d55e074f40）的 attributes，引用 Assets/Data/Loots/Attributes/Blood_Attribute.asset（GUID 7410f76d819bb1845b5681798475b133）。
 立绘：Assets/Data/Enemies/Enemies/055 RedCornerChampion/RedCornerChampion.png（GUID 60017a908255d44312549c477153addb）
 战斗表现：5 招共 9 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+本局第 3 回合出招时保留前两回合的比分。该回合结束后，计分牌立即清零，等待下一局。
 战斗立绘倍率为 0.69（enemyVisualScale）。
 描述：职业拳击。老拳手的腰带上嵌着一块翻页计分牌。每次有人格挡成功，台下就传来两声掌声，尽管观众席是空的。
 英文：Red Corner Champion — The old boxer wears a scoreboard on his belt. Every successful block draws two claps from the empty seats.
@@ -4330,6 +4338,7 @@ GUID：a29efeaa0f731f6cfa565c5b1d6210eb
 光属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset（GUID c2a7bdb7771c97b9d3e9d37be71f9c1f）的 attributes，引用 Assets/Data/Loots/Attributes/Light_Attribute.asset（GUID ddc1ec768733b22408abe60ae5a8211c）。
 立绘：Assets/Data/Enemies/Enemies/057 LostMoon/LostMoon.png（GUID c8b4e7c750db074b4bbaa9ce82924ecf）
 战斗表现：4 招共 6 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+倒转时，每个速度槽分两行显示速度，上方小字标出原速度，下方大字显示结算速度。下回合重新掷速后恢复单行。
 战斗立绘倍率为 0.69（enemyVisualScale）。
 描述：宇宙异象。一颗小月亮卡在离地三尺的地方，坑洞里还有一把插歪的小旗。夜色一变，脚边的石头开始往天上掉。
 英文：Lost Moon — A small moon hangs three feet off the ground. A crooked flag sticks out of a crater. At dusk pebbles start falling skyward.
@@ -4431,6 +4440,7 @@ GUID：a7b671ca10630d302729b64f24cccfa4
 无属性来自敌群 Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset（GUID b621a6947eb5c8912241bf56db043592）的 attributes，引用 Assets/Data/Loots/Attributes/Normal_Attribute.asset（GUID 788131ca1a348184493b47496b3d4696）。
 立绘：Assets/Data/Enemies/Enemies/5401 ChessPawn/ChessPawn.png（GUID 44cead1e2f4b7a213b257e8ebb2509af）
 战斗表现：2 招共 3 颗敌方骰，逐骰切换姿态，每次 0.5 秒。动作结束后按当前阶段和被动状态恢复，换形时中止旧姿态。
+棋兵按森林战场的画面位置区分左右。第 3 回合升变的是左兵，第 4 回合升变的是右兵。
 战斗立绘倍率为 0.36（enemyVisualScale），兵与后共用该倍率。
 描述：它在棋盘边缘停了一下，终于轮到它选自己的名字了。
 英文：Pawn — It pauses at the edge of the board. At last it can choose its own name.

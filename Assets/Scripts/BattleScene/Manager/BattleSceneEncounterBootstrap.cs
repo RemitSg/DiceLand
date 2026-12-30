@@ -187,6 +187,7 @@ public partial class BattleSceneEncounterBootstrap : MonoBehaviour
     {
         int count = enemies != null ? enemies.Count : 0;
         List<Transform> anchorPoints = CollectAnchorsByPrefix(enemyAnchorNamePrefix);
+        OrderInnerFormationAnchors(enemies, anchorPoints);
         Debug.Log($"[BattleSceneEncounterBootstrap] Encounter '{encounterLabel}' requested {count} enemies. Enemy anchor count: {anchorPoints.Count}.");
 
         for (int i = 0; i < count; i++)
@@ -200,11 +201,53 @@ public partial class BattleSceneEncounterBootstrap : MonoBehaviour
 
             Transform anchor = i < anchorPoints.Count ? anchorPoints[i] : null;
             Vector3 spawnPosition = anchor != null ? anchor.position : CalculateFallbackSpawnPosition(enemyFormationCenter, i, count);
+            if (count == 3 && i == 1 && anchorPoints.Count >= count &&
+                (enemyData.innerKind == InnerEnemyKind.King || enemyData.innerKind == InnerEnemyKind.Mushroom))
+            {
+                spawnPosition = CenterInnerFormationSlot(Camera.main, anchorPoints[0].position, spawnPosition, anchorPoints[2].position);
+            }
             Debug.Log($"[BattleSceneEncounterBootstrap] Spawning enemy '{enemyData.enemyName}' at {(anchor != null ? anchor.name : "fallback position")} -> {spawnPosition}.");
             SpawnEnemy(enemyData, spawnPosition, i);
         }
 
         Debug.Log($"[BattleSceneEncounterBootstrap] Spawned encounter '{encounterLabel}' with {battleManager.ManagedData.EnemyCount} enemies.");
+    }
+
+    private static Vector3 CenterInnerFormationSlot(Camera camera, Vector3 left, Vector3 middle, Vector3 right)
+    {
+        if (camera == null)
+            return middle;
+
+        // The middle anchor is closer to the camera. Keep its depth but leave
+        // equal screen space on either side for the neighbours' speed buttons.
+        Vector3 a = camera.WorldToViewportPoint(left);
+        Vector3 b = camera.WorldToViewportPoint(middle);
+        Vector3 c = camera.WorldToViewportPoint(right);
+        if (a.z > 0 && b.z > 0 && c.z > 0 && a.x < c.x)
+        {
+            b.x = (a.x + c.x) * 0.5f;
+            middle.x = camera.ViewportToWorldPoint(b).x;
+        }
+        return middle;
+    }
+
+    private static void OrderInnerFormationAnchors(IReadOnlyList<EnemyData_SO> enemies, List<Transform> anchors)
+    {
+        if (enemies == null || enemies.Count < 2 || anchors.Count < enemies.Count || enemies[0] == null)
+            return;
+
+        // The forest's numbered anchors start on the right. These encounters assign
+        // moves or promotion rounds by slot from the player's left to right.
+        switch (enemies[0].innerKind)
+        {
+            case InnerEnemyKind.Glider:
+            case InnerEnemyKind.Mushroom:
+            case InnerEnemyKind.Pawn:
+            case InnerEnemyKind.King:
+                anchors.Sort(0, enemies.Count, Comparer<Transform>.Create(
+                    (a, b) => a.position.x.CompareTo(b.position.x)));
+                break;
+        }
     }
 
     public BattleEnemyController SpawnEnemyDuringBattle(EnemyData_SO enemyData)

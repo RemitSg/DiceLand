@@ -70,6 +70,12 @@ public sealed class InnerEnemyBattleTests
     private InnerMove Move(int slot = 0, int unit = 0) =>
         foes[unit].GetSelectedSkillForButton(foes[unit].SpeedButtons[slot]).innerMove;
 
+    private string InnerHint()
+    {
+        var memory = typeof(BattleEnemyController).GetProperty("Inner", Private).GetValue(Enemy);
+        return (string)memory.GetType().GetMethod("Hint", Private).Invoke(memory, null);
+    }
+
     private void Trigger(int slot, int die, EnemySkill_SO.DiceEffectTrigger trigger, int unit = 0)
     {
         var enemy = foes[unit];
@@ -245,6 +251,60 @@ public sealed class InnerEnemyBattleTests
         }
     }
 
+    [TestCase(46)]
+    [TestCase(50)]
+    [TestCase(54)]
+    public void PositionalMovesStartOnTheLeftWithoutTakingUnusedAnchors(int group)
+    {
+        var enemies = Groups.Single(g => g.groupID == group).GetEnemies();
+        var anchors = new List<Transform>();
+        try
+        {
+            // SampleScene orders the first three enemy anchors right, left, centre.
+            foreach (float x in new[] { 7.84f, 4.50f, 5.88f, 2f })
+            {
+                var anchor = new GameObject("Enemy anchor").transform;
+                anchor.position = Vector3.right * x;
+                anchors.Add(anchor);
+            }
+            var expected = anchors.Take(enemies.Count).OrderBy(t => t.position.x)
+                .Concat(anchors.Skip(enemies.Count)).ToList();
+            typeof(BattleSceneEncounterBootstrap)
+                .GetMethod("OrderInnerFormationAnchors", BindingFlags.Static | BindingFlags.NonPublic)
+                .Invoke(null, new object[] { enemies, anchors });
+            CollectionAssert.AreEqual(expected, anchors);
+        }
+        finally
+        {
+            foreach (var anchor in anchors) Object.DestroyImmediate(anchor.gameObject);
+        }
+    }
+
+    [Test]
+    public void FrontSlotLeavesEqualScreenSpaceForBothPawnsWithoutMovingTheRow()
+    {
+        var camera = new GameObject("Formation camera").AddComponent<Camera>();
+        try
+        {
+            camera.transform.position = new Vector3(0f, 4f, -16f);
+            var left = new Vector3(4.5f, 0f, 3.35f);
+            var front = new Vector3(5.88f, 0f, -3.48f);
+            var right = new Vector3(7.84f, 0f, 0f);
+            var center = typeof(BattleSceneEncounterBootstrap)
+                .GetMethod("CenterInnerFormationSlot", BindingFlags.Static | BindingFlags.NonPublic);
+            var slot = (Vector3)center.Invoke(null, new object[] { camera, left, front, right });
+            Assert.AreEqual(front.y, slot.y);
+            Assert.AreEqual(front.z, slot.z);
+            float midpoint = (camera.WorldToViewportPoint(left).x + camera.WorldToViewportPoint(right).x) / 2;
+            Assert.AreEqual(midpoint, camera.WorldToViewportPoint(slot).x, 0.0001f);
+            Assert.AreEqual(front, center.Invoke(null, new object[] { null, left, front, right }));
+        }
+        finally
+        {
+            Object.DestroyImmediate(camera.gameObject);
+        }
+    }
+
     [Test]
     public void BothGlidersDiveAfterTheirOwnAttackHitsAndMustThenReset()
     {
@@ -280,10 +340,32 @@ public sealed class InnerEnemyBattleTests
         Assert.AreSame(Enemy.enemyData.enemySprite, Enemy.GetCurrentStageSprite());
     }
 
+    [TestCase(48)]
+    [TestCase(53)]
+    public void RecordedTargetExpiresBeforeTheNextPreparation(int group)
+    {
+        StartFight(group);
+        if (group == 48)
+        {
+            Enemy.ActivateSelectedSkillForButton(Enemy.SpeedButtons[1]);
+            Invoke("ResolveClashImpactPlan", new BattleClashImpactPlan { ApplyAllyClashWinEffects = true },
+                ally, Enemy, 0, null, null);
+        }
+        else
+            ally.TakeDamage(10);
+
+        Next();
+        StringAssert.Contains(ally.GetSettlementDisplayName(), InnerHint());
+        Drain(battle.ExecuteHeadlessRound());
+        StringAssert.DoesNotContain(ally.GetSettlementDisplayName(), InnerHint());
+        Assert.AreSame(Enemy.enemyData.enemySprite, Enemy.GetCurrentStageSprite());
+    }
+
     [Test]
     public void BoxerOnlyAwardsTheLeadingSideAndResetsTheBout()
     {
         StartFight(55);
+        string emptyScore = InnerHint();
         Enemy.ActivateSelectedSkillForButton(Enemy.SpeedButtons[1]);
         Invoke("ResolveClashImpactPlan", new BattleClashImpactPlan { ApplyEnemyClashWinEffects = true },
             ally, Enemy, 0, null, null);
@@ -292,7 +374,10 @@ public sealed class InnerEnemyBattleTests
         Next();
         Assert.AreEqual(1, Enemy.GetStatusStacks("strength"));
         Assert.AreEqual(0, ally.GetStatusStacks("strength"));
-        Next();
+        Assert.AreNotEqual(emptyScore, InnerHint());
+        Drain(battle.ExecuteHeadlessRound());
+        Assert.AreEqual(emptyScore, InnerHint());
+        battle.PrepareHeadlessRound();
         Assert.AreEqual(0, Enemy.GetStatusStacks("strength"));
         Next();
         Next();

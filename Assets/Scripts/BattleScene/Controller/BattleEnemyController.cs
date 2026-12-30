@@ -1259,6 +1259,7 @@ public class BattleEnemyController : MonoBehaviour
     public bool ConsumeRoundEndStatusEffects()
     {
         roundDamageReductionFromAttackHits = 0f;
+        Inner?.EndRound();
         if (IsDead || statusEntries.Count == 0)
             return false;
 

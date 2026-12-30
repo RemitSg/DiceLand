@@ -43,6 +43,23 @@ public sealed class SpeedButtonIntentPresentationTests
         SpeedButton.InputSuppressed = previousInputSuppression;
     }
 
+    [Test]
+    public void ReversedSpeedUsesTwoLinesAndRerollRestoresTheSingleLabel()
+    {
+        var enemy = Create("Moon speed", SpeedButton.ButtonType.Enemy, Vector3.zero);
+        enemy.Speed = 4;
+        var label = enemy.speedText.GetComponent<TMPro.TMP_Text>();
+        Vector3 normal = label.transform.localPosition;
+        Invoke(enemy, "ReverseSpeed", 7);
+        StringAssert.Contains("4", label.text);
+        StringAssert.EndsWith("\n3", label.text);
+        Assert.Greater(label.transform.localPosition.y, normal.y);
+
+        enemy.Speed = 6;
+        Assert.AreEqual("6", label.text);
+        Assert.AreEqual(normal, label.transform.localPosition);
+    }
+
     [TestCase(false)]
     [TestCase(true)]
     public void ConnectedIntentsRemainSolidWhenCurveRenderingIsReinitialized(bool contested)
