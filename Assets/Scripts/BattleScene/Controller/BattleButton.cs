@@ -878,6 +878,7 @@ public partial class BattleButton : MonoBehaviour
     private void CommitReservedSharedEnergy()
     {
         CaptureStormCosts();
+        CaptureWeaponTargets();
         BattleSharedEnergySpendResult spendResult = BattleSharedEnergyReservationService.SpendReservedEnergy(
             currentSharedEnergy,
             temporarySharedEnergy,
@@ -2182,7 +2183,7 @@ public partial class BattleButton : MonoBehaviour
         if (attacker == null || apply == null)
             return;
 
-        List<BattleAllyController> friendlies = GetAllyFriendlyBuiltInTargets(attacker, effect);
+        List<BattleAllyController> friendlies = GetAllyFriendlyTargets(attacker, effect.targetMode, effect.randomTargetCount);
         for (int i = 0; i < friendlies.Count; i++)
         {
             BattleAllyController friendly = friendlies[i];
@@ -2191,12 +2192,13 @@ public partial class BattleButton : MonoBehaviour
         }
     }
 
-    private List<BattleAllyController> GetAllyFriendlyBuiltInTargets(
+    private List<BattleAllyController> GetAllyFriendlyTargets(
         BattleAllyController attacker,
-        EnemySkill_SO.BuiltInEffectEntry effect)
+        EnemySkill_SO.DamageTargetMode mode,
+        int randomTargetCount)
     {
         List<BattleAllyController> candidates = GetLivingAllies();
-        if (effect.targetMode == EnemySkill_SO.DamageTargetMode.AllFriendliesExceptSelf)
+        if (mode == EnemySkill_SO.DamageTargetMode.AllFriendliesExceptSelf)
         {
             for (int i = candidates.Count - 1; i >= 0; i--)
             {
@@ -2205,7 +2207,7 @@ public partial class BattleButton : MonoBehaviour
             }
         }
 
-        return SelectAllyTargets(effect.targetMode, attacker, candidates, effect.randomTargetCount);
+        return SelectAllyTargets(mode, attacker, candidates, randomTargetCount);
     }
 
     private void ApplyEnemyBuiltInEffectToEnemyFriendlies(
@@ -2217,7 +2219,7 @@ public partial class BattleButton : MonoBehaviour
         if (attacker == null || apply == null)
             return;
 
-        List<BattleEnemyController> friendlies = GetEnemyFriendlyBuiltInTargets(attacker, effect);
+        List<BattleEnemyController> friendlies = GetEnemyFriendlyTargets(attacker, effect.targetMode, effect.randomTargetCount);
         for (int i = 0; i < friendlies.Count; i++)
         {
             BattleEnemyController friendly = friendlies[i];
@@ -2226,12 +2228,13 @@ public partial class BattleButton : MonoBehaviour
         }
     }
 
-    private List<BattleEnemyController> GetEnemyFriendlyBuiltInTargets(
+    private List<BattleEnemyController> GetEnemyFriendlyTargets(
         BattleEnemyController attacker,
-        EnemySkill_SO.BuiltInEffectEntry effect)
+        EnemySkill_SO.DamageTargetMode mode,
+        int randomTargetCount)
     {
         List<BattleEnemyController> candidates = GetLivingEnemies();
-        if (effect.targetMode == EnemySkill_SO.DamageTargetMode.AllFriendliesExceptSelf)
+        if (mode == EnemySkill_SO.DamageTargetMode.AllFriendliesExceptSelf)
         {
             for (int i = candidates.Count - 1; i >= 0; i--)
             {
@@ -2240,7 +2243,7 @@ public partial class BattleButton : MonoBehaviour
             }
         }
 
-        return SelectEnemyTargets(effect.targetMode, attacker, candidates, effect.randomTargetCount);
+        return SelectEnemyTargets(mode, attacker, candidates, randomTargetCount);
     }
 
     private static bool IsEnemyBuiltInEffectConditionMet(
@@ -4474,6 +4477,7 @@ public partial class BattleButton : MonoBehaviour
 
     private void ApplyAllyImmediateTriggeredEffects(BattleAllyController attacker, BattleEnemyController currentTarget, int diceIndex, EnemySkill_SO.DiceEffectTrigger trigger, int dealtDamage)
     {
+        ApplyWeaponMechanic(attacker, currentTarget, diceIndex, trigger);
         BattleImmediateEffectDispatcher.Dispatch(
             BattleImmediateEffectPlanService.ResolveAlly(),
             step =>
@@ -4844,7 +4848,7 @@ public partial class BattleButton : MonoBehaviour
         statusData = result.StatusData;
         statusId = result.StatusId;
         statusName = result.StatusName;
-        return resolved;
+        return resolved && effect.IsCurrentBurst;
     }
 
     private static bool TryResolveStatus(EnemySkill_SO.StatusStackOperationEffectEntry effect, out BattleStatus_SO statusData, out string statusId, out string statusName)
@@ -5401,6 +5405,12 @@ public partial class BattleButton : MonoBehaviour
             (target, effect, index, actualHeal) =>
             {
                 BattleLog($"词条触发：{attacker.GetDebugDisplayName()}[{BuildHealingEffectLabel(effect, index)}] 使 {target.GetDebugDisplayName()} 恢复 {actualHeal} 点生命，当前HP {target.CurrentHP}/{target.MaxHP}");
+            },
+            (effect, index, amount) =>
+            {
+                foreach (var target in GetAllyFriendlyTargets(attacker, effect.targetMode, effect.randomTargetCount))
+                    BattleHealingEffectDispatcher.DispatchHeal(amount, target.Heal, actualHeal =>
+                        BattleLog($"词条触发：{attacker.GetDebugDisplayName()}[{BuildHealingEffectLabel(effect, index)}] 使 {target.GetDebugDisplayName()} 恢复 {actualHeal} 点生命，当前HP {target.CurrentHP}/{target.MaxHP}"));
             });
     }
 
@@ -5433,6 +5443,12 @@ public partial class BattleButton : MonoBehaviour
             (target, effect, index, actualHeal) =>
             {
                 BattleLog($"词条触发：{attacker.GetDebugDisplayName()}[{BuildHealingEffectLabel(effect, index)}] 使 {target.GetDebugDisplayName()} 恢复 {actualHeal} 点生命，当前HP {target.CurrentHP}/{target.MaxHP}");
+            },
+            (effect, index, amount) =>
+            {
+                foreach (var target in GetEnemyFriendlyTargets(attacker, effect.targetMode, effect.randomTargetCount))
+                    BattleHealingEffectDispatcher.DispatchHeal(amount, target.Heal, actualHeal =>
+                        BattleLog($"词条触发：{attacker.GetDebugDisplayName()}[{BuildHealingEffectLabel(effect, index)}] 使 {target.GetDebugDisplayName()} 恢复 {actualHeal} 点生命，当前HP {target.CurrentHP}/{target.MaxHP}"));
             });
     }
 

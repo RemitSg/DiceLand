@@ -76,19 +76,29 @@ public class BattleStatusBurstDamageServiceTests
             {
                 trigger = EnemySkill_SO.DiceEffectTrigger.OnHit,
                 targetMode = EnemySkill_SO.DamageTargetMode.Self,
+                statusType = EnemySkill_SO.DiceStatusType.Electro,
                 damagePerStack = 2
             },
             new EnemySkill_SO.StatusBurstDamageEffectEntry
             {
                 trigger = EnemySkill_SO.DiceEffectTrigger.OnHit,
                 targetMode = EnemySkill_SO.DamageTargetMode.AllOpponents,
+                statusType = EnemySkill_SO.DiceStatusType.Electro,
                 damagePerStack = 3
             },
             new EnemySkill_SO.StatusBurstDamageEffectEntry
             {
                 trigger = EnemySkill_SO.DiceEffectTrigger.OnMiss,
                 targetMode = EnemySkill_SO.DamageTargetMode.AllOpponents,
+                statusType = EnemySkill_SO.DiceStatusType.Electro,
                 damagePerStack = 5
+            },
+            new EnemySkill_SO.StatusBurstDamageEffectEntry
+            {
+                trigger = EnemySkill_SO.DiceEffectTrigger.OnHit,
+                targetMode = EnemySkill_SO.DamageTargetMode.Self,
+                statusType = EnemySkill_SO.DiceStatusType.Burn,
+                damagePerStack = 1
             }
         };
         System.Collections.Generic.List<string> calls = new System.Collections.Generic.List<string>();

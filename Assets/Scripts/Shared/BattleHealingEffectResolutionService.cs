@@ -124,7 +124,8 @@ public static class BattleHealingEffectDispatcher
         Func<int, int> healSelf,
         Func<TTarget, int, int> healTarget,
         Action<EnemySkill_SO.HealingEffectEntry, int, int> logSelf,
-        Action<TTarget, EnemySkill_SO.HealingEffectEntry, int, int> logTarget)
+        Action<TTarget, EnemySkill_SO.HealingEffectEntry, int, int> logTarget,
+        Action<EnemySkill_SO.HealingEffectEntry, int, int> healFriendlies = null)
     {
         if (effects == null)
             return;
@@ -136,6 +137,12 @@ public static class BattleHealingEffectDispatcher
                 continue;
             if (shouldApply != null && !shouldApply(effect))
                 continue;
+
+            if (BattleTargetSelectionService.IsFriendlyTargetMode(effect.targetMode))
+            {
+                healFriendlies?.Invoke(effect, i, resolveHealAmount != null ? resolveHealAmount(effect) : 0);
+                continue;
+            }
 
             if (effect.targetMode == EnemySkill_SO.DamageTargetMode.Self)
             {

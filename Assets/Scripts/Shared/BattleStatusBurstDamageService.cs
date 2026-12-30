@@ -77,7 +77,7 @@ public static class BattleStatusBurstDispatcher
         for (int i = 0; i < effects.Length; i++)
         {
             EnemySkill_SO.StatusBurstDamageEffectEntry effect = effects[i];
-            if (effect.trigger != trigger || effect.damagePerStack <= 0)
+            if (effect.trigger != trigger || !effect.IsCurrentBurst)
                 continue;
 
             if (effect.targetMode == EnemySkill_SO.DamageTargetMode.Self)

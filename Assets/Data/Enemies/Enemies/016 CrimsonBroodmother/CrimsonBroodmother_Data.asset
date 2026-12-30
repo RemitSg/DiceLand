@@ -37,7 +37,7 @@ MonoBehaviour:
   lockHPAtHealthTransitionThreshold: 0
   statusStageTransitionRules:
   - ruleName: "\u95FB\u8840\u89C9\u9192"
-    statusData: {fileID: 11400000, guid: c8249c4cafb55cd4f8587aa0410e54d3, type: 2}
+    statusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
     targetMode: 1
     specificEnemyData: {fileID: 0}
     specificCharacterData: {fileID: 0}

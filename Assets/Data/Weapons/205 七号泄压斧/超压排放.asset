@@ -15,7 +15,8 @@ MonoBehaviour:
   skillName: "超压排放"
   localizationKey: skill.inner_forge.w205_3
   innerMove: 0
-  mechanic: 0
+  mechanic: 11
+  mechanicStatusData: {fileID: 11400000, guid: f9527c3eb2f8085418c8ae9a04a00b9a, type: 2}
   description: "松手。剩下的交给蒸汽。"
   skillCategory: 0
   energyCost: 4
@@ -27,21 +28,21 @@ MonoBehaviour:
   targetPriorityMode: 0
   targetPriorityStatusData: {fileID: 0}
   targetPriorityRequiredStacks: 1
-  minPower: 4
-  maxPower: 6
+  minPower: 3
+  maxPower: 5
   diceCount: 2
   dicePowerRanges:
-  - minPower: 4
-    maxPower: 6
+  - minPower: 3
+    maxPower: 5
   - minPower: 2
-    maxPower: 4
+    maxPower: 3
   dicePresentationSettings: []
   diceEffectSettings:
   - damageEffects: []
     statusEffects:
     - effectName: "超压排放"
-      trigger: 0
-      targetMode: 0
+      trigger: 1
+      targetMode: 3
       statusData: {fileID: 11400000, guid: f9527c3eb2f8085418c8ae9a04a00b9a, type: 2}
       applyTiming: 0
       applyAfterRoundStarts: 1
@@ -65,14 +66,7 @@ MonoBehaviour:
   - damageEffects: []
     statusEffects: []
     powerModifiers: []
-    statusBurstEffects:
-    - effectName: "超压排放"
-      trigger: 0
-      targetMode: 0
-      statusData: {fileID: 11400000, guid: f9527c3eb2f8085418c8ae9a04a00b9a, type: 2}
-      damagePerStack: 1
-      randomTargetCount: 1
-      clearStacksAfterBurst: 1
+    statusBurstEffects: []
     healingEffects: []
     builtInEffects: []
     rangeModifiers: []

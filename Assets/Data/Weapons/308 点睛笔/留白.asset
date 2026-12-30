@@ -36,22 +36,7 @@ MonoBehaviour:
   dicePresentationSettings: []
   diceEffectSettings:
   - damageEffects: []
-    statusEffects:
-    - effectName: "留白"
-      trigger: 4
-      targetMode: 0
-      statusData: {fileID: 11400000, guid: 3732a63112346b545a395695e35c0110, type: 2}
-      applyTiming: 0
-      applyAfterRoundStarts: 1
-      applyRepeatCount: 1
-      stackAmount: 1
-      randomTargetCount: 1
-      useCondition: 0
-      condition: 0
-      conditionStatusData: {fileID: 0}
-      requiredConditionStatusStacks: 1
-      requiredConditionSpeedValue: 0
-      requiredConditionSpeedDifference: 0
+    statusEffects: []
     powerModifiers:
     - effectName: "留白"
       trigger: 2
@@ -68,7 +53,20 @@ MonoBehaviour:
     healingEffects: []
     builtInEffects: []
     rangeModifiers: []
-    statusStackOperationEffects: []
+    statusStackOperationEffects:
+    - effectName: "留白"
+      trigger: 4
+      targetMode: 0
+      statusData: {fileID: 11400000, guid: 3732a63112346b545a395695e35c0110, type: 2}
+      operationType: 1
+      stackAmount: 1
+      randomTargetCount: 1
+      useCondition: 0
+      condition: 0
+      conditionStatusData: {fileID: 0}
+      requiredConditionStatusStacks: 1
+      requiredConditionSpeedValue: 0
+      requiredConditionSpeedDifference: 0
     enemyStageTransitionEffects: []
     summonEffects: []
   diceSkillCategories: 01000000

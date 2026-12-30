@@ -14,9 +14,11 @@ public static partial class RelicSystem
         System.Func<int, int> modifyDamage = null,
         System.Action<int, int> logApplied = null)
     {
-        if (target == null)
+        if (target == null || (statusData != null ? statusData.StatusId : statusId) != "current")
             return 0;
 
+        statusId = "current";
+        statusName = statusData != null ? statusData.DisplayName : "电流";
         int stacks = target.GetStatusStacks(statusData);
         if (stacks <= 0)
             stacks = target.GetStatusStacks(statusId);

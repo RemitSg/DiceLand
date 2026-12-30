@@ -15,7 +15,8 @@ MonoBehaviour:
   skillName: "悬赏结清"
   localizationKey: skill.inner_forge.w107_3
   innerMove: 0
-  mechanic: 0
+  mechanic: 10
+  mechanicStatusData: {fileID: 11400000, guid: 82fda4e478cf45a794ebe7c90557b7ad, type: 2}
   description: "把画像与眼前的脸叠在一起，盖上火漆。"
   skillCategory: 0
   energyCost: 4
@@ -28,11 +29,11 @@ MonoBehaviour:
   targetPriorityStatusData: {fileID: 0}
   targetPriorityRequiredStacks: 1
   minPower: 4
-  maxPower: 5
+  maxPower: 6
   diceCount: 1
   dicePowerRanges:
   - minPower: 4
-    maxPower: 5
+    maxPower: 6
   dicePresentationSettings: []
   diceEffectSettings:
   - damageEffects: []
@@ -49,18 +50,24 @@ MonoBehaviour:
       powerBonus: 1
       powerBonusPerStep: 0
       maxPowerBonus: 0
-    statusBurstEffects:
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects:
     - effectName: "悬赏结清"
       trigger: 0
       targetMode: 0
       statusData: {fileID: 11400000, guid: 0a6541a266887ec4e8d71475ee0106e2, type: 2}
-      damagePerStack: 2
+      operationType: 0
+      stackAmount: 2
       randomTargetCount: 1
-      clearStacksAfterBurst: 1
-    healingEffects: []
-    builtInEffects: []
-    rangeModifiers: []
-    statusStackOperationEffects: []
+      useCondition: 1
+      condition: 4
+      conditionStatusData: {fileID: 11400000, guid: 0a6541a266887ec4e8d71475ee0106e2, type: 2}
+      requiredConditionStatusStacks: 2
+      requiredConditionSpeedValue: 0
+      requiredConditionSpeedDifference: 0
     enemyStageTransitionEffects: []
     summonEffects: []
   diceSkillCategories: 00000000

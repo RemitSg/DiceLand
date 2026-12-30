@@ -10,7 +10,13 @@ public enum BattleSkillMechanic
     Gamble = 4,
     WitheredCourtFlourish = 5,
     WitheredCourtDecomposition = 6,
-    BudBranchSacrifice = 7
+    BudBranchSacrifice = 7,
+    Checkmate = 8,
+    GlidingDive = 9,
+    CollectBounty = 10,
+    BoilerVents = 11,
+    InkNegativeSpace = 12,
+    PawnPromotion = 13
 }
 
 [CreateAssetMenu(fileName = "New EnemySkill", menuName = "Enemies/EnemySkill")]
@@ -339,11 +345,14 @@ public class EnemySkill_SO : ScriptableObject
         [Tooltip("Who should receive the burst damage when this effect triggers.")]
         public DamageTargetMode targetMode;
 
-        [Tooltip("The status checked by this burst effect.")]
+        [Tooltip("电磁爆发仅适用于电流。其他状态请使用各自的触发、施加或消耗效果。")]
         public BattleStatus_SO statusData;
 
-        [Tooltip("Legacy fallback status type kept for backwards compatibility. Only Burn is still supported here.")]
+        [Tooltip("未指定状态资产时，仅旧版 Electro 配置可触发电磁爆发。")]
         public DiceStatusType statusType;
+
+        public bool IsCurrentBurst => damagePerStack > 0 && (statusData != null
+            ? statusData.StatusId == "current" : statusType == DiceStatusType.Electro);
 
         [Min(0)]
         [Tooltip("Burst damage multiplier per target status stack.")]
@@ -754,6 +763,7 @@ public class EnemySkill_SO : ScriptableObject
     public BattleSkillMechanic mechanic;
     public EnemyData_SO mechanicEnemyData;
     public BattleStatus_SO mechanicStatusData;
+    public EnemySkill_SO mechanicSkillData;
     [Min(0)] public int maxUsesPerEnemyRound;
     public string LocalizedName => GameText.Content(localizationKey, "name", skillName);
     public string LocalizedDescription => GameText.Content(localizationKey, "description", description);

@@ -15,7 +15,7 @@ MonoBehaviour:
   skillName: "将死"
   localizationKey: skill.inner_forge.w11_3
   innerMove: 0
-  mechanic: 0
+  mechanic: 8
   description: "王冠在最后一格上轻轻磕了一声。"
   skillCategory: 0
   energyCost: 5
@@ -61,14 +61,7 @@ MonoBehaviour:
   - damageEffects: []
     statusEffects: []
     powerModifiers: []
-    statusBurstEffects:
-    - effectName: "将死"
-      trigger: 0
-      targetMode: 0
-      statusData: {fileID: 11400000, guid: 4a6b7a9d55f6f3b40b4842d09688e53f, type: 2}
-      damagePerStack: 2
-      randomTargetCount: 1
-      clearStacksAfterBurst: 1
+    statusBurstEffects: []
     healingEffects: []
     builtInEffects: []
     rangeModifiers: []

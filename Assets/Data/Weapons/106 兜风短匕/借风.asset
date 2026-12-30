@@ -36,26 +36,26 @@ MonoBehaviour:
   dicePresentationSettings: []
   diceEffectSettings:
   - damageEffects: []
-    statusEffects:
-    - effectName: "借风"
-      trigger: 0
-      targetMode: 3
-      statusData: {fileID: 11400000, guid: 5ecc963d5be148b7956424cb4cd1d165, type: 2}
-      applyTiming: 1
-      applyAfterRoundStarts: 1
-      applyRepeatCount: 1
-      stackAmount: 2
-      randomTargetCount: 1
-      useCondition: 0
-      condition: 0
-      conditionStatusData: {fileID: 0}
-      requiredConditionStatusStacks: 1
-      requiredConditionSpeedValue: 0
-      requiredConditionSpeedDifference: 0
+    statusEffects: []
     powerModifiers: []
     statusBurstEffects: []
     healingEffects: []
-    builtInEffects: []
+    builtInEffects:
+    - effectName: "借风"
+      trigger: 0
+      effectType: 2
+      targetMode: 4
+      amount: 0
+      randomTargetCount: 1
+      statusData: {fileID: 11400000, guid: 5ecc963d5be148b7956424cb4cd1d165, type: 2}
+      statusStackAmount: 1
+      applyTiming: 1
+      applyAfterRoundStarts: 1
+      applyRepeatCount: 1
+      useStatusCondition: 0
+      conditionScope: 0
+      conditionStatusData: {fileID: 0}
+      requiredStatusStacks: 1
     rangeModifiers: []
     statusStackOperationEffects: []
     enemyStageTransitionEffects: []

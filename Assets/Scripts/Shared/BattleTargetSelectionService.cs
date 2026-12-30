@@ -4,6 +4,13 @@ using UnityEngine;
 
 public static class BattleTargetSelectionService
 {
+    public static bool IsFriendlyTargetMode(EnemySkill_SO.DamageTargetMode mode)
+    {
+        return mode == EnemySkill_SO.DamageTargetMode.AllFriendlies
+            || mode == EnemySkill_SO.DamageTargetMode.AllFriendliesExceptSelf
+            || mode == EnemySkill_SO.DamageTargetMode.LowestHpFriendly;
+    }
+
     public static List<T> Select<T>(
         EnemySkill_SO.DamageTargetMode targetMode,
         T currentTarget,

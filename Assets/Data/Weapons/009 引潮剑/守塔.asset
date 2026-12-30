@@ -36,26 +36,26 @@ MonoBehaviour:
   dicePresentationSettings: []
   diceEffectSettings:
   - damageEffects: []
-    statusEffects:
-    - effectName: "守塔"
-      trigger: 4
-      targetMode: 5
-      statusData: {fileID: 11400000, guid: d9960fbafac14cf6b9c6bd093fd9293f, type: 2}
-      applyTiming: 0
-      applyAfterRoundStarts: 1
-      applyRepeatCount: 1
-      stackAmount: 3
-      randomTargetCount: 1
-      useCondition: 0
-      condition: 0
-      conditionStatusData: {fileID: 0}
-      requiredConditionStatusStacks: 1
-      requiredConditionSpeedValue: 0
-      requiredConditionSpeedDifference: 0
+    statusEffects: []
     powerModifiers: []
     statusBurstEffects: []
     healingEffects: []
-    builtInEffects: []
+    builtInEffects:
+    - effectName: "守塔"
+      trigger: 4
+      effectType: 2
+      targetMode: 5
+      amount: 0
+      randomTargetCount: 1
+      statusData: {fileID: 11400000, guid: d9960fbafac14cf6b9c6bd093fd9293f, type: 2}
+      statusStackAmount: 3
+      applyTiming: 0
+      applyAfterRoundStarts: 1
+      applyRepeatCount: 1
+      useStatusCondition: 0
+      conditionScope: 0
+      conditionStatusData: {fileID: 0}
+      requiredStatusStacks: 1
     rangeModifiers: []
     statusStackOperationEffects: []
     enemyStageTransitionEffects: []

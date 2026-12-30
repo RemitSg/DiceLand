@@ -15,7 +15,8 @@ MonoBehaviour:
   skillName: "加冕"
   localizationKey: skill.inner_forge.w108_3
   innerMove: 0
-  mechanic: 0
+  mechanic: 13
+  mechanicSkillData: {fileID: 11400000, guid: 449dc78c7e185276bc3a843e9aed1305, type: 2}
   description: "越过最后一格，直线与斜线都归你了。"
   skillCategory: 0
   energyCost: 3

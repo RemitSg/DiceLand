@@ -421,6 +421,7 @@ public partial class BattleSkillInfoOverlay : MonoBehaviour
         HashSet<int> mergedStatusStackOperationIndices = new HashSet<int>();
         HashSet<int> mergedHealingEffectIndices = new HashSet<int>();
         HashSet<int> mergedBuiltInEffectIndices = new HashSet<int>();
+        AppendWeaponRules(effectLines, skill, diceIndex, diceEffectLabel, effectSettings, mergedStatusStackOperationIndices);
         AppendConsumedStatusGainEffectLines(
             effectLines,
             diceEffectLabel,
@@ -486,7 +487,7 @@ public partial class BattleSkillInfoOverlay : MonoBehaviour
             for (int effectIndex = 0; effectIndex < effectSettings.statusBurstEffects.Length; effectIndex++)
             {
                 EnemySkill_SO.StatusBurstDamageEffectEntry effect = effectSettings.statusBurstEffects[effectIndex];
-                if (effect.damagePerStack <= 0)
+                if (!effect.IsCurrentBurst)
                     continue;
 
                 string triggerLabel = BuildColoredToken(GetGeneralEffectTriggerLabel(effect.trigger), triggerHighlightColor);
@@ -655,11 +656,8 @@ public partial class BattleSkillInfoOverlay : MonoBehaviour
             EnemySkill_SO.DicePowerRange range = rangeResolver != null ? rangeResolver(i) : skill.GetDicePowerRange(i);
             EnemySkill_SO.DicePowerRange baseRange = skill.GetDicePowerRange(i);
             string diceLabel = BuildDiceDisplayLabel(skill, i);
-            string diceEffectLabel = BuildDiceEffectLabel(skill, i);
             rangeLines.Add($"{diceLabel}：{BuildDiceRangeLabel(skill, i, baseRange, range)}");
-
-            EnemySkill_SO.DiceEffectSettings effectSettings = skill.GetDiceEffectSettings(i);
-            AppendEffectLines(effectLines, diceEffectLabel, effectSettings, attackerIsAlly);
+            effectLines.AddRange(BuildDiceRuleLines(skill, i, attackerIsAlly));
         }
 
         string rangeSection = string.Join("\n", rangeLines);
@@ -776,7 +774,7 @@ public partial class BattleSkillInfoOverlay : MonoBehaviour
             for (int effectIndex = 0; effectIndex < effectSettings.statusBurstEffects.Length; effectIndex++)
             {
                 EnemySkill_SO.StatusBurstDamageEffectEntry effect = effectSettings.statusBurstEffects[effectIndex];
-                if (effect.damagePerStack <= 0)
+                if (!effect.IsCurrentBurst)
                     continue;
 
                 string triggerLabel = BuildColoredToken(GetGeneralEffectTriggerLabel(effect.trigger), triggerHighlightColor);
@@ -1778,22 +1776,9 @@ public partial class BattleSkillInfoOverlay : MonoBehaviour
 
     private static string GetStatusLabel(EnemySkill_SO.StatusBurstDamageEffectEntry effect)
     {
-        if (effect.statusData != null)
-            return effect.statusData.LocalizedName;
-
-        switch (effect.statusType)
-        {
-            case EnemySkill_SO.DiceStatusType.Burn:
-                return GameText.Get("battle.skill.rules.burn", "燃烧");
-            case EnemySkill_SO.DiceStatusType.Electro:
-                return GameText.Get("battle.skill.rules.shock", "电流");
-            case EnemySkill_SO.DiceStatusType.Darkness:
-                return GameText.Get("battle.skill.rules.darkness", "黑暗");
-            case EnemySkill_SO.DiceStatusType.Mark:
-                return GameText.Get("battle.skill.rules.mark", "标记");
-            default:
-                return GameText.Get("battle.skill.rules.unknown_status", "未配置状态");
-        }
+        return effect.statusData != null
+            ? effect.statusData.LocalizedName
+            : GameText.Get("battle.skill.rules.shock", "电流");
     }
 
     private static string GetStatusLabel(EnemySkill_SO.HealingEffectEntry effect)

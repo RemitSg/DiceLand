@@ -34,11 +34,20 @@ public class BattleStatusResolutionServiceTests
     }
 
     [Test]
+    public void TryResolve_LegacyElectroIsCurrent()
+    {
+        Assert.IsTrue(BattleStatusResolutionService.TryResolve(
+            null, EnemySkill_SO.DiceStatusType.Electro, out BattleResolvedStatus result));
+        Assert.AreEqual("current", result.StatusId);
+        Assert.AreEqual("电流", result.StatusName);
+    }
+
+    [Test]
     public void TryResolve_ReturnsFalseForUnsupportedLegacyStatus()
     {
         bool resolved = BattleStatusResolutionService.TryResolve(
             null,
-            EnemySkill_SO.DiceStatusType.Electro,
+            (EnemySkill_SO.DiceStatusType)int.MaxValue,
             out BattleResolvedStatus result);
 
         Assert.IsFalse(resolved);

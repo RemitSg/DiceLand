@@ -60,21 +60,48 @@ MonoBehaviour:
     skillSpriteDuration: 0
   diceEffectSettings:
   - damageEffects: []
-    statusEffects: []
+    statusEffects:
+    - effectName: "凝脉处刑"
+      trigger: 0
+      targetMode: 0
+      statusData: {fileID: 11400000, guid: 118df0d370613694cbe82414757783e7, type: 2}
+      applyTiming: 1
+      applyAfterRoundStarts: 1
+      applyRepeatCount: 1
+      stackAmount: 2
+      randomTargetCount: 1
+      useCondition: 1
+      condition: 4
+      conditionStatusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
+      requiredConditionStatusStacks: 3
+      requiredConditionSpeedValue: 0
+      requiredConditionSpeedDifference: 0
     powerModifiers: []
-    statusBurstEffects:
-    - effectName: 
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers:
+    - effectName: "凝脉处刑"
+      useCondition: 1
+      condition: 4
+      targetStatusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
+      requiredStatusStacks: 3
+      minPowerBonus: 3
+      maxPowerBonus: 0
+    statusStackOperationEffects:
+    - effectName: "凝脉处刑"
       trigger: 0
       targetMode: 0
       statusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
-      statusType: 0
-      damagePerStack: 2
+      operationType: 0
+      stackAmount: 3
       randomTargetCount: 1
-      clearStacksAfterBurst: 1
-    healingEffects: []
-    builtInEffects: []
-    rangeModifiers: []
-    statusStackOperationEffects: []
+      useCondition: 1
+      condition: 4
+      conditionStatusData: {fileID: 11400000, guid: f3d7f5c8ab6d4a7db9c2e4f1860a5b31, type: 2}
+      requiredConditionStatusStacks: 3
+      requiredConditionSpeedValue: 0
+      requiredConditionSpeedDifference: 0
     enemyStageTransitionEffects: []
     summonEffects: []
-  diceSkillCategories: 
+  diceSkillCategories: 00000000

@@ -70,8 +70,8 @@ MonoBehaviour:
     - effectName: "再跳一次"
       trigger: 0
       targetMode: 5
-      amountMode: 0
-      healAmount: 4
+      amountMode: 1
+      healAmount: 1
       randomTargetCount: 1
       useCondition: 0
       condition: 0

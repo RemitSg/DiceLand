@@ -39,43 +39,35 @@ MonoBehaviour:
   diceEffectSettings:
   - damageEffects: []
     statusEffects: []
+    powerModifiers: []
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects:
+    - effectName: "回浪"
+      trigger: 0
+      effectType: 7
+      targetMode: 0
+      amount: 0
+      randomTargetCount: 1
+      targetStatusData: {fileID: 11400000, guid: 2b1de364dbf64720becc8b60618c3be3, type: 2}
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  - damageEffects: []
+    statusEffects: []
     powerModifiers:
     - effectName: "回浪"
       trigger: 3
       useCondition: 1
       condition: 4
-      targetStatusData: {fileID: 11400000, guid: 2b1de364dbf64720becc8b60618c3be3, type: 2}
+      targetStatusData: {fileID: 11400000, guid: 2c61804cb51b40ceb349418fab5290ba, type: 2}
       requiredStatusStacks: 1
       requiredSpeedValue: 0
       requiredSpeedDifference: 0
       powerBonus: 1
       powerBonusPerStep: 0
       maxPowerBonus: 0
-    statusBurstEffects: []
-    healingEffects: []
-    builtInEffects: []
-    rangeModifiers: []
-    statusStackOperationEffects: []
-    enemyStageTransitionEffects: []
-    summonEffects: []
-  - damageEffects: []
-    statusEffects:
-    - effectName: "回浪"
-      trigger: 0
-      targetMode: 0
-      statusData: {fileID: 11400000, guid: 2b1de364dbf64720becc8b60618c3be3, type: 2}
-      applyTiming: 0
-      applyAfterRoundStarts: 1
-      applyRepeatCount: 1
-      stackAmount: 1
-      randomTargetCount: 1
-      useCondition: 0
-      condition: 0
-      conditionStatusData: {fileID: 0}
-      requiredConditionStatusStacks: 1
-      requiredConditionSpeedValue: 0
-      requiredConditionSpeedDifference: 0
-    powerModifiers: []
     statusBurstEffects: []
     healingEffects: []
     builtInEffects: []

@@ -15,10 +15,11 @@ MonoBehaviour:
   skillName: "贴地俯冲"
   localizationKey: skill.inner_forge.w106_3
   innerMove: 0
-  mechanic: 0
+  mechanic: 9
+  mechanicStatusData: {fileID: 11400000, guid: 82fda4e478cf45a794ebe7c90557b7ad, type: 2}
   description: "最后一寸才拉起刀尖，留下一道细长的沟。"
   skillCategory: 0
-  energyCost: 4
+  energyCost: 3
   requiredSelfStatusData: {fileID: 0}
   requiredSelfStatusStacks: 0
   keepRequiredSelfStatusAfterUse: 0
@@ -27,30 +28,19 @@ MonoBehaviour:
   targetPriorityMode: 0
   targetPriorityStatusData: {fileID: 0}
   targetPriorityRequiredStacks: 1
-  minPower: 2
-  maxPower: 3
+  minPower: 3
+  maxPower: 4
   diceCount: 2
   dicePowerRanges:
-  - minPower: 2
-    maxPower: 3
-  - minPower: 2
-    maxPower: 3
+  - minPower: 3
+    maxPower: 4
+  - minPower: 1
+    maxPower: 6
   dicePresentationSettings: []
   diceEffectSettings:
   - damageEffects: []
     statusEffects: []
-    powerModifiers:
-    - effectName: "贴地俯冲"
-      trigger: 3
-      useCondition: 1
-      condition: 0
-      targetStatusData: {fileID: 0}
-      requiredStatusStacks: 2
-      requiredSpeedValue: 0
-      requiredSpeedDifference: 2
-      powerBonus: 2
-      powerBonusPerStep: 0
-      maxPowerBonus: 0
+    powerModifiers: []
     statusBurstEffects: []
     healingEffects: []
     builtInEffects: []
@@ -60,18 +50,7 @@ MonoBehaviour:
     summonEffects: []
   - damageEffects: []
     statusEffects: []
-    powerModifiers:
-    - effectName: "贴地俯冲"
-      trigger: 3
-      useCondition: 1
-      condition: 0
-      targetStatusData: {fileID: 0}
-      requiredStatusStacks: 2
-      requiredSpeedValue: 0
-      requiredSpeedDifference: 2
-      powerBonus: 2
-      powerBonusPerStep: 0
-      maxPowerBonus: 0
+    powerModifiers: []
     statusBurstEffects: []
     healingEffects: []
     builtInEffects: []

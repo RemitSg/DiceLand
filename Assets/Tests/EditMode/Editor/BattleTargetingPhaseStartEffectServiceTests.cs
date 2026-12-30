@@ -67,12 +67,14 @@ public class BattleTargetingPhaseStartEffectServiceTests
             }
         };
         BattleAllyController ally = CreateAlly("Ally", 10);
+        // Equipped characters roll their own speed range, ignoring the fallback roll arguments.
+        ally.CharacterData.minSpeed = ally.CharacterData.maxSpeed = 2;
 
         bool applied = BattlePendingBattleStartAllyStatusGrantService.Apply(
             encounter,
             new[] { ally },
             null);
-        ally.GenerateRandomSpeed(2, 2);
+        ally.GenerateRandomSpeed();
 
         Assert.IsTrue(applied);
         Assert.AreEqual(6, ally.Speed);

@@ -85,7 +85,7 @@ public static class BattleEnemyBuiltInEffectDispatcher
             switch (effect.effectType)
             {
                 case EnemySkill_SO.BuiltInEffectType.Heal:
-                    if (IsFriendlyTargetMode(effect.targetMode))
+                    if (BattleTargetSelectionService.IsFriendlyTargetMode(effect.targetMode))
                     {
                         applyFriendlyHeal?.Invoke(effect, indexedEffect.Index, effectLabel);
                         break;
@@ -93,7 +93,7 @@ public static class BattleEnemyBuiltInEffectDispatcher
                     DispatchSelfOrTargets(effect, indexedEffect.Index, effectLabel, currentTarget, opponents, selectTargets, canTarget, applySelfHeal, applyTargetHeal);
                     break;
                 case EnemySkill_SO.BuiltInEffectType.Damage:
-                    if (IsFriendlyTargetMode(effect.targetMode))
+                    if (BattleTargetSelectionService.IsFriendlyTargetMode(effect.targetMode))
                     {
                         applyFriendlyDamage?.Invoke(effect, indexedEffect.Index, effectLabel);
                         break;
@@ -101,7 +101,7 @@ public static class BattleEnemyBuiltInEffectDispatcher
                     DispatchSelfOrTargets(effect, indexedEffect.Index, effectLabel, currentTarget, opponents, selectTargets, canTarget, applySelfDamage, applyTargetDamage);
                     break;
                 case EnemySkill_SO.BuiltInEffectType.ApplyStatus:
-                    if (IsFriendlyTargetMode(effect.targetMode))
+                    if (BattleTargetSelectionService.IsFriendlyTargetMode(effect.targetMode))
                     {
                         applyFriendlyStatus?.Invoke(effect, indexedEffect.Index, effectLabel);
                         break;
@@ -119,13 +119,6 @@ public static class BattleEnemyBuiltInEffectDispatcher
                     break;
             }
         }
-    }
-
-    private static bool IsFriendlyTargetMode(EnemySkill_SO.DamageTargetMode targetMode)
-    {
-        return targetMode == EnemySkill_SO.DamageTargetMode.AllFriendlies
-            || targetMode == EnemySkill_SO.DamageTargetMode.AllFriendliesExceptSelf
-            || targetMode == EnemySkill_SO.DamageTargetMode.LowestHpFriendly;
     }
 
     private static void DispatchSelfOrTargets<TOpponent>(

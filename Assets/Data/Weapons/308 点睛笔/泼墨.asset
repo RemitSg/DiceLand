@@ -39,7 +39,7 @@ MonoBehaviour:
     statusEffects:
     - effectName: "泼墨"
       trigger: 0
-      targetMode: 2
+      targetMode: 8
       statusData: {fileID: 11400000, guid: 3732a63112346b545a395695e35c0110, type: 2}
       applyTiming: 0
       applyAfterRoundStarts: 1

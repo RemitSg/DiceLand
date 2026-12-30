@@ -17,7 +17,7 @@ public sealed class InnerForgeTests
     private static WeaponCatalog_SO Weapons => Load<WeaponCatalog_SO>("Assets/Data/Weapons/WeaponCatalog.asset");
     private static T Load<T>(string path) where T : UnityEngine.Object => AssetDatabase.LoadAssetAtPath<T>(path);
 
-    private static RunPartyMemberState Bearer(Weapon_SO weapon)
+    internal static RunPartyMemberState Bearer(Weapon_SO weapon)
     {
         var character = AssetDatabase.FindAssets("t:CharacterData_SO", new[] { "Assets/Data/Characters" })
             .Select(guid => Load<CharacterData_SO>(AssetDatabase.GUIDToAssetPath(guid)))

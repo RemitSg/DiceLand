@@ -27,14 +27,14 @@ MonoBehaviour:
   targetPriorityMode: 0
   targetPriorityStatusData: {fileID: 0}
   targetPriorityRequiredStacks: 1
-  minPower: 3
+  minPower: 2
   maxPower: 4
   diceCount: 2
   dicePowerRanges:
-  - minPower: 3
+  - minPower: 2
     maxPower: 4
   - minPower: 2
-    maxPower: 3
+    maxPower: 5
   dicePresentationSettings: []
   diceEffectSettings:
   - damageEffects: []
@@ -53,25 +53,20 @@ MonoBehaviour:
       maxPowerBonus: 0
     statusBurstEffects: []
     healingEffects: []
-    builtInEffects: []
+    builtInEffects:
+    - effectName: "月落两回"
+      trigger: 1
+      effectType: 4
+      targetMode: 3
+      amount: 3
+      randomTargetCount: 1
     rangeModifiers: []
     statusStackOperationEffects: []
     enemyStageTransitionEffects: []
     summonEffects: []
   - damageEffects: []
     statusEffects: []
-    powerModifiers:
-    - effectName: "月落两回"
-      trigger: 3
-      useCondition: 1
-      condition: 1
-      targetStatusData: {fileID: 0}
-      requiredStatusStacks: 2
-      requiredSpeedValue: 0
-      requiredSpeedDifference: 2
-      powerBonus: 2
-      powerBonusPerStep: 0
-      maxPowerBonus: 0
+    powerModifiers: []
     statusBurstEffects: []
     healingEffects: []
     builtInEffects: []

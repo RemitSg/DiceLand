@@ -15,7 +15,8 @@ MonoBehaviour:
   skillName: "一笔点睛"
   localizationKey: skill.inner_forge.w308_3
   innerMove: 0
-  mechanic: 0
+  mechanic: 12
+  mechanicStatusData: {fileID: 11400000, guid: 6da3ce7e588c4a76b3396208a813b54d, type: 2}
   description: "瞳仁落定，满壁鳞甲一齐抖开。"
   skillCategory: 0
   energyCost: 5
@@ -78,14 +79,7 @@ MonoBehaviour:
   - damageEffects: []
     statusEffects: []
     powerModifiers: []
-    statusBurstEffects:
-    - effectName: "一笔点睛"
-      trigger: 0
-      targetMode: 0
-      statusData: {fileID: 11400000, guid: 3732a63112346b545a395695e35c0110, type: 2}
-      damagePerStack: 1
-      randomTargetCount: 1
-      clearStacksAfterBurst: 1
+    statusBurstEffects: []
     healingEffects: []
     builtInEffects: []
     rangeModifiers: []
