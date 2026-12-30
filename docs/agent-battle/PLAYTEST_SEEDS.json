@@ -60,6 +60,42 @@
       "actions": 305,
       "battles": 14,
       "rounds": 39
+    },
+    {
+      "run": "easy-20261230-run8",
+      "seed": 2026123008,
+      "outcome": "victory",
+      "profile": "easy-20261230-run8-1b0b1779",
+      "scope": "Zero-progress Easy on dev 804ba9625 snapshot. All decisions by model, 266 actions verified, 13 wins. Resumed same profile at revision 28. Thunder Lord defeated in round 5.",
+      "score": 2479,
+      "abilityPoints": 2,
+      "actions": 266,
+      "battles": 13,
+      "rounds": 45
+    },
+    {
+      "run": "medium-20261230-run9",
+      "seed": 2026123009,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run9-74567f4d",
+      "scope": "Zero-progress Medium on dev 804ba9625 snapshot. All decisions by model, 117 actions verified, 4 wins. Defeated by two Thunder Wolves in Mid, round 9.",
+      "score": 503,
+      "abilityPoints": 0,
+      "actions": 117,
+      "battles": 5,
+      "rounds": 25
+    },
+    {
+      "run": "medium-20261230-run10",
+      "seed": 2026123010,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run10-45dbb68e",
+      "scope": "Zero-progress Medium on dev 804ba9625 snapshot. All decisions by model, 132 actions verified, 5 wins. Defeated by Boiler Seven in Inner, round 5.",
+      "score": 440,
+      "abilityPoints": 0,
+      "actions": 132,
+      "battles": 6,
+      "rounds": 33
     }
   ]
 }
