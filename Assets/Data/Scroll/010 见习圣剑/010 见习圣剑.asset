@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19ce612b365eeb7448eee7f17b18ada8, type: 3}
+  m_Name: "010 见习圣剑"
+  m_EditorClassIdentifier:
+  blueprintID: 10
+  blueprintName: "见习之卷"
+  description: "记载着如何打造 【见习圣剑】 的卷轴"
+  rarity: 2
+  requiresInnerRing: 1
+  icon: {fileID: 108182024872813914, guid: c88cc399835c5b3a98fc454a44e746bd, type: 3}
+  targetWeapon: {fileID: 11400000, guid: 69f176c6063a52d7ac5f0045c5011ab7, type: 2}
+  materialRequirements:
+  - lootItem: {fileID: 11400000, guid: e9e5a972ef97d29c96ccf408314b8641, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: ea9793b0c90ae0c4f9dbaf13a832f375, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 6e1752dc4702a1c44905a3559cb5f924, type: 2}
+    amount: 1

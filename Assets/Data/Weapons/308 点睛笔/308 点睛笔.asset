@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "308 点睛笔"
+  m_EditorClassIdentifier:
+  id: 308
+  weaponName: "点睛笔"
+  description: "笔尖还悬在半空，纸上的龙已经把眼睛闭上了。"
+  rarity: 3
+  weaponType: 3
+  icon: {fileID: 346310132200338895, guid: d91b16fa8dab513da4f3bcc0f6e3b14a, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: c871b37e0bc05cd18fe0de6f15a1de7d, type: 3}
+  speedButtonCount: 1
+  minPower: 3
+  maxPower: 4
+  skillPool:
+  - {fileID: 11400000, guid: 6510b62902a056e584fe9dbed35d7048, type: 2}
+  - {fileID: 11400000, guid: 4d50eebdd53e52548a599c4f2ebe67b3, type: 2}
+  - {fileID: 11400000, guid: ac87826af183527fbbeaeb5d73d9c897, type: 2}
+  - {fileID: 11400000, guid: b59ab21352325479a0753feed8499205, type: 2}
+  maxFusionCount: 1

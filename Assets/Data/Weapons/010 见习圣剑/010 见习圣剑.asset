@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "010 见习圣剑"
+  m_EditorClassIdentifier:
+  id: 10
+  weaponName: "见习圣剑"
+  description: "光环刚好能套进剑柄。交接单上写着，值完第三次夜班就可以把它扶正。"
+  rarity: 2
+  weaponType: 0
+  icon: {fileID: 161167925018023206, guid: c88cc399835c5b3a98fc454a44e746bd, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: 5d0b684c6b6b516d9ad1bf87bcdc8aba, type: 3}
+  speedButtonCount: 1
+  minPower: 3
+  maxPower: 4
+  skillPool:
+  - {fileID: 11400000, guid: d03ad65a1c9d5840bc6f2ca249216da9, type: 2}
+  - {fileID: 11400000, guid: f070ef12dd9050a6ad510337c26cc09e, type: 2}
+  - {fileID: 11400000, guid: 22b350e35112593a8fe6f8e11f5600fb, type: 2}
+  - {fileID: 11400000, guid: 555d76379549571c8b6ab929c909c090, type: 2}
+  maxFusionCount: 1

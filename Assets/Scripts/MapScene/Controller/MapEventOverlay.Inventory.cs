@@ -52,7 +52,7 @@ public partial class MapEventOverlay
 
         BoardTileData tile = currentTile;
         MapEvent_SO eventData = currentEvent;
-        openedInventory = inventoryHud.ShowInventorySelection(tab, item => MapEventInventoryReforgeService.HasReplacement(option, item), item =>
+        openedInventory = inventoryHud.ShowInventorySelection(tab, item => MapEventInventoryReforgeService.HasReplacement(option, item, inventoryHud.InventoryRunState), item =>
         {
             openedInventory = false;
             if (!IsVisible || currentTile != tile || currentEvent != eventData || isShowingResultStep) return;

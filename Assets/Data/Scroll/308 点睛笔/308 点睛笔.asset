@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19ce612b365eeb7448eee7f17b18ada8, type: 3}
+  m_Name: "308 点睛笔"
+  m_EditorClassIdentifier:
+  blueprintID: 308
+  blueprintName: "点睛之卷"
+  description: "记载着如何打造 【点睛笔】 的卷轴"
+  rarity: 3
+  requiresInnerRing: 1
+  icon: {fileID: 208717170654242208, guid: d91b16fa8dab513da4f3bcc0f6e3b14a, type: 3}
+  targetWeapon: {fileID: 11400000, guid: 7bd45019ebb05d44a10169b46fc9ea50, type: 2}
+  materialRequirements:
+  - lootItem: {fileID: 11400000, guid: ab23efd0a850c35c365d26b51842ec43, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 264958ff28a8e5242b8197ce9765edbe, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 5153681d7a3fed84995523c3b98540a8, type: 2}
+    amount: 1

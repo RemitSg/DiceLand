@@ -96,12 +96,28 @@ public sealed class MapItemIconFitTests
     public void EveryCurrentBlueprintHasDedicatedScrollArt()
     {
         CraftingBlueprint_SO[] recipes = Blueprints();
-        Assert.AreEqual(20, recipes.Length);
+        Assert.AreEqual(33, recipes.Length);
+        var icons = new HashSet<Sprite>();
         foreach (CraftingBlueprint_SO recipe in recipes)
         {
             Assert.IsNotNull(recipe.icon, recipe.DisplayName);
+            Assert.IsTrue(icons.Add(recipe.icon), recipe.DisplayName);
             Assert.AreNotSame(recipe.targetWeapon.icon, recipe.DisplayIcon, recipe.DisplayName);
-            StringAssert.StartsWith("Assets/Data/Scroll/", AssetDatabase.GetAssetPath(recipe.icon), recipe.DisplayName);
+            string path = AssetDatabase.GetAssetPath(recipe.icon);
+            if (recipe.requiresInnerRing)
+            {
+                // The scroll and its weapon occupy distinct regions of the same sheet.
+                Sprite weapon = recipe.targetWeapon.icon;
+                StringAssert.StartsWith("Assets/Data/Weapons/InnerForge/", path, recipe.DisplayName);
+                Assert.AreEqual($"blueprint_{recipe.blueprintID:D3}", recipe.icon.name);
+                Assert.AreEqual($"weapon_{recipe.targetWeapon.id:D3}", weapon.name);
+                Assert.AreSame(weapon.texture, recipe.icon.texture);
+                Assert.IsFalse(weapon.rect.Overlaps(recipe.icon.rect), recipe.DisplayName);
+            }
+            else
+            {
+                StringAssert.StartsWith("Assets/Data/Scroll/", path, recipe.DisplayName);
+            }
         }
     }
 

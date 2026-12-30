@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "107 缉影刺"
+  m_EditorClassIdentifier:
+  id: 107
+  weaponName: "缉影刺"
+  description: "炭笔一头削得很尖，另一头粘着一张没有落款的赏格。每用一次，纸上的人就清楚一点。"
+  rarity: 2
+  weaponType: 4
+  icon: {fileID: 454514939225187690, guid: f49c0c2d20225aa780126b2cd2bd8d81, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: 5191ea39e0625c92b4f64f365fcede93, type: 3}
+  speedButtonCount: 2
+  minPower: 2
+  maxPower: 3
+  skillPool:
+  - {fileID: 11400000, guid: 2cc5ac7fb7355c17bd911ba715739fbd, type: 2}
+  - {fileID: 11400000, guid: bca4115216295d1ca9fa08dbea76fea8, type: 2}
+  - {fileID: 11400000, guid: ba20180df33053c49ad9e1f627fd7487, type: 2}
+  - {fileID: 11400000, guid: a75ba2abcb4655739630657cf90471cb, type: 2}
+  maxFusionCount: 1

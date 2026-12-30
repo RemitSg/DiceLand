@@ -141,7 +141,7 @@ public static class MapEventBuiltInEffectExecutorService
 
             if (encounterEffectIndex >= 0 && MapEventEffectSequenceBuilder.IsDeferredEncounterVictoryRewardEffect(effectData.effectType))
             {
-                if (!MapEventRewardService.TryQueueEncounterVictoryReward(result.pendingEncounterData, effectData, out string deferredMessage))
+                if (!MapEventRewardService.TryQueueEncounterVictoryReward(result.pendingEncounterData, effectData, out string deferredMessage, request.runState))
                 {
                     result.message = deferredMessage;
                     return false;

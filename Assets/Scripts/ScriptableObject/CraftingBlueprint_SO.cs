@@ -23,6 +23,11 @@ public class CraftingBlueprint_SO : ScriptableObject
 
     [Header("Classification")]
     public LootRarity rarity = LootRarity.Common;
+    [Tooltip("随机抽取时要求主地图有内层。已持有的卷轴仍可正常锻造。")]
+    public bool requiresInnerRing;
+
+    public bool CanRollFor(RunState state) =>
+        !requiresInnerRing || state == null || state.boardSize <= 0 || BoardManager.HasInnerRing(state.boardSize);
 
     [Header("Presentation")]
     public Sprite icon;

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19ce612b365eeb7448eee7f17b18ada8, type: 3}
+  m_Name: "206 掌中霹雳"
+  m_EditorClassIdentifier:
+  blueprintID: 206
+  blueprintName: "霹雳之卷"
+  description: "记载着如何打造 【掌中霹雳】 的卷轴"
+  rarity: 2
+  requiresInnerRing: 1
+  icon: {fileID: 74443794008577495, guid: b46ffcf0a5d15713a26aa20289c93bdb, type: 3}
+  targetWeapon: {fileID: 11400000, guid: b0233d9ab8ac54bcab255e444e46508b, type: 2}
+  materialRequirements:
+  - lootItem: {fileID: 11400000, guid: 95136fd6da0a86472d650d381ce8f1c4, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 3e23e2fc8a9e85945adee34acbb745f4, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 6e1752dc4702a1c44905a3559cb5f924, type: 2}
+    amount: 1

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "011 终局王剑"
+  m_EditorClassIdentifier:
+  id: 11
+  weaponName: "终局王剑"
+  description: "王冠缺了一角，镶进护手反倒严丝合缝。最后一格棋盘藏在剑鞘里。"
+  rarity: 3
+  weaponType: 0
+  icon: {fileID: 795541930517202307, guid: c88cc399835c5b3a98fc454a44e746bd, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: 9897a360f1ac5215b91792fa31f59b68, type: 3}
+  speedButtonCount: 1
+  minPower: 3
+  maxPower: 4
+  skillPool:
+  - {fileID: 11400000, guid: d586973e086c5a2da31dcb41a217220d, type: 2}
+  - {fileID: 11400000, guid: 6cdf8699e2835428aa7d2218b50ca822, type: 2}
+  - {fileID: 11400000, guid: 52821e5df9995bec8bb338e9daf15f93, type: 2}
+  - {fileID: 11400000, guid: 449dc78c7e185276bc3a843e9aed1305, type: 2}
+  maxFusionCount: 1

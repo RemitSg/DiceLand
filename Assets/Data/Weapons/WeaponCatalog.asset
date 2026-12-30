@@ -73,3 +73,55 @@ MonoBehaviour:
     unlockWeight: 1
     starterAvailable: 1
     note: "TODO \u68FA\u6750\u9489"
+  - weapon: {fileID: 11400000, guid: db99654395925dbc8fa39f586dd815e0, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "009 引潮剑"
+  - weapon: {fileID: 11400000, guid: 69f176c6063a52d7ac5f0045c5011ab7, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "010 见习圣剑"
+  - weapon: {fileID: 11400000, guid: 80b008d920ac50e09b112b90283eb45d, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "011 终局王剑"
+  - weapon: {fileID: 11400000, guid: 81d80ca7ba7c5ba1bedddb1de57f31f9, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "106 兜风短匕"
+  - weapon: {fileID: 11400000, guid: 9c26d9ab443d5fe9a6aad1500ddfd010, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "107 缉影刺"
+  - weapon: {fileID: 11400000, guid: 0c3c969acf8b595abadac6ee31136f78, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "108 过河卒"
+  - weapon: {fileID: 11400000, guid: 398d451132255a1f9262f4d2b50bc6ae, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "109 倒悬月刃"
+  - weapon: {fileID: 11400000, guid: 50fb8609b51a50519a1b13ceea682521, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "205 七号泄压斧"
+  - weapon: {fileID: 11400000, guid: b0233d9ab8ac54bcab255e444e46508b, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "206 掌中霹雳"
+  - weapon: {fileID: 11400000, guid: 1cdfe257cfd959e49c78e675e68d667f, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "207 红角重斧"
+  - weapon: {fileID: 11400000, guid: ad3363e178265536bb7373bcf8a1acea, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "306 喷嚏菇杖"
+  - weapon: {fileID: 11400000, guid: 7bf81d8ee83a59ed979d721928dfef79, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "307 余搏琴杖"
+  - weapon: {fileID: 11400000, guid: 7bd45019ebb05d44a10169b46fc9ea50, type: 2}
+    unlockWeight: 1
+    starterAvailable: 0
+    note: "308 点睛笔"

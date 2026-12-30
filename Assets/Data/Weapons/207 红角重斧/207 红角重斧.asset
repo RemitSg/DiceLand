@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "207 红角重斧"
+  m_EditorClassIdentifier:
+  id: 207
+  weaponName: "红角重斧"
+  description: "柄上的绷带每打完三回合就要换一次。师傅说，拴好之前，先把手举起来。"
+  rarity: 3
+  weaponType: 1
+  icon: {fileID: 554171756826322195, guid: b46ffcf0a5d15713a26aa20289c93bdb, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: 7bdf06985c825d73b020374e432adf79, type: 3}
+  speedButtonCount: 1
+  minPower: 3
+  maxPower: 5
+  skillPool:
+  - {fileID: 11400000, guid: d45b862d539952a8a38d12813be16ab0, type: 2}
+  - {fileID: 11400000, guid: 38a6a56db19a5d1a85abc9f8cfa2b2ae, type: 2}
+  - {fileID: 11400000, guid: 38e1ce61b7a3566eabbc1ae5e13e4f79, type: 2}
+  - {fileID: 11400000, guid: 4c23fd651dbc5f149d216b1dbbbe33a9, type: 2}
+  maxFusionCount: 1

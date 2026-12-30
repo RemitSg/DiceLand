@@ -1,5 +1,5 @@
 {
-    "date": "2026-11-16",
+    "date": "2026-12-30",
     "weapons": [
         {
             "detail": {
@@ -774,6 +774,311 @@
         },
         {
             "detail": {
+                "id": "db99654395925dbc8fa39f586dd815e0",
+                "name": "引潮剑",
+                "description": "透镜里映着一座比针尖还小的灯塔。剑尖垂下去，潮水便顺着血槽往上爬。",
+                "weaponType": "Sword",
+                "rarity": "Rare",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 5,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "2ef98d169bfe5e0c85273d207e7c1a7e",
+                        "name": "探潮",
+                        "description": "探潮\n技能：探潮\n能耗：0\n骰子数：1\n第 1 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 水蚀\n\n描述：\n剑尖探入浅水，量出潮线。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "0d4707957f7f5b4797bc1b88494539ac",
+                        "name": "回浪",
+                        "description": "回浪\n技能：回浪\n能耗：2\n骰子数：2\n第 1 攻击骰：2 ~ 4\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 1 层 水蚀 ，则 威力 +1\n第 2 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 水蚀\n\n描述：\n前浪刚退，后一浪已拍上礁石。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "7286d87a8a7d5d55808eaf74ffb8ab24",
+                        "name": "守塔",
+                        "description": "守塔\n技能：守塔\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 5\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 血量最低的友方 获得 3 层 护盾\n\n描述：\n灯塔背风的一面，足够两个人避浪。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "c65729623840599d95d9be4b15a166ee",
+                        "name": "落大潮",
+                        "description": "落大潮\n技能：落大潮\n能耗：4\n骰子数：2\n第 1 攻击骰：4 ~ 6\n第 2 攻击骰：2 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 水蚀\n第 2 攻击骰词条：[ 命中时 ] 对 当前目标 引发 2 重 水蚀 爆发，造成 2 x 层数 的额外伤害，并清空 水蚀\n\n描述：\n透镜一转，海面猛地向远处陷了下去。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 9,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/009 引潮剑/009 引潮剑.asset",
+            "saveId": "",
+            "icon": {
+                "key": "c88cc399835c5b3a98fc454a44e746bd:409962678215996826",
+                "path": "Assets/Data/Weapons/InnerForge/InnerSword.png",
+                "x": 98,
+                "y": 570,
+                "width": 302,
+                "height": 684,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "69f176c6063a52d7ac5f0045c5011ab7",
+                "name": "见习圣剑",
+                "description": "光环刚好能套进剑柄。交接单上写着，值完第三次夜班就可以把它扶正。",
+                "weaponType": "Sword",
+                "rarity": "Rare",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 4,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "d03ad65a1c9d5840bc6f2ca249216da9",
+                        "name": "巡诊",
+                        "description": "巡诊\n技能：巡诊\n能耗：0\n骰子数：1\n第 1 攻击骰：3 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 自己 获得 1 层 蓄能\n\n描述：\n先敲门，再用剑尖挑开帘子。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "f070ef12dd9050a6ad510337c26cc09e",
+                        "name": "补缀",
+                        "description": "补缀\n技能：补缀\n能耗：2\n骰子数：1\n第 1 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 血量最低的友方 恢复 3 点生命\n\n描述：\n翅膀最软的绒毛正好够盖住一道伤口。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "22b350e35112593a8fe6f8e11f5600fb",
+                        "name": "交班",
+                        "description": "交班\n技能：交班\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 5\n\n词条：\n第 1 防御骰词条：[ 使用时 ] 使 自己 获得 1 层 蓄能\n第 1 防御骰词条：[ 拼点胜利时 ] 使 血量最低的友方 获得 2 层 护盾\n\n描述：\n把伤员交到下一双稳当的手里。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "555d76379549571c8b6ab929c909c090",
+                        "name": "破晓祷告",
+                        "description": "破晓祷告\n技能：破晓祷告\n能耗：4\n施放条件：自身至少拥有 2 层 蓄能，施放后消耗\n骰子数：2\n第 1 攻击骰：4 ~ 6\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 使用时 ] 使 全体友方 恢复 2 点生命\n第 2 攻击骰词条：[ 命中时 ] 使 血量最低的友方 恢复 2 点生命\n\n描述：\n天亮前，挨个点一遍名字。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 10,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/010 见习圣剑/010 见习圣剑.asset",
+            "saveId": "",
+            "icon": {
+                "key": "c88cc399835c5b3a98fc454a44e746bd:161167925018023206",
+                "path": "Assets/Data/Weapons/InnerForge/InnerSword.png",
+                "x": 467,
+                "y": 570,
+                "width": 320,
+                "height": 684,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "80b008d920ac50e09b112b90283eb45d",
+                "name": "终局王剑",
+                "description": "王冠缺了一角，镶进护手反倒严丝合缝。最后一格棋盘藏在剑鞘里。",
+                "weaponType": "Sword",
+                "rarity": "Epic",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 4,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "d586973e086c5a2da31dcb41a217220d",
+                        "name": "王车易位",
+                        "description": "王车易位\n技能：王车易位\n能耗：0\n骰子数：2\n第 1 攻击骰：3 ~ 4\n第 2 防御骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 破防\n第 2 防御骰词条：[ 拼点胜利时 ] 使 自己 获得 2 层 护盾\n\n描述：\n王退了半步，一座高塔挡在身前。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "6cdf8699e2835428aa7d2218b50ca822",
+                        "name": "封路",
+                        "description": "封路\n技能：封路\n能耗：2\n骰子数：2\n第 1 攻击骰：3 ~ 5\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 1 层 破防 ，则 威力 +1\n第 2 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 缓慢\n\n描述：\n长剑横过整条底线。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "52821e5df9995bec8bb338e9daf15f93",
+                        "name": "弃车",
+                        "description": "弃车\n技能：弃车\n能耗：2\n骰子数：2\n第 1 防御骰：4 ~ 6\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 获得 2 层 破防\n\n描述：\n让出一条直线，换一个无法回避的角度。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Defense"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "449dc78c7e185276bc3a843e9aed1305",
+                        "name": "将死",
+                        "description": "将死\n技能：将死\n能耗：5\n骰子数：2\n第 1 攻击骰：4 ~ 6\n第 2 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 2 层 破防 ，则 威力 +2\n第 2 攻击骰词条：[ 命中时 ] 对 当前目标 引发 2 重 破防 爆发，造成 2 x 层数 的额外伤害，并清空 破防\n\n描述：\n王冠在最后一格上轻轻磕了一声。",
+                        "energyCost": 5,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 11,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/011 终局王剑/011 终局王剑.asset",
+            "saveId": "",
+            "icon": {
+                "key": "c88cc399835c5b3a98fc454a44e746bd:795541930517202307",
+                "path": "Assets/Data/Weapons/InnerForge/InnerSword.png",
+                "x": 868,
+                "y": 570,
+                "width": 292,
+                "height": 684,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
+        },
+        {
+            "detail": {
                 "id": "ab25e1c01dd01ad4c8eac113e9dc47c7",
                 "name": "破旧匕首",
                 "description": "已经有缺口的匕首，经年的使用让刃少许打卷",
@@ -1249,6 +1554,386 @@
         },
         {
             "detail": {
+                "id": "81d80ca7ba7c5ba1bedddb1de57f31f9",
+                "name": "兜风短匕",
+                "description": "翼膜蒙在叶片般薄的刃背上。松开手，它会先在你头顶盘旋一圈。",
+                "weaponType": "Dagger",
+                "rarity": "Rare",
+                "speedButtonCount": 2,
+                "fallbackMinPower": 2,
+                "fallbackMaxPower": 3,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "126b5ac1cb595cc3adb7d193d366dfe2",
+                        "name": "掠枝",
+                        "description": "掠枝\n技能：掠枝\n能耗：0\n骰子数：1\n第 1 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 拼点时 ] 若 自身速度 高出 目标单位速度 1 点（含） ，则 威力 +1\n\n描述：\n刀尖轻轻点过树梢。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "e9b6952327655f52a41870439d841574",
+                        "name": "借风",
+                        "description": "借风\n技能：借风\n能耗：1\n骰子数：1\n第 1 攻击骰：2 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 自己 于 下 1 个回合开始时 获得 2 层 急速\n\n描述：\n张开翼膜，把风兜进袖中。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "ccd3cfe360a159b8918131d85328e90c",
+                        "name": "翻叶",
+                        "description": "翻叶\n技能：翻叶\n能耗：1\n骰子数：1\n第 1 防御骰：2 ~ 4\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 于 下 1 个回合开始时 获得 2 层 缓慢\n\n描述：\n从叶片的背面滑出去。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "a7aac11e8273509999a06e22229f4c59",
+                        "name": "贴地俯冲",
+                        "description": "贴地俯冲\n技能：贴地俯冲\n能耗：4\n骰子数：2\n第 1 攻击骰：2 ~ 3\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 自身速度 高出 目标单位速度 2 点（含） ，则 威力 +2\n第 2 攻击骰词条：[ 使用该技能时 ] 若 自身速度 高出 目标单位速度 2 点（含） ，则 威力 +2\n\n描述：\n最后一寸才拉起刀尖，留下一道细长的沟。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 106,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/106 兜风短匕/106 兜风短匕.asset",
+            "saveId": "",
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:377268966669718928",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 55,
+                "y": 540,
+                "width": 264,
+                "height": 546,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "9c26d9ab443d5fe9a6aad1500ddfd010",
+                "name": "缉影刺",
+                "description": "炭笔一头削得很尖，另一头粘着一张没有落款的赏格。每用一次，纸上的人就清楚一点。",
+                "weaponType": "Dagger",
+                "rarity": "Rare",
+                "speedButtonCount": 2,
+                "fallbackMinPower": 2,
+                "fallbackMaxPower": 3,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "2cc5ac7fb7355c17bd911ba715739fbd",
+                        "name": "起稿",
+                        "description": "起稿\n技能：起稿\n能耗：0\n骰子数：1\n第 1 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 折光印\n\n描述：\n先在纸上勾出下颌的轮廓。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "bca4115216295d1ca9fa08dbea76fea8",
+                        "name": "拓印",
+                        "description": "拓印\n技能：拓印\n能耗：2\n骰子数：1\n第 1 攻击骰：2 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 折光印\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 1 层 折光印 ，则 威力 +1\n\n描述：\n把纸贴紧了，眉眼才不会走样。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "ba20180df33053c49ad9e1f627fd7487",
+                        "name": "验身",
+                        "description": "验身\n技能：验身\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 4\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 获得 1 层 折光印\n\n描述：\n用刀背挑起帽檐。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "a75ba2abcb4655739630657cf90471cb",
+                        "name": "悬赏结清",
+                        "description": "悬赏结清\n技能：悬赏结清\n能耗：4\n骰子数：1\n第 1 攻击骰：4 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 对 当前目标 引发 2 重 折光印 爆发，造成 2 x 层数 的额外伤害，并清空 折光印\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 2 层 折光印 ，则 威力 +1\n\n描述：\n把画像与眼前的脸叠在一起，盖上火漆。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 107,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/107 缉影刺/107 缉影刺.asset",
+            "saveId": "",
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:454514939225187690",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 417,
+                "y": 540,
+                "width": 260,
+                "height": 546,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "0c3c969acf8b595abadac6ee31136f78",
+                "name": "过河卒",
+                "description": "手柄是一枚磨得发亮的小卒。拔刀时，刀格上那顶小小的王冠会跟着升起。",
+                "weaponType": "Dagger",
+                "rarity": "Rare",
+                "speedButtonCount": 2,
+                "fallbackMinPower": 2,
+                "fallbackMaxPower": 2,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "fc98be772f675c27ae472a7eb59c379c",
+                        "name": "进一",
+                        "description": "进一\n技能：进一\n能耗：0\n骰子数：1\n第 1 攻击骰：2 ~ 2\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 自己 获得 1 层 蓄能\n\n描述：\n朝着对岸再挪一格。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 2,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "95d1000508cf594ea3689a2e90befca9",
+                        "name": "斜吃",
+                        "description": "斜吃\n技能：斜吃\n能耗：2\n骰子数：1\n第 1 攻击骰：3 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 单方面攻击时 ] 对 当前目标 造成 2 点伤害\n\n描述：\n贴着对方的侧面切入。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "cbf4568485df58d081f322d1dbe9952a",
+                        "name": "列阵",
+                        "description": "列阵\n技能：列阵\n能耗：1\n骰子数：1\n第 1 防御骰：2 ~ 4\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 自己 获得 2 层 蓄能\n\n描述：\n前面那枚棋子停了下来。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "918402f9452458e8a9c72b51c5f7875f",
+                        "name": "加冕",
+                        "description": "加冕\n技能：加冕\n能耗：3\n施放条件：自身至少拥有 2 层 蓄能，施放后消耗\n骰子数：3\n第 1 攻击骰：3 ~ 4\n第 2 攻击骰：2 ~ 3\n第 3 攻击骰：1 ~ 3\n\n词条：\n第 3 攻击骰词条：[ 命中时 ] 使 自己 于 下 1 个回合开始时 获得 1 层 临时强壮\n\n描述：\n越过最后一格，直线与斜线都归你了。",
+                        "energyCost": 3,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 1,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 108,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/108 过河卒/108 过河卒.asset",
+            "saveId": "",
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:560585854069114282",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 772,
+                "y": 540,
+                "width": 264,
+                "height": 546,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "398d451132255a1f9262f4d2b50bc6ae",
+                "name": "倒悬月刃",
+                "description": "月砂全积在刀尖。越是迟迟不肯出手，刀柄便越是轻盈。",
+                "weaponType": "Dagger",
+                "rarity": "Epic",
+                "speedButtonCount": 2,
+                "fallbackMinPower": 2,
+                "fallbackMaxPower": 3,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "74eab5d163475a5f8c61339c9906ea7c",
+                        "name": "残月",
+                        "description": "残月\n技能：残月\n能耗：0\n骰子数：1\n第 1 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 自身速度 低于 目标单位速度 1 点（含） ，则 威力 +1\n\n描述：\n沿着月轮的缺口划过去。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "e65ca26e87ca50dd8e7d714b37961523",
+                        "name": "坠星",
+                        "description": "坠星\n技能：坠星\n能耗：1\n骰子数：1\n第 1 攻击骰：3 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 对 当前目标 造成 1 点伤害\n第 1 攻击骰词条：[ 使用时 ] 使 自己 于 下 1 个回合开始时 获得 2 层 缓慢\n\n描述：\n刀尖沉了下去，连影子也慢了一拍。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "2c9094f8c325505d844e4176ddb3ccda",
+                        "name": "背月",
+                        "description": "背月\n技能：背月\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 5\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 自己 于 下 1 个回合开始时 获得 1 层 幸运\n第 1 防御骰词条：[ 拼点时 ] 若 自身速度 低于 目标单位速度 1 点（含） ，则 威力 +1\n\n描述：\n侧过身去，让刀背接住月光。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "74e93105e6e35e4c9109d76de76fe944",
+                        "name": "月落两回",
+                        "description": "月落两回\n技能：月落两回\n能耗：4\n骰子数：2\n第 1 攻击骰：3 ~ 4\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 自身速度 低于 目标单位速度 2 点（含） ，则 威力 +2\n第 2 攻击骰词条：[ 使用该技能时 ] 若 自身速度 低于 目标单位速度 2 点（含） ，则 威力 +2\n\n描述：\n倒影比月亮晚落了整整一刀。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 109,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/109 倒悬月刃/109 倒悬月刃.asset",
+            "saveId": "",
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:1058033059421873605",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 1137,
+                "y": 540,
+                "width": 294,
+                "height": 546,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": []
+        },
+        {
+            "detail": {
                 "id": "66e425e32f62902418159abffd6dedc5",
                 "name": "“无敌”",
                 "description": "Man 给自己武器取的名字，你忍住了没笑出声",
@@ -1654,6 +2339,306 @@
                 "height": 2048,
                 "textureWidth": 2048,
                 "textureHeight": 2048
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "50fb8609b51a50519a1b13ceea682521",
+                "name": "七号泄压斧",
+                "description": "铁匠坚持给斧背留一只阀门。试过一回之后，所有人都同意了。",
+                "weaponType": "Axe",
+                "rarity": "Rare",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 5,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "60fa0d02291d53a6ab2cf00e4de0f9e0",
+                        "name": "添煤",
+                        "description": "添煤\n技能：添煤\n能耗：0\n骰子数：1\n第 1 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 燃烧\n\n描述：\n一铲煤下去，斧刃先红了。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "3486b7744b6558f798886cf8e8caa06b",
+                        "name": "喷火口",
+                        "description": "喷火口\n技能：喷火口\n能耗：2\n骰子数：2\n第 1 攻击骰：3 ~ 4\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 燃烧\n第 2 攻击骰词条：[ 命中时 ] 若 目标拥有至少 1 层 燃烧 ，则 使 其它目标 获得 2 层 燃烧\n\n描述：\n火舌从斧背的缝里向两侧窜去。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "9d0687742d2c5bbb9dcc06435cfdfa25",
+                        "name": "关闸",
+                        "description": "关闸\n技能：关闸\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 5\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 自己 获得 3 层 护盾\n\n描述：\n拧死阀门，等锅炉自己安静下来。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "ea694c974cc15ef1b3ca5481eb54753c",
+                        "name": "超压排放",
+                        "description": "超压排放\n技能：超压排放\n能耗：4\n骰子数：2\n第 1 攻击骰：4 ~ 6\n第 2 攻击骰：2 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 燃烧\n第 2 攻击骰词条：[ 命中时 ] 对 当前目标 引发 1 重 燃烧 爆发，造成 1 x 层数 的额外伤害，并清空 燃烧\n\n描述：\n松手。剩下的交给蒸汽。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 205,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/205 七号泄压斧/205 七号泄压斧.asset",
+            "saveId": "",
+            "icon": {
+                "key": "b46ffcf0a5d15713a26aa20289c93bdb:385585561218905590",
+                "path": "Assets/Data/Weapons/InnerForge/InnerAxe.png",
+                "x": 24,
+                "y": 608,
+                "width": 386,
+                "height": 646,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "b0233d9ab8ac54bcab255e444e46508b",
+                "name": "掌中霹雳",
+                "description": "斧心的雷云只有掌心大。锻造它的那天，铁匠铺里下了整整一下午的雨。",
+                "weaponType": "Axe",
+                "rarity": "Rare",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 4,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "e493e9ae7a2e5bea8709b6c87460f16f",
+                        "name": "闷雷",
+                        "description": "闷雷\n技能：闷雷\n能耗：0\n骰子数：1\n第 1 攻击骰：3 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 电流\n\n描述：\n电光藏在第一声雷里。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "76f63fc67060513e82509925995a161f",
+                        "name": "过境阵雨",
+                        "description": "过境阵雨\n技能：过境阵雨\n能耗：2\n骰子数：1\n第 1 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 所有目标 获得 2 层 电流\n\n描述：\n雨线只扫过面前这几步。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "f4baedf3ed0357478487cd402a22ef3b",
+                        "name": "引雷架势",
+                        "description": "引雷架势\n技能：引雷架势\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 4\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 获得 3 层 电流\n第 1 防御骰词条：[ 拼点时 ] 若 目标拥有至少 1 层 电流 ，则 威力 +1\n\n描述：\n将斧背的铜针举过头顶。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "03cd73b6f8035ee8a4a2f0ec7682d86f",
+                        "name": "落地雷",
+                        "description": "落地雷\n技能：落地雷\n能耗：4\n骰子数：2\n第 1 攻击骰：3 ~ 5\n第 2 攻击骰：2 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 3 层 电流 ，则 威力 +2\n第 2 攻击骰词条：[ 命中时 ] 对 当前目标 引发 1 重 电流 爆发，造成 1 x 层数 的额外伤害，并清空 电流\n\n描述：\n雨声顿了一瞬，紧接着整条街都亮了。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 206,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/206 掌中霹雳/206 掌中霹雳.asset",
+            "saveId": "",
+            "icon": {
+                "key": "b46ffcf0a5d15713a26aa20289c93bdb:376338573366629794",
+                "path": "Assets/Data/Weapons/InnerForge/InnerAxe.png",
+                "x": 434,
+                "y": 608,
+                "width": 396,
+                "height": 646,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "1cdfe257cfd959e49c78e675e68d667f",
+                "name": "红角重斧",
+                "description": "柄上的绷带每打完三回合就要换一次。师傅说，拴好之前，先把手举起来。",
+                "weaponType": "Axe",
+                "rarity": "Epic",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 5,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "d45b862d539952a8a38d12813be16ab0",
+                        "name": "试距",
+                        "description": "试距\n技能：试距\n能耗：0\n骰子数：2\n第 1 攻击骰：3 ~ 5\n第 2 攻击骰：1 ~ 2\n\n词条：\n第 1 攻击骰词条：[ 拼点胜利时 ] 使 自己 于 下 1 个回合开始时 获得 1 层 急速\n\n描述：\n一记短促的试探，量出半臂的距离。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 1,
+                                "max": 2,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "38a6a56db19a5d1a85abc9f8cfa2b2ae",
+                        "name": "抢分",
+                        "description": "抢分\n技能：抢分\n能耗：2\n骰子数：1\n第 1 攻击骰：4 ~ 6\n\n词条：\n第 1 攻击骰词条：[ 拼点胜利时 ] 对 当前目标 造成 2 点伤害\n第 1 攻击骰词条：[ 使用该技能时 ] 若 自身速度 高出 目标单位速度 1 点（含） ，则 威力 +1\n\n描述：\n钟声落下前，先碰到对方。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "38e1ce61b7a3566eabbc1ae5e13e4f79",
+                        "name": "抱架反击",
+                        "description": "抱架反击\n技能：抱架反击\n能耗：2\n骰子数：2\n第 1 防御骰：4 ~ 6\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 自己 于 下 1 个回合开始时 获得 2 层 临时强壮\n\n描述：\n斧柄紧贴下颌，斧尾从肋下撞出。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Defense"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "4c23fd651dbc5f149d216b1dbbbe33a9",
+                        "name": "读秒",
+                        "description": "读秒\n技能：读秒\n能耗：5\n骰子数：2\n第 1 攻击骰：5 ~ 7\n第 2 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 自身速度 高出 目标单位速度 1 点（含） ，则 威力 +1\n第 2 攻击骰词条：[ 拼点胜利时 ] 对 当前目标 造成 2 点伤害\n\n描述：\n裁判伸出一根手指，第二拳已经到了。",
+                        "energyCost": 5,
+                        "dice": [
+                            {
+                                "min": 5,
+                                "max": 7,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 207,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/207 红角重斧/207 红角重斧.asset",
+            "saveId": "",
+            "icon": {
+                "key": "b46ffcf0a5d15713a26aa20289c93bdb:554171756826322195",
+                "path": "Assets/Data/Weapons/InnerForge/InnerAxe.png",
+                "x": 838,
+                "y": 608,
+                "width": 396,
+                "height": 646,
+                "textureWidth": 1254,
+                "textureHeight": 1254
             },
             "shop": []
         },
@@ -2216,6 +3201,306 @@
                 "textureHeight": 2048
             },
             "shop": []
+        },
+        {
+            "detail": {
+                "id": "ad3363e178265536bb7373bcf8a1acea",
+                "name": "喷嚏菇杖",
+                "description": "菌盖底下还藏着一张叠好的手帕。上面绣着很小的两个字，借过。",
+                "weaponType": "Wand",
+                "rarity": "Rare",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 2,
+                "fallbackMaxPower": 4,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "0da8126e35dc561887b985616e17dce7",
+                        "name": "抖落",
+                        "description": "抖落\n技能：抖落\n能耗：0\n骰子数：2\n第 1 攻击骰：2 ~ 4\n第 2 攻击骰：1 ~ 2\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 于 下 1 个回合开始时 获得 1 层 中毒\n\n描述：\n杖头轻轻一颤，落下一层黄粉。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 1,
+                                "max": 2,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "240dfcfabe4f52ada134da53c2907608",
+                        "name": "迎风撒播",
+                        "description": "迎风撒播\n技能：迎风撒播\n能耗：2\n骰子数：1\n第 1 攻击骰：3 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 所有目标 于 下 1 个回合开始时 获得 1 层 中毒\n\n描述：\n请站到上风口。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "b4261d0e98235644bef2047279abcf0e",
+                        "name": "屏息",
+                        "description": "屏息\n技能：屏息\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 5\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 于 下 1 个回合开始时 获得 2 层 中毒\n\n描述：\n用手帕捂紧口鼻。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "31eef296509a5b83a8edf9a7370a2f3b",
+                        "name": "忍不住了",
+                        "description": "忍不住了\n技能：忍不住了\n能耗：4\n骰子数：2\n第 1 攻击骰：4 ~ 5\n第 2 攻击骰：2 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 中毒\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 1 层 中毒 ，则 威力 +2\n第 2 攻击骰词条：[ 命中时 ] 对 当前目标 引发 2 重 中毒 爆发，造成 2 x 层数 的额外伤害，并清空 中毒\n\n描述：\n最后一只孢囊终于打了个响亮的喷嚏。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 5,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 306,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/306 喷嚏菇杖/306 喷嚏菇杖.asset",
+            "saveId": "",
+            "icon": {
+                "key": "d91b16fa8dab513da4f3bcc0f6e3b14a:741220657189000451",
+                "path": "Assets/Data/Weapons/InnerForge/InnerWand.png",
+                "x": 84,
+                "y": 638,
+                "width": 270,
+                "height": 616,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "7bf81d8ee83a59ed979d721928dfef79",
+                "name": "余搏琴杖",
+                "description": "拨弦之后请稍等片刻。听见第二声，才算把这一拍弹完。",
+                "weaponType": "Wand",
+                "rarity": "Rare",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 4,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "e4310580706356dd96dc1212e04357ca",
+                        "name": "听诊",
+                        "description": "听诊\n技能：听诊\n能耗：0\n骰子数：1\n第 1 攻击骰：3 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 流血\n\n描述：\n把弦贴在腕上，听清下一拍。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "9ea9ffda96155f4f91ccebc289de84c5",
+                        "name": "切分音",
+                        "description": "切分音\n技能：切分音\n能耗：2\n骰子数：2\n第 1 攻击骰：2 ~ 4\n第 2 攻击骰：2 ~ 3\n\n词条：\n第 1 攻击骰词条：[ 使用该技能时 ] 若 目标拥有至少 1 层 流血 ，则 威力 +1\n第 2 攻击骰词条：[ 命中时 ] 使 血量最低的友方 恢复 2 点生命\n\n描述：\n重音恰好落在两次心跳之间。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 2,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 2,
+                                "max": 3,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "25714b1cbf8c56a89f2c3f9936dcd9b5",
+                        "name": "止血结",
+                        "description": "止血结\n技能：止血结\n能耗：2\n骰子数：1\n第 1 防御骰：3 ~ 5\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 血量最低的友方 恢复 4 点生命\n\n描述：\n琴弦也可以临时用来包扎。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "e65d401f8e1350099716afe5f54229df",
+                        "name": "再跳一次",
+                        "description": "再跳一次\n技能：再跳一次\n能耗：4\n骰子数：2\n第 1 攻击骰：3 ~ 5\n第 2 攻击骰：3 ~ 4\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 2 层 流血\n第 2 攻击骰词条：[ 命中时 ] 使 血量最低的友方 恢复 4 点生命\n\n描述：\n哪怕只多出一拍，也还有时间。",
+                        "energyCost": 4,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 307,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/307 余搏琴杖/307 余搏琴杖.asset",
+            "saveId": "",
+            "icon": {
+                "key": "d91b16fa8dab513da4f3bcc0f6e3b14a:587471536050288070",
+                "path": "Assets/Data/Weapons/InnerForge/InnerWand.png",
+                "x": 494,
+                "y": 638,
+                "width": 270,
+                "height": 616,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
+        },
+        {
+            "detail": {
+                "id": "7bd45019ebb05d44a10169b46fc9ea50",
+                "name": "点睛笔",
+                "description": "笔尖还悬在半空，纸上的龙已经把眼睛闭上了。",
+                "weaponType": "Wand",
+                "rarity": "Epic",
+                "speedButtonCount": 1,
+                "fallbackMinPower": 3,
+                "fallbackMaxPower": 4,
+                "skills": [
+                    {
+                        "index": 0,
+                        "id": "6510b62902a056e584fe9dbed35d7048",
+                        "name": "蘸墨",
+                        "description": "蘸墨\n技能：蘸墨\n能耗：0\n骰子数：2\n第 1 攻击骰：3 ~ 4\n第 2 攻击骰：1 ~ 2\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 黑暗\n第 2 攻击骰词条：[ 命中时 ] 使 当前目标 获得 1 层 黑暗\n\n描述：\n先把笔锋润透。",
+                        "energyCost": 0,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 4,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 1,
+                                "max": 2,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 1,
+                        "id": "4d50eebdd53e52548a599c4f2ebe67b3",
+                        "name": "泼墨",
+                        "description": "泼墨\n技能：泼墨\n能耗：2\n骰子数：1\n第 1 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 使 所有目标 获得 2 层 黑暗\n\n描述：\n甩开笔锋，半面墙都入了夜。",
+                        "energyCost": 2,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 2,
+                        "id": "ac87826af183527fbbeaeb5d73d9c897",
+                        "name": "留白",
+                        "description": "留白\n技能：留白\n能耗：1\n骰子数：1\n第 1 防御骰：3 ~ 5\n\n词条：\n第 1 防御骰词条：[ 拼点胜利时 ] 使 当前目标 获得 1 层 黑暗\n第 1 防御骰词条：[ 拼点时 ] 若 目标拥有至少 1 层 黑暗 ，则 威力 +1\n\n描述：\n给下一笔留下落脚的地方。",
+                        "energyCost": 1,
+                        "dice": [
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Defense"
+                            }
+                        ],
+                        "displayedDice": []
+                    },
+                    {
+                        "index": 3,
+                        "id": "b59ab21352325479a0753feed8499205",
+                        "name": "一笔点睛",
+                        "description": "一笔点睛\n技能：一笔点睛\n能耗：5\n骰子数：2\n第 1 攻击骰：4 ~ 6\n第 2 攻击骰：3 ~ 5\n\n词条：\n第 1 攻击骰词条：[ 命中时 ] 消耗 当前目标（敌人） 3 层 黑暗，来使 当前目标于 下回合 获得 1 层 眩晕\n第 2 攻击骰词条：[ 命中时 ] 对 当前目标 引发 1 重 黑暗 爆发，造成 1 x 层数 的额外伤害，并清空 黑暗\n\n描述：\n瞳仁落定，满壁鳞甲一齐抖开。",
+                        "energyCost": 5,
+                        "dice": [
+                            {
+                                "min": 4,
+                                "max": 6,
+                                "category": "Attack"
+                            },
+                            {
+                                "min": 3,
+                                "max": 5,
+                                "category": "Attack"
+                            }
+                        ],
+                        "displayedDice": []
+                    }
+                ]
+            },
+            "assetId": 308,
+            "fusionLimit": 1,
+            "hasDefaultSkill": true,
+            "path": "Assets/Data/Weapons/308 点睛笔/308 点睛笔.asset",
+            "saveId": "",
+            "icon": {
+                "key": "d91b16fa8dab513da4f3bcc0f6e3b14a:346310132200338895",
+                "path": "Assets/Data/Weapons/InnerForge/InnerWand.png",
+                "x": 906,
+                "y": 638,
+                "width": 252,
+                "height": 616,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": []
         }
     ],
     "blueprints": [
@@ -2239,6 +3524,7 @@
             "weaponName": "铁剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "64131e360fc3c5841bb2b906e0933f43:21300000",
                 "path": "Assets/Data/Scroll/001 IronSword/IronSword_BludprintIcon.png",
@@ -2283,6 +3569,7 @@
             "weaponName": "熔火铁剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "dc5a4d4d26094d946a3242bbed049e65:21300000",
                 "path": "Assets/Data/Scroll/002 FireIronSword/熔铁之卷.png",
@@ -2327,6 +3614,7 @@
             "weaponName": "霜铁剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "db15669780b1ee049a50847993ebff79:21300000",
                 "path": "Assets/Data/Scroll/003 FrostIronSword/霜铁之卷.png",
@@ -2376,6 +3664,7 @@
             "weaponName": "蚀毒剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "36af8cf81ca9c6c4fa076aa825b47d95:21300000",
                 "path": "Assets/Data/Scroll/004 蚀毒剑/蚀毒剑_卷轴.png",
@@ -2430,6 +3719,7 @@
             "weaponName": "渴血剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "1115119562d5a3a49ab3ac490208edef:21300000",
                 "path": "Assets/Data/Scroll/005 渴血剑/渴血剑_卷轴.png",
@@ -2463,6 +3753,7 @@
             "weaponName": "曦誓剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "213e276dfc6c13d46ad02df71e01b5b0:21300000",
                 "path": "Assets/Data/Scroll/006 曦誓剑/曦誓剑_卷轴.png",
@@ -2512,6 +3803,7 @@
             "weaponName": "烬冠剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "368b8b511f9f2c546a8303b4e5bba893:21300000",
                 "path": "Assets/Data/Scroll/007 烬冠剑/烬冠剑_卷轴.png",
@@ -2561,6 +3853,7 @@
             "weaponName": "晦誓剑",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "d84cbc7ab3629dd42928e95e576c34df:21300000",
                 "path": "Assets/Data/Scroll/008 晦誓剑/晦誓之卷_x4.png",
@@ -2577,6 +3870,156 @@
                     "minPrice": 30,
                     "maxPrice": 40,
                     "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "8ecee1fc7924517b9570aafcdc68c9d4",
+                "name": "引潮之卷",
+                "description": "记载着如何打造 【引潮剑】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "db99654395925dbc8fa39f586dd815e0",
+                "materials": [
+                    {
+                        "id": "2155630d7306925357d0f9c14bc80a12",
+                        "name": "引潮透镜",
+                        "amount": 1
+                    },
+                    {
+                        "id": "f7d97cfbea961c84ebb552d194bd09f1",
+                        "name": "水球",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 9,
+            "path": "Assets/Data/Scroll/009 引潮剑/009 引潮剑.asset",
+            "weaponName": "引潮剑",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "c88cc399835c5b3a98fc454a44e746bd:21200335651239339",
+                "path": "Assets/Data/Weapons/InnerForge/InnerSword.png",
+                "x": 32,
+                "y": 16,
+                "width": 390,
+                "height": 533,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "221",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "2eef9dbc7e9056f8a89da562ff0dd36d",
+                "name": "见习之卷",
+                "description": "记载着如何打造 【见习圣剑】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "69f176c6063a52d7ac5f0045c5011ab7",
+                "materials": [
+                    {
+                        "id": "e9e5a972ef97d29c96ccf408314b8641",
+                        "name": "试用期光环",
+                        "amount": 1
+                    },
+                    {
+                        "id": "ea9793b0c90ae0c4f9dbaf13a832f375",
+                        "name": "史莱姆粘液",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 10,
+            "path": "Assets/Data/Scroll/010 见习圣剑/010 见习圣剑.asset",
+            "weaponName": "见习圣剑",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "c88cc399835c5b3a98fc454a44e746bd:108182024872813914",
+                "path": "Assets/Data/Weapons/InnerForge/InnerSword.png",
+                "x": 430,
+                "y": 16,
+                "width": 390,
+                "height": 533,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "222",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "207f4d5ce8bd57a4ba7922e762f85ecc",
+                "name": "终局之卷",
+                "description": "记载着如何打造 【终局王剑】 的卷轴",
+                "rarity": "Epic",
+                "weapon": "80b008d920ac50e09b112b90283eb45d",
+                "materials": [
+                    {
+                        "id": "d53067d7a53f0f594cae3d82be770ac5",
+                        "name": "黑王残冠",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    },
+                    {
+                        "id": "264958ff28a8e5242b8197ce9765edbe",
+                        "name": "影爪碎片",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 11,
+            "path": "Assets/Data/Scroll/011 终局王剑/011 终局王剑.asset",
+            "weaponName": "终局王剑",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "c88cc399835c5b3a98fc454a44e746bd:729354542129931569",
+                "path": "Assets/Data/Weapons/InnerForge/InnerSword.png",
+                "x": 829,
+                "y": 16,
+                "width": 390,
+                "height": 533,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "223",
+                    "minPrice": 45,
+                    "maxPrice": 55,
+                    "weight": 3
                 }
             ]
         },
@@ -2605,6 +4048,7 @@
             "weaponName": "掠风短匕",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "43c23428690ed7844a2090b0e6b96304:21300000",
                 "path": "Assets/Data/Scroll/101 GaleDagger/掠风之卷.png",
@@ -2654,6 +4098,7 @@
             "weaponName": "疾电匕首",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "de1e802e72def5143b2d8f721953fbc8:21300000",
                 "path": "Assets/Data/Scroll/102 疾电匕首/疾电匕首_卷轴.png",
@@ -2703,6 +4148,7 @@
             "weaponName": "烬吻短匕",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "c58d33a1fbfa08041ad276b0b6915eca:21300000",
                 "path": "Assets/Data/Scroll/103 烬吻短匕/烬吻之卷.png",
@@ -2752,6 +4198,7 @@
             "weaponName": "刹影短匕",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "c158661db533fe64bbc17d1fd896b961:21300000",
                 "path": "Assets/Data/Scroll/104 刹影短匕/刹影之卷.png",
@@ -2768,6 +4215,206 @@
                     "minPrice": 30,
                     "maxPrice": 40,
                     "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "0fa20f8f63795726ad37e50cfec9d0d6",
+                "name": "兜风之卷",
+                "description": "记载着如何打造 【兜风短匕】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "81d80ca7ba7c5ba1bedddb1de57f31f9",
+                "materials": [
+                    {
+                        "id": "6af15cc9078874b79c9ffa438c51b674",
+                        "name": "藏风翼膜",
+                        "amount": 1
+                    },
+                    {
+                        "id": "868997ae4239f844f9ea876d8ad4057e",
+                        "name": "旋速液",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 106,
+            "path": "Assets/Data/Scroll/106 兜风短匕/106 兜风短匕.asset",
+            "weaponName": "兜风短匕",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:844403280501704156",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 6,
+                "y": 33,
+                "width": 352,
+                "height": 478,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": [
+                {
+                    "goodsId": "224",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "fc109141229c56f9981976941aca03f5",
+                "name": "缉影之卷",
+                "description": "记载着如何打造 【缉影刺】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "9c26d9ab443d5fe9a6aad1500ddfd010",
+                "materials": [
+                    {
+                        "id": "4d7f10290032dde4da0b7f0a58c3c8a6",
+                        "name": "认脸炭笔",
+                        "amount": 1
+                    },
+                    {
+                        "id": "264958ff28a8e5242b8197ce9765edbe",
+                        "name": "影爪碎片",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 107,
+            "path": "Assets/Data/Scroll/107 缉影刺/107 缉影刺.asset",
+            "weaponName": "缉影刺",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:623251441003066740",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 368,
+                "y": 33,
+                "width": 352,
+                "height": 478,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": [
+                {
+                    "goodsId": "225",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "b708a43039815e2eb87cf0d5c6763a15",
+                "name": "升变之卷",
+                "description": "记载着如何打造 【过河卒】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "0c3c969acf8b595abadac6ee31136f78",
+                "materials": [
+                    {
+                        "id": "f7bc08f325efe4c131d37630a6992a38",
+                        "name": "升变徽记",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    },
+                    {
+                        "id": "7aae93eb0de368647b9b0838cc9f0ad0",
+                        "name": "铁线束",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 108,
+            "path": "Assets/Data/Scroll/108 过河卒/108 过河卒.asset",
+            "weaponName": "过河卒",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:785111040104437123",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 730,
+                "y": 33,
+                "width": 352,
+                "height": 478,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": [
+                {
+                    "goodsId": "226",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "2f8a32f3a6745c93979b8b25301f836a",
+                "name": "倒悬之卷",
+                "description": "记载着如何打造 【倒悬月刃】 的卷轴",
+                "rarity": "Epic",
+                "weapon": "398d451132255a1f9262f4d2b50bc6ae",
+                "materials": [
+                    {
+                        "id": "aaa0120d5517f26a4751cfeb8fd20b45",
+                        "name": "倒悬月砂",
+                        "amount": 1
+                    },
+                    {
+                        "id": "f7d97cfbea961c84ebb552d194bd09f1",
+                        "name": "水球",
+                        "amount": 1
+                    },
+                    {
+                        "id": "03848b90cd0c1c348b9a521cbc9087cf",
+                        "name": "霜翅残片",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 109,
+            "path": "Assets/Data/Scroll/109 倒悬月刃/109 倒悬月刃.asset",
+            "weaponName": "倒悬月刃",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "f49c0c2d20225aa780126b2cd2bd8d81:913372430027085243",
+                "path": "Assets/Data/Weapons/InnerForge/InnerDagger.png",
+                "x": 1093,
+                "y": 33,
+                "width": 352,
+                "height": 478,
+                "textureWidth": 1448,
+                "textureHeight": 1086
+            },
+            "shop": [
+                {
+                    "goodsId": "227",
+                    "minPrice": 45,
+                    "maxPrice": 55,
+                    "weight": 3
                 }
             ]
         },
@@ -2801,6 +4448,7 @@
             "weaponName": "淬血裂斧",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "0aa97b04df5cc8842a600b631f650034:21300000",
                 "path": "Assets/Data/Scroll/201 Bloodcleaver/血斧之卷.png",
@@ -2850,6 +4498,7 @@
             "weaponName": "电磁断斧",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "de64485bf48aed14f94cea8965951dec:21300000",
                 "path": "Assets/Data/Scroll/202 ElectromagneticCleaver/ElectromagneticCleaver.png",
@@ -2904,6 +4553,7 @@
             "weaponName": "热砧板",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "ffb9a1ad12df9a64ea5580f9fc470b11:21300000",
                 "path": "Assets/Data/Scroll/203 热铁板/热板之卷_x4.png",
@@ -2953,6 +4603,7 @@
             "weaponName": "猎光者",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "062179f910f32af43a673551d9e206b6:21300000",
                 "path": "Assets/Data/Scroll/204 猎光者/猎光之卷_x4.png",
@@ -2969,6 +4620,156 @@
                     "minPrice": 30,
                     "maxPrice": 40,
                     "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "71a5c56a782d5a63a07cc7e0d916a9a9",
+                "name": "泄压之卷",
+                "description": "记载着如何打造 【七号泄压斧】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "50fb8609b51a50519a1b13ceea682521",
+                "materials": [
+                    {
+                        "id": "9a495848b655df4b5f814bea4e946dd2",
+                        "name": "七号阀芯",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    },
+                    {
+                        "id": "1a247d2fcfd14c141bd79e8a82154b1f",
+                        "name": "焰翅",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 205,
+            "path": "Assets/Data/Scroll/205 七号泄压斧/205 七号泄压斧.asset",
+            "weaponName": "七号泄压斧",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "b46ffcf0a5d15713a26aa20289c93bdb:882451342582428977",
+                "path": "Assets/Data/Weapons/InnerForge/InnerAxe.png",
+                "x": 13,
+                "y": 10,
+                "width": 396,
+                "height": 594,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "228",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "5c3776eda6c55782a526732be2108a0d",
+                "name": "霹雳之卷",
+                "description": "记载着如何打造 【掌中霹雳】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "b0233d9ab8ac54bcab255e444e46508b",
+                "materials": [
+                    {
+                        "id": "95136fd6da0a86472d650d381ce8f1c4",
+                        "name": "掌心雷云",
+                        "amount": 1
+                    },
+                    {
+                        "id": "3e23e2fc8a9e85945adee34acbb745f4",
+                        "name": "磁电晶",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 206,
+            "path": "Assets/Data/Scroll/206 掌中霹雳/206 掌中霹雳.asset",
+            "weaponName": "掌中霹雳",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "b46ffcf0a5d15713a26aa20289c93bdb:74443794008577495",
+                "path": "Assets/Data/Weapons/InnerForge/InnerAxe.png",
+                "x": 430,
+                "y": 10,
+                "width": 396,
+                "height": 594,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "229",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "2a7a3dead1d05db3b8a28f0ae6673155",
+                "name": "红角之卷",
+                "description": "记载着如何打造 【红角重斧】 的卷轴",
+                "rarity": "Epic",
+                "weapon": "1cdfe257cfd959e49c78e675e68d667f",
+                "materials": [
+                    {
+                        "id": "79e2ad67d31955783e273c7283f05e35",
+                        "name": "红角绷带",
+                        "amount": 1
+                    },
+                    {
+                        "id": "2a5a440bab2e42f499a7fabcd4b29ead",
+                        "name": "凝血孢",
+                        "amount": 1
+                    },
+                    {
+                        "id": "6e1752dc4702a1c44905a3559cb5f924",
+                        "name": "铁矿",
+                        "amount": 2
+                    }
+                ]
+            },
+            "assetId": 207,
+            "path": "Assets/Data/Scroll/207 红角重斧/207 红角重斧.asset",
+            "weaponName": "红角重斧",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "b46ffcf0a5d15713a26aa20289c93bdb:978385382436324830",
+                "path": "Assets/Data/Weapons/InnerForge/InnerAxe.png",
+                "x": 849,
+                "y": 10,
+                "width": 396,
+                "height": 594,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "230",
+                    "minPrice": 45,
+                    "maxPrice": 55,
+                    "weight": 3
                 }
             ]
         },
@@ -3002,6 +4803,7 @@
             "weaponName": "寒芒杖",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "205356570a9629745925023aece072e7:21300000",
                 "path": "Assets/Data/Scroll/301 FrostGleam/Frost_Gleam_Scroll.png",
@@ -3051,6 +4853,7 @@
             "weaponName": "蚀夜",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "0e43a292900131a47978acd99bd6fe47:21300000",
                 "path": "Assets/Data/Scroll/302 蚀夜/蚀夜之卷.png",
@@ -3095,6 +4898,7 @@
             "weaponName": "荼蘼",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "dc1f7166996d6114aaa6fb9e6535bea7:21300000",
                 "path": "Assets/Data/Scroll/303 荼蘼/荼蘼之卷_x4.png",
@@ -3144,6 +4948,7 @@
             "weaponName": "避雷针",
             "mainPool": true,
             "treasurePool": true,
+            "requiresInnerRing": false,
             "icon": {
                 "key": "9904e867812593b46a0d6811aa9326f7:21300000",
                 "path": "Assets/Data/Scroll/304 避雷针/避雷之卷_x4.png",
@@ -3162,6 +4967,156 @@
                     "weight": 5
                 }
             ]
+        },
+        {
+            "detail": {
+                "id": "a4a2112669ef57e88cfc291bedc98589",
+                "name": "飞孢之卷",
+                "description": "记载着如何打造 【喷嚏菇杖】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "ad3363e178265536bb7373bcf8a1acea",
+                "materials": [
+                    {
+                        "id": "9d77069df6e9e497e290bb1eba0d909f",
+                        "name": "喷嚏孢囊",
+                        "amount": 1
+                    },
+                    {
+                        "id": "ea9793b0c90ae0c4f9dbaf13a832f375",
+                        "name": "史莱姆粘液",
+                        "amount": 1
+                    },
+                    {
+                        "id": "2a5a440bab2e42f499a7fabcd4b29ead",
+                        "name": "凝血孢",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 306,
+            "path": "Assets/Data/Scroll/306 喷嚏菇杖/306 喷嚏菇杖.asset",
+            "weaponName": "喷嚏菇杖",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "d91b16fa8dab513da4f3bcc0f6e3b14a:1027946109285106984",
+                "path": "Assets/Data/Weapons/InnerForge/InnerWand.png",
+                "x": 27,
+                "y": 12,
+                "width": 382,
+                "height": 600,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "231",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "77dd1a4ad9f35427a32dbdbb40549194",
+                "name": "余搏之卷",
+                "description": "记载着如何打造 【余搏琴杖】 的卷轴",
+                "rarity": "Rare",
+                "weapon": "7bf81d8ee83a59ed979d721928dfef79",
+                "materials": [
+                    {
+                        "id": "83e4f8719c3349da16bef49182a889bd",
+                        "name": "余搏心弦",
+                        "amount": 1
+                    },
+                    {
+                        "id": "2a5a440bab2e42f499a7fabcd4b29ead",
+                        "name": "凝血孢",
+                        "amount": 1
+                    },
+                    {
+                        "id": "86cf119c5ff77594f96939517d1506a7",
+                        "name": "血肉轴承",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 307,
+            "path": "Assets/Data/Scroll/307 余搏琴杖/307 余搏琴杖.asset",
+            "weaponName": "余搏琴杖",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "d91b16fa8dab513da4f3bcc0f6e3b14a:903237711550690742",
+                "path": "Assets/Data/Weapons/InnerForge/InnerWand.png",
+                "x": 436,
+                "y": 12,
+                "width": 382,
+                "height": 600,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "232",
+                    "minPrice": 30,
+                    "maxPrice": 40,
+                    "weight": 5
+                }
+            ]
+        },
+        {
+            "detail": {
+                "id": "8dc854838b3f584795264a0244d6ab6a",
+                "name": "点睛之卷",
+                "description": "记载着如何打造 【点睛笔】 的卷轴",
+                "rarity": "Epic",
+                "weapon": "7bd45019ebb05d44a10169b46fc9ea50",
+                "materials": [
+                    {
+                        "id": "ab23efd0a850c35c365d26b51842ec43",
+                        "name": "龙睛墨",
+                        "amount": 1
+                    },
+                    {
+                        "id": "264958ff28a8e5242b8197ce9765edbe",
+                        "name": "影爪碎片",
+                        "amount": 1
+                    },
+                    {
+                        "id": "5153681d7a3fed84995523c3b98540a8",
+                        "name": "异教祷符",
+                        "amount": 1
+                    }
+                ]
+            },
+            "assetId": 308,
+            "path": "Assets/Data/Scroll/308 点睛笔/308 点睛笔.asset",
+            "weaponName": "点睛笔",
+            "mainPool": true,
+            "treasurePool": true,
+            "requiresInnerRing": true,
+            "icon": {
+                "key": "d91b16fa8dab513da4f3bcc0f6e3b14a:208717170654242208",
+                "path": "Assets/Data/Weapons/InnerForge/InnerWand.png",
+                "x": 845,
+                "y": 12,
+                "width": 382,
+                "height": 600,
+                "textureWidth": 1254,
+                "textureHeight": 1254
+            },
+            "shop": [
+                {
+                    "goodsId": "233",
+                    "minPrice": 45,
+                    "maxPrice": 55,
+                    "weight": 3
+                }
+            ]
         }
     ],
     "loot": [
@@ -3177,6 +5132,7 @@
             "path": "Assets/Data/Loots/LootItems/000 史莱姆粘液/SlimeMucus.asset",
             "saveId": "loot.slime_mucus",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "ccfeedbd3df65e741bde10f01cf68277:21300000",
                 "path": "Assets/Assets/Textures/ItemIcon/Slime_Mucus.png",
@@ -3200,6 +5156,7 @@
             "path": "Assets/Data/Loots/LootItems/001 焰翅/FlameWing.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "5c22091c627319544bc6da30264c07ef:21300000",
                 "path": "Assets/Data/Loots/LootItems/001 焰翅/FlameWing.png",
@@ -3223,6 +5180,7 @@
             "path": "Assets/Data/Loots/LootItems/002 水球/WaterBall.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "1e0db7ba577c8af46aca3bb1698c22fb:21300000",
                 "path": "Assets/Data/Loots/LootItems/002 水球/WaterBall.png",
@@ -3246,6 +5204,7 @@
             "path": "Assets/Data/Loots/LootItems/003 旋速液/SSScum.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "3293747a70b883c439dfb2564766318d:21300000",
                 "path": "Assets/Data/Loots/LootItems/003 旋速液/SSScum.png",
@@ -3269,6 +5228,7 @@
             "path": "Assets/Data/Loots/LootItems/004 磁电晶/MagtronicOrb.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "3ef1220831f07e44cb5904b0c40592b5:21300000",
                 "path": "Assets/Data/Loots/LootItems/004 磁电晶/MagtronicOrb.png",
@@ -3292,6 +5252,7 @@
             "path": "Assets/Data/Loots/LootItems/005 凝血孢/Clotspore.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "3d5595b58630d494793f519c1648ceea:21300000",
                 "path": "Assets/Data/Loots/LootItems/005 凝血孢/Clotspore.png",
@@ -3315,6 +5276,7 @@
             "path": "Assets/Data/Loots/LootItems/006 浪涌核心/WaveCore_Data.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "920034fdde426ac4bafb151b8ba338c1:21300000",
                 "path": "Assets/Data/Loots/LootItems/006 浪涌核心/WaveCore.png",
@@ -3338,6 +5300,7 @@
             "path": "Assets/Data/Loots/LootItems/007 炽焰灯芯/Blazewick.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "97c0aeb0502bae34bb96bc2497d50b77:21300000",
                 "path": "Assets/Data/Loots/LootItems/007 炽焰灯芯/BlazewickIcon.png",
@@ -3361,6 +5324,7 @@
             "path": "Assets/Data/Loots/LootItems/008 铁矿/Iron_Data.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "2142ec7350c0e6b46a9a5caeefcf8bdf:21300000",
                 "path": "Assets/Data/Loots/LootItems/008 铁矿/Iron.png",
@@ -3384,6 +5348,7 @@
             "path": "Assets/Data/Loots/LootItems/009 影爪碎片/ShadowClaw.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "9732b4151f890b74ebc43791d2791d73:21300000",
                 "path": "Assets/Data/Loots/LootItems/009 影爪碎片/ShadowClaw.png",
@@ -3407,6 +5372,7 @@
             "path": "Assets/Data/Loots/LootItems/010 忠犬骨坠/OathBone.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "96b260028825d26479a724891e2b23c5:21300000",
                 "path": "Assets/Data/Loots/LootItems/010 忠犬骨坠/忠犬骨坠.png",
@@ -3430,6 +5396,7 @@
             "path": "Assets/Data/Loots/LootItems/011 秽蚀尖牙/秽蚀尖牙.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "4fe3049eb9157dc40a382600e42a7a05:21300000",
                 "path": "Assets/Data/Loots/LootItems/011 秽蚀尖牙/秽蚀尖牙.png",
@@ -3453,6 +5420,7 @@
             "path": "Assets/Data/Loots/LootItems/012 血肉轴承/血肉轴承.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "db15544f4658b1949895ac0a6532adf9:21300000",
                 "path": "Assets/Data/Loots/LootItems/012 血肉轴承/血肉轴承.png",
@@ -3476,6 +5444,7 @@
             "path": "Assets/Data/Loots/LootItems/013 绯血孵化囊/013 绯血孵化囊.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "82ab3b1302a365e429cf147b3af7b386:21300000",
                 "path": "Assets/Data/Loots/LootItems/013 绯血孵化囊/01_绯血孵化囊.png",
@@ -3499,6 +5468,7 @@
             "path": "Assets/Data/Loots/LootItems/014 巨型绿色粘液/014 巨型绿色粘液.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "cb9ab7053985a1142b4f245ade2156ef:21300000",
                 "path": "Assets/Data/Loots/LootItems/014 巨型绿色粘液/02_top_middle.png",
@@ -3522,6 +5492,7 @@
             "path": "Assets/Data/Loots/LootItems/015 红色粘液/015 红色粘液.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "abe0aa895f06a434a9d6b41e05e39d10:21300000",
                 "path": "Assets/Data/Loots/LootItems/015 红色粘液/03_top_right.png",
@@ -3545,6 +5516,7 @@
             "path": "Assets/Data/Loots/LootItems/016 霜翅残片/016 霜翅残片.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "c7a63734cddc4814b957a26dec097024:21300000",
                 "path": "Assets/Data/Loots/LootItems/016 霜翅残片/04_middle_left.png",
@@ -3568,6 +5540,7 @@
             "path": "Assets/Data/Loots/LootItems/017 铁线束/017 铁线束.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "689ec38b43553c542ac040f0e2630039:21300000",
                 "path": "Assets/Data/Loots/LootItems/017 铁线束/05_middle_middle.png",
@@ -3591,6 +5564,7 @@
             "path": "Assets/Data/Loots/LootItems/018 腐潮脊髓/018 腐潮脊髓.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "3915f43c3f151934db1eea0b0da00e11:21300000",
                 "path": "Assets/Data/Loots/LootItems/018 腐潮脊髓/06_middle_right.png",
@@ -3614,6 +5588,7 @@
             "path": "Assets/Data/Loots/LootItems/019 荆腐根茎/019 荆腐根茎.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "851eba5343223d04f8b783102fb7a26f:21300000",
                 "path": "Assets/Data/Loots/LootItems/019 荆腐根茎/07_bottom_left.png",
@@ -3637,6 +5612,7 @@
             "path": "Assets/Data/Loots/LootItems/020 异教祷符/020 异教祷符.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "0b125f3f912ceb24a994e98cc356cee1:21300000",
                 "path": "Assets/Data/Loots/LootItems/020 异教祷符/08_bottom_middle.png",
@@ -3660,6 +5636,7 @@
             "path": "Assets/Data/Loots/LootItems/021 逆风羽/021 逆风羽.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "e00e7b8d3d18e8a40a0e03f718e3835f:21300000",
                 "path": "Assets/Data/Loots/LootItems/021 逆风羽/09_bottom_right.png",
@@ -3683,6 +5660,7 @@
             "path": "Assets/Data/Loots/LootItems/022 CoffinNail/022 CoffinNail.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "31c38c264d878314496f10a0fd7550ca:21300000",
                 "path": "Assets/Data/Loots/LootItems/022 CoffinNail/棺钉-.png",
@@ -3706,6 +5684,7 @@
             "path": "Assets/Data/Loots/LootItems/023 BottledTide/023 BottledTide.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "a28b999ee2c5de145a3a89b53a565311:21300000",
                 "path": "Assets/Data/Loots/LootItems/023 BottledTide/瓶装洋流.png",
@@ -3729,6 +5708,7 @@
             "path": "Assets/Data/Loots/LootItems/025 ConductiveMane/025 ConductiveMane.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "e6296c0ad6f414f4aaa29cd04dd4aee2:21300000",
                 "path": "Assets/Data/Loots/LootItems/025 ConductiveMane/引电鬃毛.png",
@@ -3752,6 +5732,7 @@
             "path": "Assets/Data/Loots/LootItems/026 交辉棱片/交辉棱片.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "6a63ff7a6e2dd0a4ea82850ef843a2ff:21300000",
                 "path": "Assets/Data/Enemies/Enemies/012 LightKnight/耀光骑士.png",
@@ -3775,6 +5756,7 @@
             "path": "Assets/Data/Loots/LootItems/027 耀光水晶/027 耀光水晶.asset",
             "saveId": "",
             "inShop": true,
+            "excludeFromMerchants": false,
             "icon": {
                 "key": "afbc3f23a4af9864697fa3db08e35588:21300000",
                 "path": "Assets/Data/Loots/LootItems/027 耀光水晶/耀光水晶.png",
@@ -4099,7 +6081,6 @@
             }
         }
     ],
-    "lootRevision": "2026-12-14",
     "battleLoot": {
         "enemyIds": [
             "a79c03a19f046ad478a2a1e9f339c1a2",
@@ -4154,7 +6135,6 @@
             "287b85e512ed82c46af70b0b313c7818",
             "6d9df9f8bace72d47b7e655cb72ea809",
             "f87757d70244431b9a2a19a346816a60",
-            "0aec55315c6c6da43ad4a1355f241bad",
             "4fb49cd5b05910aa69c4a808c3772662",
             "6737af8962c41f00187221dea469048f",
             "6b818299bceb0cf65ce25dd45ed5e717",
@@ -4167,7 +6147,8 @@
             "a0c43208a062a9d7cd99dbda30acd5f6",
             "932bba423eb8f24b6d84792e662f30eb",
             "a29efeaa0f731f6cfa565c5b1d6210eb",
-            "a7b671ca10630d302729b64f24cccfa4"
+            "a7b671ca10630d302729b64f24cccfa4",
+            "0aec55315c6c6da43ad4a1355f241bad"
         ],
         "sources": [
             {
@@ -4411,6 +6392,179 @@
                     "f87757d70244431b9a2a19a346816a60"
                 ],
                 "tableIds": [],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "一步之遥",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset",
+                "enemyIds": [
+                    "a7b671ca10630d302729b64f24cccfa4",
+                    "13ac074123e50bbdc2e67442154e6ada",
+                    "a7b671ca10630d302729b64f24cccfa4"
+                ],
+                "tableIds": [
+                    "773e767bf49eb4c66a9cbac9608c765f"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "空场冠军赛",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset",
+                "enemyIds": [
+                    "a0c43208a062a9d7cd99dbda30acd5f6"
+                ],
+                "tableIds": [
+                    "6c51cc4bddf16457adcb74e49c776846"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "最后一笔",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset",
+                "enemyIds": [
+                    "932bba423eb8f24b6d84792e662f30eb"
+                ],
+                "tableIds": [
+                    "180c0fb0679928d13dafdbe078011514"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "低空月食",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset",
+                "enemyIds": [
+                    "a29efeaa0f731f6cfa565c5b1d6210eb"
+                ],
+                "tableIds": [
+                    "84b01677f0575888f8e4a13e970d814c"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "树梢滑翔",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset",
+                "enemyIds": [
+                    "4fb49cd5b05910aa69c4a808c3772662",
+                    "4fb49cd5b05910aa69c4a808c3772662"
+                ],
+                "tableIds": [
+                    "77187e6b67d02cb18f73a4ccb6ba1641"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "停工事故",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset",
+                "enemyIds": [
+                    "6737af8962c41f00187221dea469048f"
+                ],
+                "tableIds": [
+                    "1f57e571348c0e83df799bac25d4f1c0"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "悬赏栏",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset",
+                "enemyIds": [
+                    "6b818299bceb0cf65ce25dd45ed5e717"
+                ],
+                "tableIds": [
+                    "d09d5c5fd47671457409dfc16a90df04"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "会走的海岸线",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset",
+                "enemyIds": [
+                    "b29be6ea5d17e41f9b112c87bdcd2da0"
+                ],
+                "tableIds": [
+                    "ee75877d1fcfe3c77b87ab8291570b7a"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "地下菌床",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset",
+                "enemyIds": [
+                    "1411dbc5bcec7dd89b69ceece10f398d",
+                    "1411dbc5bcec7dd89b69ceece10f398d",
+                    "1411dbc5bcec7dd89b69ceece10f398d"
+                ],
+                "tableIds": [
+                    "0ec70488cda49cc76879135718dea1c4"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "方圆三步",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset",
+                "enemyIds": [
+                    "8c12632144506a181ca824d71c525750"
+                ],
+                "tableIds": [
+                    "3f0e12b97a1f98e3d77f10adaf664d9d"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "急诊室失物",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset",
+                "enemyIds": [
+                    "f517f92c92a43f29b831aefc714ac2df"
+                ],
+                "tableIds": [
+                    "66670db597078de5429effe83ddce37d"
+                ],
+                "round": 0,
+                "eventPicks": []
+            },
+            {
+                "kind": "group",
+                "name": "第一次值班",
+                "label": "",
+                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset",
+                "enemyIds": [
+                    "ca2e79f617fda2db2c283154803d25c5"
+                ],
+                "tableIds": [
+                    "f9fdc07a37e5d0d6e2d389a2187718bc"
+                ],
                 "round": 0,
                 "eventPicks": []
             },
@@ -4811,179 +6965,6 @@
                 ],
                 "round": 3,
                 "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "树梢滑翔",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/046 GlidingSquirrel.asset",
-                "enemyIds": [
-                    "4fb49cd5b05910aa69c4a808c3772662",
-                    "4fb49cd5b05910aa69c4a808c3772662"
-                ],
-                "tableIds": [
-                    "77187e6b67d02cb18f73a4ccb6ba1641"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "停工事故",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/047 BoilerSeven.asset",
-                "enemyIds": [
-                    "6737af8962c41f00187221dea469048f"
-                ],
-                "tableIds": [
-                    "1f57e571348c0e83df799bac25d4f1c0"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "悬赏栏",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/048 LivingWarrant.asset",
-                "enemyIds": [
-                    "6b818299bceb0cf65ce25dd45ed5e717"
-                ],
-                "tableIds": [
-                    "d09d5c5fd47671457409dfc16a90df04"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "会走的海岸线",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/049 LighthouseCrab.asset",
-                "enemyIds": [
-                    "b29be6ea5d17e41f9b112c87bdcd2da0"
-                ],
-                "tableIds": [
-                    "ee75877d1fcfe3c77b87ab8291570b7a"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "地下菌床",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/050 SneezeCap.asset",
-                "enemyIds": [
-                    "1411dbc5bcec7dd89b69ceece10f398d",
-                    "1411dbc5bcec7dd89b69ceece10f398d",
-                    "1411dbc5bcec7dd89b69ceece10f398d"
-                ],
-                "tableIds": [
-                    "0ec70488cda49cc76879135718dea1c4"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "方圆三步",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/051 LocalStorm.asset",
-                "enemyIds": [
-                    "8c12632144506a181ca824d71c525750"
-                ],
-                "tableIds": [
-                    "3f0e12b97a1f98e3d77f10adaf664d9d"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "急诊室失物",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/052 RunawayHeart.asset",
-                "enemyIds": [
-                    "f517f92c92a43f29b831aefc714ac2df"
-                ],
-                "tableIds": [
-                    "66670db597078de5429effe83ddce37d"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "第一次值班",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Standard/053 TraineeAngel.asset",
-                "enemyIds": [
-                    "ca2e79f617fda2db2c283154803d25c5"
-                ],
-                "tableIds": [
-                    "f9fdc07a37e5d0d6e2d389a2187718bc"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "一步之遥",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/054 EndgameKing.asset",
-                "enemyIds": [
-                    "a7b671ca10630d302729b64f24cccfa4",
-                    "13ac074123e50bbdc2e67442154e6ada",
-                    "a7b671ca10630d302729b64f24cccfa4"
-                ],
-                "tableIds": [
-                    "773e767bf49eb4c66a9cbac9608c765f"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "空场冠军赛",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/055 RedCornerChampion.asset",
-                "enemyIds": [
-                    "a0c43208a062a9d7cd99dbda30acd5f6"
-                ],
-                "tableIds": [
-                    "6c51cc4bddf16457adcb74e49c776846"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "最后一笔",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/056 InkDragon.asset",
-                "enemyIds": [
-                    "932bba423eb8f24b6d84792e662f30eb"
-                ],
-                "tableIds": [
-                    "180c0fb0679928d13dafdbe078011514"
-                ],
-                "round": 0,
-                "eventPicks": []
-            },
-            {
-                "kind": "group",
-                "name": "低空月食",
-                "label": "",
-                "path": "Assets/Data/Enemies/EnemyGroup/Inner/Elite/057 LostMoon.asset",
-                "enemyIds": [
-                    "a29efeaa0f731f6cfa565c5b1d6210eb"
-                ],
-                "tableIds": [
-                    "84b01677f0575888f8e4a13e970d814c"
-                ],
-                "round": 0,
-                "eventPicks": []
             }
         ],
         "tables": [
@@ -5116,6 +7097,168 @@
                         "min": 1,
                         "max": 1,
                         "chance": 0.20000000298023225
+                    }
+                ]
+            },
+            {
+                "id": "77187e6b67d02cb18f73a4ccb6ba1641",
+                "name": "GlidingSquirrel",
+                "path": "Assets/Data/Loots/LootTables/046 GlidingSquirrel_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "6af15cc9078874b79c9ffa438c51b674",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "1f57e571348c0e83df799bac25d4f1c0",
+                "name": "BoilerSeven",
+                "path": "Assets/Data/Loots/LootTables/047 BoilerSeven_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "9a495848b655df4b5f814bea4e946dd2",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "d09d5c5fd47671457409dfc16a90df04",
+                "name": "LivingWarrant",
+                "path": "Assets/Data/Loots/LootTables/048 LivingWarrant_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "4d7f10290032dde4da0b7f0a58c3c8a6",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "ee75877d1fcfe3c77b87ab8291570b7a",
+                "name": "LighthouseCrab",
+                "path": "Assets/Data/Loots/LootTables/049 LighthouseCrab_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "2155630d7306925357d0f9c14bc80a12",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "0ec70488cda49cc76879135718dea1c4",
+                "name": "SneezeCap",
+                "path": "Assets/Data/Loots/LootTables/050 SneezeCap_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "9d77069df6e9e497e290bb1eba0d909f",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "3f0e12b97a1f98e3d77f10adaf664d9d",
+                "name": "LocalStorm",
+                "path": "Assets/Data/Loots/LootTables/051 LocalStorm_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "95136fd6da0a86472d650d381ce8f1c4",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "66670db597078de5429effe83ddce37d",
+                "name": "RunawayHeart",
+                "path": "Assets/Data/Loots/LootTables/052 RunawayHeart_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "83e4f8719c3349da16bef49182a889bd",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "f9fdc07a37e5d0d6e2d389a2187718bc",
+                "name": "TraineeAngel",
+                "path": "Assets/Data/Loots/LootTables/053 TraineeAngel_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "e9e5a972ef97d29c96ccf408314b8641",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "773e767bf49eb4c66a9cbac9608c765f",
+                "name": "EndgameKing",
+                "path": "Assets/Data/Loots/LootTables/054 EndgameKing_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "d53067d7a53f0f594cae3d82be770ac5",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    },
+                    {
+                        "id": "f7bc08f325efe4c131d37630a6992a38",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "6c51cc4bddf16457adcb74e49c776846",
+                "name": "RedCornerChampion",
+                "path": "Assets/Data/Loots/LootTables/055 RedCornerChampion_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "79e2ad67d31955783e273c7283f05e35",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "180c0fb0679928d13dafdbe078011514",
+                "name": "InkDragon",
+                "path": "Assets/Data/Loots/LootTables/056 InkDragon_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "ab23efd0a850c35c365d26b51842ec43",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
+                    }
+                ]
+            },
+            {
+                "id": "84b01677f0575888f8e4a13e970d814c",
+                "name": "LostMoon",
+                "path": "Assets/Data/Loots/LootTables/057 LostMoon_LootTable.asset",
+                "drops": [
+                    {
+                        "id": "aaa0120d5517f26a4751cfeb8fd20b45",
+                        "min": 1,
+                        "max": 1,
+                        "chance": 1.0
                     }
                 ]
             },
@@ -5375,168 +7518,6 @@
                         "min": 1,
                         "max": 1,
                         "chance": 0.10000000149011612
-                    }
-                ]
-            },
-            {
-                "id": "77187e6b67d02cb18f73a4ccb6ba1641",
-                "name": "GlidingSquirrel",
-                "path": "Assets/Data/Loots/LootTables/046 GlidingSquirrel_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "6af15cc9078874b79c9ffa438c51b674",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "1f57e571348c0e83df799bac25d4f1c0",
-                "name": "BoilerSeven",
-                "path": "Assets/Data/Loots/LootTables/047 BoilerSeven_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "9a495848b655df4b5f814bea4e946dd2",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "d09d5c5fd47671457409dfc16a90df04",
-                "name": "LivingWarrant",
-                "path": "Assets/Data/Loots/LootTables/048 LivingWarrant_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "4d7f10290032dde4da0b7f0a58c3c8a6",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "ee75877d1fcfe3c77b87ab8291570b7a",
-                "name": "LighthouseCrab",
-                "path": "Assets/Data/Loots/LootTables/049 LighthouseCrab_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "2155630d7306925357d0f9c14bc80a12",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "0ec70488cda49cc76879135718dea1c4",
-                "name": "SneezeCap",
-                "path": "Assets/Data/Loots/LootTables/050 SneezeCap_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "9d77069df6e9e497e290bb1eba0d909f",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "3f0e12b97a1f98e3d77f10adaf664d9d",
-                "name": "LocalStorm",
-                "path": "Assets/Data/Loots/LootTables/051 LocalStorm_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "95136fd6da0a86472d650d381ce8f1c4",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "66670db597078de5429effe83ddce37d",
-                "name": "RunawayHeart",
-                "path": "Assets/Data/Loots/LootTables/052 RunawayHeart_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "83e4f8719c3349da16bef49182a889bd",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "f9fdc07a37e5d0d6e2d389a2187718bc",
-                "name": "TraineeAngel",
-                "path": "Assets/Data/Loots/LootTables/053 TraineeAngel_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "e9e5a972ef97d29c96ccf408314b8641",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "773e767bf49eb4c66a9cbac9608c765f",
-                "name": "EndgameKing",
-                "path": "Assets/Data/Loots/LootTables/054 EndgameKing_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "d53067d7a53f0f594cae3d82be770ac5",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    },
-                    {
-                        "id": "f7bc08f325efe4c131d37630a6992a38",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "6c51cc4bddf16457adcb74e49c776846",
-                "name": "RedCornerChampion",
-                "path": "Assets/Data/Loots/LootTables/055 RedCornerChampion_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "79e2ad67d31955783e273c7283f05e35",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "180c0fb0679928d13dafdbe078011514",
-                "name": "InkDragon",
-                "path": "Assets/Data/Loots/LootTables/056 InkDragon_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "ab23efd0a850c35c365d26b51842ec43",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
-                    }
-                ]
-            },
-            {
-                "id": "84b01677f0575888f8e4a13e970d814c",
-                "name": "LostMoon",
-                "path": "Assets/Data/Loots/LootTables/057 LostMoon_LootTable.asset",
-                "drops": [
-                    {
-                        "id": "aaa0120d5517f26a4751cfeb8fd20b45",
-                        "min": 1,
-                        "max": 1,
-                        "chance": 1
                     }
                 ]
             }

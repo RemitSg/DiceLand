@@ -4,7 +4,7 @@ using UnityEditor;
 public class TodoWeaponAssetTests
 {
     private const string HuiShiSwordPath = "Assets/Data/Weapons/008 晦誓剑/008 晦誓剑.asset";
-    private const string HotAnvilBoardPath = "Assets/Data/Weapons/203 热砧板/203 热砧板.asset";
+    private const string HotAnvilBoardPath = "Assets/Data/Weapons/203 热铁板/203 热铁板.asset";
     private const string WeaponCatalogPath = "Assets/Data/Weapons/WeaponCatalog.asset";
 
     [Test]

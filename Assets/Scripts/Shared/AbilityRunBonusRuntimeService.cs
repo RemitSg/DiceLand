@@ -250,7 +250,7 @@ public static class AbilityRunBonusRuntimeService
         if (runState == null || blueprintTable == null || rng == null || rollCount <= 0)
             return;
 
-        IReadOnlyList<CraftingBlueprint_SO> blueprints = blueprintTable.GetValidBlueprints();
+        IReadOnlyList<CraftingBlueprint_SO> blueprints = blueprintTable.GetValidBlueprints(runState);
         if (blueprints == null || blueprints.Count <= 0)
             return;
 

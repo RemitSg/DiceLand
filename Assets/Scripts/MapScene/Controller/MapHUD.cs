@@ -241,6 +241,7 @@ public partial class MapHUD : MonoBehaviour
     private MapInventoryDetailView runtimeInventoryDetailView;
     private InventoryTab currentInventoryTab = InventoryTab.Loot;
     private RunState currentRunState;
+    internal RunState InventoryRunState => currentRunState;
     private ActionPointSystem currentActionPointSystem;
     private LevelTable_SO levelTable;
     private BoardTileData currentTile;

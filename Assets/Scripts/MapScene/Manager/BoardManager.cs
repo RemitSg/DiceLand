@@ -971,8 +971,15 @@ public class BoardManager : MonoBehaviour
 
     private MapDangerBand CalculateDangerBand(Vector2Int coord)
     {
-        int ring = GetRingDistance(coord, BossCoord);
-        int maxRing = Mathf.Max(1, BoardSize / 2);
+        return CalculateRingBand(GetRingDistance(coord, BossCoord), BoardSize);
+    }
+
+    // The first non-core ring is the innermost possible source of encounter materials.
+    public static bool HasInnerRing(int boardSize) => CalculateRingBand(1, boardSize) == MapDangerBand.Inner;
+
+    private static MapDangerBand CalculateRingBand(int ring, int boardSize)
+    {
+        int maxRing = Mathf.Max(1, boardSize / 2);
         float normalized = 1f - (ring / (float)maxRing);
 
         if (ring == 0)

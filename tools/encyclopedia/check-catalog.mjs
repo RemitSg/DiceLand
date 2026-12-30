@@ -59,6 +59,9 @@ async function decodeImages(name) {
     return images.length;
   });
   equal(count, equipment[name].filter(item => item.icon?.key).length, 'All configured icons are drawn offline');
+  equal(await results(name).locator('.item-icon img').evaluateAll(images => images.every(image =>
+    image.offsetWidth <= image.parentElement.clientWidth && image.offsetHeight <= image.parentElement.clientHeight)),
+    true, 'Tall and wide icons fit their cards without clipping');
 }
 
 async function checkDetails(name, verifyRows) {
@@ -90,6 +93,14 @@ try {
   equal(packaged, equipment, 'All exported equipment fields are embedded');
   equal(await cardIds('weapons'), equipment.weapons.map(item => item.detail.id));
   const recipeIds = id => equipment.blueprints.filter(item => item.detail.weapon === id).map(item => item.detail.id);
+  const inner = equipment.blueprints.filter(item => item.requiresInnerRing);
+  equal(inner.length, 13);
+  const innerWeapons = new Set(inner.map(item => item.detail.weapon));
+  equal(innerWeapons.size, inner.length);
+  await page.locator('#query').fill('内层');
+  await page.reload();
+  equal(new Set(await cardIds('weapons')), innerWeapons);
+  await page.locator('#query').fill('');
   equal(await gearRelations('weapons', 'blueprints'), equipment.weapons.map(({detail: {id}}) => [id, recipeIds(id)]));
   equal(await results('weapons').getByText('无对应卷轴', {exact: true}).count(),
     equipment.weapons.filter(({detail: {id}}) => !recipeIds(id).length).length);
@@ -127,6 +138,8 @@ try {
     ]));
     equal(rows, item.detail.materials.map(material => [material.id, material.name, '×' + material.amount]));
     equal(await page.locator('.prices li').count(), item.shop.length);
+    equal(await page.locator('#detail').getByText('仅在有内层的地图上随机出现。', {exact: false}).count(),
+      item.requiresInnerRing ? 1 : 0);
     if (!item.detail.materials.length) equal(await page.getByText('未配置有效材料，当前无法锻造。').isVisible(), true);
   });
 
@@ -171,6 +184,7 @@ try {
   await checkDetails('loot', async ({detail: {id}, excludeFromMerchants, inShop}) => {
     if (excludeFromMerchants) {
       equal(inShop, false);
+      equal(inner.flatMap(recipe => recipe.detail.materials.filter(m => m.id === id).map(m => m.amount)), [1]);
       equal(await page.getByText('内层专属素材 · 所有商店禁售', {exact: true}).isVisible(), true);
     }
     const related = equipment.battleLoot.sources.filter(source => sourceDrops(source).some(drop => drop.id === id));

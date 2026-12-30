@@ -15953,6 +15953,630 @@ MonoBehaviour:
     m_Localized: "\u65B0\u540E\u7684\u5F71\u5B50\u6CBF\u659C\u7EBF\u63A0\u8FC7\u68CB\u76D8\uFF0C\u6298\u8FD4\u65F6\u53C8\u5212\u8FC7\u540C\u4E00\u683C\u3002"
     m_Metadata:
       m_Items: []
+  - m_Id: 73000000000001
+    m_Localized: "引潮剑"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000002
+    m_Localized: "透镜里映着一座比针尖还小的灯塔。剑尖垂下去，潮水便顺着血槽往上爬。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000003
+    m_Localized: "引潮之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000004
+    m_Localized: "记载着如何打造 【引潮剑】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000005
+    m_Localized: "探潮"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000006
+    m_Localized: "剑尖探入浅水，量出潮线。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000007
+    m_Localized: "回浪"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000008
+    m_Localized: "前浪刚退，后一浪已拍上礁石。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000009
+    m_Localized: "守塔"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000010
+    m_Localized: "灯塔背风的一面，足够两个人避浪。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000011
+    m_Localized: "落大潮"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000012
+    m_Localized: "透镜一转，海面猛地向远处陷了下去。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000013
+    m_Localized: "见习圣剑"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000014
+    m_Localized: "光环刚好能套进剑柄。交接单上写着，值完第三次夜班就可以把它扶正。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000015
+    m_Localized: "见习之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000016
+    m_Localized: "记载着如何打造 【见习圣剑】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000017
+    m_Localized: "巡诊"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000018
+    m_Localized: "先敲门，再用剑尖挑开帘子。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000019
+    m_Localized: "补缀"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000020
+    m_Localized: "翅膀最软的绒毛正好够盖住一道伤口。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000021
+    m_Localized: "交班"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000022
+    m_Localized: "把伤员交到下一双稳当的手里。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000023
+    m_Localized: "破晓祷告"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000024
+    m_Localized: "天亮前，挨个点一遍名字。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000025
+    m_Localized: "终局王剑"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000026
+    m_Localized: "王冠缺了一角，镶进护手反倒严丝合缝。最后一格棋盘藏在剑鞘里。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000027
+    m_Localized: "终局之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000028
+    m_Localized: "记载着如何打造 【终局王剑】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000029
+    m_Localized: "王车易位"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000030
+    m_Localized: "王退了半步，一座高塔挡在身前。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000031
+    m_Localized: "封路"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000032
+    m_Localized: "长剑横过整条底线。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000033
+    m_Localized: "弃车"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000034
+    m_Localized: "让出一条直线，换一个无法回避的角度。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000035
+    m_Localized: "将死"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000036
+    m_Localized: "王冠在最后一格上轻轻磕了一声。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000037
+    m_Localized: "兜风短匕"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000038
+    m_Localized: "翼膜蒙在叶片般薄的刃背上。松开手，它会先在你头顶盘旋一圈。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000039
+    m_Localized: "兜风之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000040
+    m_Localized: "记载着如何打造 【兜风短匕】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000041
+    m_Localized: "掠枝"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000042
+    m_Localized: "刀尖轻轻点过树梢。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000043
+    m_Localized: "借风"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000044
+    m_Localized: "张开翼膜，把风兜进袖中。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000045
+    m_Localized: "翻叶"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000046
+    m_Localized: "从叶片的背面滑出去。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000047
+    m_Localized: "贴地俯冲"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000048
+    m_Localized: "最后一寸才拉起刀尖，留下一道细长的沟。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000049
+    m_Localized: "缉影刺"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000050
+    m_Localized: "炭笔一头削得很尖，另一头粘着一张没有落款的赏格。每用一次，纸上的人就清楚一点。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000051
+    m_Localized: "缉影之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000052
+    m_Localized: "记载着如何打造 【缉影刺】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000053
+    m_Localized: "起稿"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000054
+    m_Localized: "先在纸上勾出下颌的轮廓。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000055
+    m_Localized: "拓印"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000056
+    m_Localized: "把纸贴紧了，眉眼才不会走样。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000057
+    m_Localized: "验身"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000058
+    m_Localized: "用刀背挑起帽檐。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000059
+    m_Localized: "悬赏结清"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000060
+    m_Localized: "把画像与眼前的脸叠在一起，盖上火漆。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000061
+    m_Localized: "过河卒"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000062
+    m_Localized: "手柄是一枚磨得发亮的小卒。拔刀时，刀格上那顶小小的王冠会跟着升起。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000063
+    m_Localized: "升变之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000064
+    m_Localized: "记载着如何打造 【过河卒】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000065
+    m_Localized: "进一"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000066
+    m_Localized: "朝着对岸再挪一格。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000067
+    m_Localized: "斜吃"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000068
+    m_Localized: "贴着对方的侧面切入。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000069
+    m_Localized: "列阵"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000070
+    m_Localized: "前面那枚棋子停了下来。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000071
+    m_Localized: "加冕"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000072
+    m_Localized: "越过最后一格，直线与斜线都归你了。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000073
+    m_Localized: "倒悬月刃"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000074
+    m_Localized: "月砂全积在刀尖。越是迟迟不肯出手，刀柄便越是轻盈。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000075
+    m_Localized: "倒悬之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000076
+    m_Localized: "记载着如何打造 【倒悬月刃】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000077
+    m_Localized: "残月"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000078
+    m_Localized: "沿着月轮的缺口划过去。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000079
+    m_Localized: "坠星"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000080
+    m_Localized: "刀尖沉了下去，连影子也慢了一拍。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000081
+    m_Localized: "背月"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000082
+    m_Localized: "侧过身去，让刀背接住月光。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000083
+    m_Localized: "月落两回"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000084
+    m_Localized: "倒影比月亮晚落了整整一刀。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000085
+    m_Localized: "七号泄压斧"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000086
+    m_Localized: "铁匠坚持给斧背留一只阀门。试过一回之后，所有人都同意了。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000087
+    m_Localized: "泄压之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000088
+    m_Localized: "记载着如何打造 【七号泄压斧】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000089
+    m_Localized: "添煤"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000090
+    m_Localized: "一铲煤下去，斧刃先红了。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000091
+    m_Localized: "喷火口"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000092
+    m_Localized: "火舌从斧背的缝里向两侧窜去。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000093
+    m_Localized: "关闸"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000094
+    m_Localized: "拧死阀门，等锅炉自己安静下来。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000095
+    m_Localized: "超压排放"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000096
+    m_Localized: "松手。剩下的交给蒸汽。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000097
+    m_Localized: "掌中霹雳"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000098
+    m_Localized: "斧心的雷云只有掌心大。锻造它的那天，铁匠铺里下了整整一下午的雨。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000099
+    m_Localized: "霹雳之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000100
+    m_Localized: "记载着如何打造 【掌中霹雳】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000101
+    m_Localized: "闷雷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000102
+    m_Localized: "电光藏在第一声雷里。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000103
+    m_Localized: "过境阵雨"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000104
+    m_Localized: "雨线只扫过面前这几步。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000105
+    m_Localized: "引雷架势"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000106
+    m_Localized: "将斧背的铜针举过头顶。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000107
+    m_Localized: "落地雷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000108
+    m_Localized: "雨声顿了一瞬，紧接着整条街都亮了。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000109
+    m_Localized: "红角重斧"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000110
+    m_Localized: "柄上的绷带每打完三回合就要换一次。师傅说，拴好之前，先把手举起来。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000111
+    m_Localized: "红角之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000112
+    m_Localized: "记载着如何打造 【红角重斧】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000113
+    m_Localized: "试距"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000114
+    m_Localized: "一记短促的试探，量出半臂的距离。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000115
+    m_Localized: "抢分"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000116
+    m_Localized: "钟声落下前，先碰到对方。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000117
+    m_Localized: "抱架反击"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000118
+    m_Localized: "斧柄紧贴下颌，斧尾从肋下撞出。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000119
+    m_Localized: "读秒"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000120
+    m_Localized: "裁判伸出一根手指，第二拳已经到了。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000121
+    m_Localized: "喷嚏菇杖"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000122
+    m_Localized: "菌盖底下还藏着一张叠好的手帕。上面绣着很小的两个字，借过。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000123
+    m_Localized: "飞孢之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000124
+    m_Localized: "记载着如何打造 【喷嚏菇杖】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000125
+    m_Localized: "抖落"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000126
+    m_Localized: "杖头轻轻一颤，落下一层黄粉。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000127
+    m_Localized: "迎风撒播"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000128
+    m_Localized: "请站到上风口。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000129
+    m_Localized: "屏息"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000130
+    m_Localized: "用手帕捂紧口鼻。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000131
+    m_Localized: "忍不住了"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000132
+    m_Localized: "最后一只孢囊终于打了个响亮的喷嚏。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000133
+    m_Localized: "余搏琴杖"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000134
+    m_Localized: "拨弦之后请稍等片刻。听见第二声，才算把这一拍弹完。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000135
+    m_Localized: "余搏之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000136
+    m_Localized: "记载着如何打造 【余搏琴杖】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000137
+    m_Localized: "听诊"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000138
+    m_Localized: "把弦贴在腕上，听清下一拍。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000139
+    m_Localized: "切分音"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000140
+    m_Localized: "重音恰好落在两次心跳之间。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000141
+    m_Localized: "止血结"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000142
+    m_Localized: "琴弦也可以临时用来包扎。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000143
+    m_Localized: "再跳一次"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000144
+    m_Localized: "哪怕只多出一拍，也还有时间。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000145
+    m_Localized: "点睛笔"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000146
+    m_Localized: "笔尖还悬在半空，纸上的龙已经把眼睛闭上了。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000147
+    m_Localized: "点睛之卷"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000148
+    m_Localized: "记载着如何打造 【点睛笔】 的卷轴"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000149
+    m_Localized: "蘸墨"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000150
+    m_Localized: "先把笔锋润透。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000151
+    m_Localized: "泼墨"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000152
+    m_Localized: "甩开笔锋，半面墙都入了夜。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000153
+    m_Localized: "留白"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000154
+    m_Localized: "给下一笔留下落脚的地方。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000155
+    m_Localized: "一笔点睛"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000156
+    m_Localized: "瞳仁落定，满壁鳞甲一齐抖开。"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

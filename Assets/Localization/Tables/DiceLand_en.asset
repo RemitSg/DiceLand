@@ -16989,6 +16989,630 @@ MonoBehaviour:
     m_Localized: "The new queen\u2019s shadow cuts across the board and crosses the same square on the way back."
     m_Metadata:
       m_Items: []
+  - m_Id: 73000000000001
+    m_Localized: "Tideglass"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000002
+    m_Localized: "A lighthouse no bigger than a pinprick shines in the lens. Lower the point and the tide climbs the fuller."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000003
+    m_Localized: "Tideglass Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000004
+    m_Localized: "A scroll detailing how to forge Tideglass."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000005
+    m_Localized: "Sound the Tide"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000006
+    m_Localized: "The point dips below the waterline."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000007
+    m_Localized: "Backwash"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000008
+    m_Localized: "A second wave breaks before the first has drained away."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000009
+    m_Localized: "Keep the Light"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000010
+    m_Localized: "Two can shelter in the lee of the tower."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000011
+    m_Localized: "Spring Ebb"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000012
+    m_Localized: "A turn of the lens draws the sea to the horizon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000013
+    m_Localized: "Probationary Blade"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000014
+    m_Localized: "The halo fits the pommel perfectly. The handover note says to straighten it after the third night shift."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000015
+    m_Localized: "Probation Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000016
+    m_Localized: "A scroll detailing how to forge Probationary Blade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000017
+    m_Localized: "Ward Round"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000018
+    m_Localized: "Knock first, then part the curtain with the tip."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000019
+    m_Localized: "Stitch Up"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000020
+    m_Localized: "One down feather fits neatly over a cut."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000021
+    m_Localized: "Handover"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000022
+    m_Localized: "Pass the patient to the next steady pair of hands."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000023
+    m_Localized: "Dawn Prayer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000024
+    m_Localized: "Before dawn, call every name on the ward."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000025
+    m_Localized: "Endgame King"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000026
+    m_Localized: "The broken crown fits the guard precisely. The last square of the board hides inside the scabbard."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000027
+    m_Localized: "Endgame Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000028
+    m_Localized: "A scroll detailing how to forge Endgame King."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000029
+    m_Localized: "Castle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000030
+    m_Localized: "The king steps aside and a tower takes his place."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000031
+    m_Localized: "Cut Off"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000032
+    m_Localized: "The blade bars the entire back rank."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000033
+    m_Localized: "Rook Sacrifice"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000034
+    m_Localized: "Yield a file to secure an inescapable angle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000035
+    m_Localized: "Checkmate"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000036
+    m_Localized: "The crown taps the last square."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000037
+    m_Localized: "Glideknife"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000038
+    m_Localized: "A membrane stretches over the leaf-thin spine. Let go and it circles once above your head."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000039
+    m_Localized: "Gliding Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000040
+    m_Localized: "A scroll detailing how to forge Glideknife."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000041
+    m_Localized: "Skim the Boughs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000042
+    m_Localized: "The point skims the treetops."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000043
+    m_Localized: "Catch a Gust"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000044
+    m_Localized: "The membrane scoops the wind into your sleeve."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000045
+    m_Localized: "Leaf Roll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000046
+    m_Localized: "Slip under a turning leaf."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000047
+    m_Localized: "Low Dive"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000048
+    m_Localized: "Pull up at the last inch, carving a narrow furrow."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000049
+    m_Localized: "Writ of Pursuit"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000050
+    m_Localized: "One end is sharpened to a point. An unsigned bounty curls around the other. The face comes into focus with each stroke."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000051
+    m_Localized: "Pursuit Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000052
+    m_Localized: "A scroll detailing how to forge Writ of Pursuit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000053
+    m_Localized: "Sketch"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000054
+    m_Localized: "Trace the line of the jaw."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000055
+    m_Localized: "Take a Rubbing"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000056
+    m_Localized: "Press the sheet flat to keep the features true."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000057
+    m_Localized: "Check Papers"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000058
+    m_Localized: "Lift the brim with the back of the blade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000059
+    m_Localized: "Collect the Bounty"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000060
+    m_Localized: "Line up the face with the portrait and press the wax seal."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000061
+    m_Localized: "Passed Pawn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000062
+    m_Localized: "A polished pawn forms the grip. Draw the blade and a tiny crown rises into place."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000063
+    m_Localized: "Promotion Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000064
+    m_Localized: "A scroll detailing how to forge Passed Pawn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000065
+    m_Localized: "Advance"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000066
+    m_Localized: "One square closer to the far side."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000067
+    m_Localized: "Capture"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000068
+    m_Localized: "Cut in from the flank."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000069
+    m_Localized: "Hold the File"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000070
+    m_Localized: "The piece in front comes to a halt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000071
+    m_Localized: "Coronation"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000072
+    m_Localized: "Step onto the last rank. Every file and diagonal is yours."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000073
+    m_Localized: "Inverted Crescent"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000074
+    m_Localized: "Moon sand gathers at the tip. The longer you wait, the lighter the grip becomes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000075
+    m_Localized: "Inversion Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000076
+    m_Localized: "A scroll detailing how to forge Inverted Crescent."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000077
+    m_Localized: "Waning Cut"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000078
+    m_Localized: "Trace the missing edge of the moon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000079
+    m_Localized: "Falling Star"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000080
+    m_Localized: "The point sinks. Even the shadow falls a beat behind."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000081
+    m_Localized: "Dark Side"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000082
+    m_Localized: "Turn the spine to the moonlight."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000083
+    m_Localized: "Double Moonset"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000084
+    m_Localized: "The reflection sets a full stroke after the moon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000085
+    m_Localized: "Relief Valve No. 7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000086
+    m_Localized: "The smith insisted on fitting a relief valve. After the first swing, no one argued."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000087
+    m_Localized: "Pressure Relief Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000088
+    m_Localized: "A scroll detailing how to forge Relief Valve No. 7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000089
+    m_Localized: "Stoke"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000090
+    m_Localized: "A shovelful of coal reddens the edge."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000091
+    m_Localized: "Firebox"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000092
+    m_Localized: "Fire spills sideways through the vents."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000093
+    m_Localized: "Shut the Valve"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000094
+    m_Localized: "Close the valve and wait for the boiler to quiet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000095
+    m_Localized: "Blowdown"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000096
+    m_Localized: "Let go. The steam will do the rest."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000097
+    m_Localized: "Palm Thunder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000098
+    m_Localized: "A palm-sized cloud turns inside the axe. It rained all afternoon inside the smithy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000099
+    m_Localized: "Thunderclap Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000100
+    m_Localized: "A scroll detailing how to forge Palm Thunder."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000101
+    m_Localized: "Distant Thunder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000102
+    m_Localized: "A flash hides inside the first rumble."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000103
+    m_Localized: "Passing Shower"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000104
+    m_Localized: "Rain sweeps the ground a few paces ahead."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000105
+    m_Localized: "Lightning Rod"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000106
+    m_Localized: "Lift the copper spur above your head."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000107
+    m_Localized: "Ground Strike"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000108
+    m_Localized: "The rain falls silent. Then the street lights up."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000109
+    m_Localized: "Red Corner"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000110
+    m_Localized: "Change the wrapping every three rounds. Until the knot holds, keep your hands up."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000111
+    m_Localized: "Red Corner Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000112
+    m_Localized: "A scroll detailing how to forge Red Corner."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000113
+    m_Localized: "Range Finder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000114
+    m_Localized: "A short jab measures half an arm’s length."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000115
+    m_Localized: "Score a Point"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000116
+    m_Localized: "Touch the opponent before the bell."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000117
+    m_Localized: "Guard and Counter"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000118
+    m_Localized: "Guard the chin with the haft and drive the butt forward."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000119
+    m_Localized: "Count of Ten"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000120
+    m_Localized: "The second blow lands before the count reaches two."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000121
+    m_Localized: "Snifflecap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000122
+    m_Localized: "A folded handkerchief is tucked beneath the cap, embroidered with a tiny “Excuse me.”"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000123
+    m_Localized: "Spore Drift Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000124
+    m_Localized: "A scroll detailing how to forge Snifflecap."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000125
+    m_Localized: "Dust Off"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000126
+    m_Localized: "One small shake releases a veil of yellow dust."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000127
+    m_Localized: "Sow to the Wind"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000128
+    m_Localized: "Stand upwind, please."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000129
+    m_Localized: "Hold Your Breath"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000130
+    m_Localized: "Press the handkerchief over your nose."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000131
+    m_Localized: "Achoo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000132
+    m_Localized: "The last spore sac lets out a tremendous sneeze."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000133
+    m_Localized: "Afterbeat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000134
+    m_Localized: "Wait after plucking the string. The beat is complete only when you hear it a second time."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000135
+    m_Localized: "Afterbeat Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000136
+    m_Localized: "A scroll detailing how to forge Afterbeat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000137
+    m_Localized: "Listen In"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000138
+    m_Localized: "Press the string to a wrist and listen for the next beat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000139
+    m_Localized: "Syncopation"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000140
+    m_Localized: "The accent lands between heartbeats."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000141
+    m_Localized: "Tourniquet"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000142
+    m_Localized: "A string doubles as a bandage in a pinch."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000143
+    m_Localized: "One More Beat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000144
+    m_Localized: "One more beat buys enough time."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000145
+    m_Localized: "Dragon Ink"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000146
+    m_Localized: "The brush still hangs in the air. The dragon on the paper has already closed its eye."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000147
+    m_Localized: "Finishing Touch Scroll"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000148
+    m_Localized: "A scroll detailing how to forge Dragon Ink."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000149
+    m_Localized: "Dip in Ink"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000150
+    m_Localized: "Wet the brush to its core."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000151
+    m_Localized: "Splash Ink"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000152
+    m_Localized: "A flick of the brush brings night to half the wall."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000153
+    m_Localized: "Negative Space"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000154
+    m_Localized: "Leave room for the next stroke."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000155
+    m_Localized: "Open the Eye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000156
+    m_Localized: "The pupil takes shape. Every scale on the wall stirs."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

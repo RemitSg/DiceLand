@@ -169,7 +169,8 @@ public static partial class RelicSystem
                 effect.blueprintTable,
                 effect.blueprintRarityWeightTable,
                 rng,
-                excludedBlueprints);
+                excludedBlueprints,
+                context.runState);
             if (selected == null)
                 break;
 

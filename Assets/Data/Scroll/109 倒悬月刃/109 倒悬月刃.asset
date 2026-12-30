@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19ce612b365eeb7448eee7f17b18ada8, type: 3}
+  m_Name: "109 倒悬月刃"
+  m_EditorClassIdentifier:
+  blueprintID: 109
+  blueprintName: "倒悬之卷"
+  description: "记载着如何打造 【倒悬月刃】 的卷轴"
+  rarity: 3
+  requiresInnerRing: 1
+  icon: {fileID: 913372430027085243, guid: f49c0c2d20225aa780126b2cd2bd8d81, type: 3}
+  targetWeapon: {fileID: 11400000, guid: 398d451132255a1f9262f4d2b50bc6ae, type: 2}
+  materialRequirements:
+  - lootItem: {fileID: 11400000, guid: aaa0120d5517f26a4751cfeb8fd20b45, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: f7d97cfbea961c84ebb552d194bd09f1, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 03848b90cd0c1c348b9a521cbc9087cf, type: 2}
+    amount: 1

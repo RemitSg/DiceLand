@@ -7,14 +7,15 @@ public static class BlueprintRewardRollService
         BlueprintTable_SO blueprintTable,
         LootRarityWeightTable_SO rarityWeightTable,
         System.Random rng,
-        ICollection<CraftingBlueprint_SO> excludedBlueprints = null)
+        ICollection<CraftingBlueprint_SO> excludedBlueprints = null,
+        RunState state = null)
     {
         if (blueprintTable == null)
             return null;
         if (rng == null)
             rng = new System.Random();
 
-        IReadOnlyList<CraftingBlueprint_SO> blueprints = blueprintTable.GetValidBlueprints();
+        IReadOnlyList<CraftingBlueprint_SO> blueprints = blueprintTable.GetValidBlueprints(state);
         if (blueprints == null || blueprints.Count == 0)
             return null;
 

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19ce612b365eeb7448eee7f17b18ada8, type: 3}
+  m_Name: "011 终局王剑"
+  m_EditorClassIdentifier:
+  blueprintID: 11
+  blueprintName: "终局之卷"
+  description: "记载着如何打造 【终局王剑】 的卷轴"
+  rarity: 3
+  requiresInnerRing: 1
+  icon: {fileID: 729354542129931569, guid: c88cc399835c5b3a98fc454a44e746bd, type: 3}
+  targetWeapon: {fileID: 11400000, guid: 80b008d920ac50e09b112b90283eb45d, type: 2}
+  materialRequirements:
+  - lootItem: {fileID: 11400000, guid: d53067d7a53f0f594cae3d82be770ac5, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 6e1752dc4702a1c44905a3559cb5f924, type: 2}
+    amount: 1
+  - lootItem: {fileID: 11400000, guid: 264958ff28a8e5242b8197ce9765edbe, type: 2}
+    amount: 1

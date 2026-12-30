@@ -24,11 +24,11 @@ public static class MapEventInventoryReforgeService
             return Enumerable.Empty<ScriptableObject>();
 
         var effect = MapEventEffectSequenceBuilder.BuildPrimaryEffect(option);
-        return OwnedItems(state, option.builtInEffectType).Where(item => Replacements(effect, item).Any());
+        return OwnedItems(state, option.builtInEffectType).Where(item => Replacements(effect, item, state).Any());
     }
 
-    public static bool HasReplacement(MapEventOptionData option, ScriptableObject item)
-        => RequiresItem(option) && Replacements(MapEventEffectSequenceBuilder.BuildPrimaryEffect(option), item).Any();
+    public static bool HasReplacement(MapEventOptionData option, ScriptableObject item, RunState state = null)
+        => RequiresItem(option) && Replacements(MapEventEffectSequenceBuilder.BuildPrimaryEffect(option), item, state).Any();
 
     public static string ItemName(ScriptableObject item)
     {
@@ -49,7 +49,7 @@ public static class MapEventInventoryReforgeService
             return false;
         }
 
-        ScriptableObject[] candidates = Replacements(effect, material).Distinct().ToArray();
+        ScriptableObject[] candidates = Replacements(effect, material, state).Distinct().ToArray();
         if (candidates.Length == 0)
         {
             message = GameText.Get("ui.event.reforge.no_replacement", "没有其他同品质的物品可供重铸。");
@@ -99,14 +99,14 @@ public static class MapEventInventoryReforgeService
         }
     }
 
-    private static IEnumerable<ScriptableObject> Replacements(MapEventBuiltInEffectData effect, ScriptableObject item)
+    private static IEnumerable<ScriptableObject> Replacements(MapEventBuiltInEffectData effect, ScriptableObject item, RunState state)
     {
         switch (effect.effectType)
         {
             case MapEventOptionBuiltInEffectType.ReforgeSelectedRelicSameRarity when item is Relic_SO relic:
                 return SameRarity(effect.relicTable?.Relics, relic, value => value.rarity);
             case MapEventOptionBuiltInEffectType.ReforgeSelectedBlueprintSameRarity when item is CraftingBlueprint_SO blueprint:
-                return SameRarity(effect.blueprintTable?.Blueprints, blueprint, value => value.rarity);
+                return SameRarity(effect.blueprintTable?.GetValidBlueprints(state), blueprint, value => value.rarity);
             case MapEventOptionBuiltInEffectType.ReforgeSelectedLootSameRarity when item is LootItem_SO loot:
                 return SameRarity(effect.lootReforgeTable?.LootItems, loot, value => value.rarity);
             default:

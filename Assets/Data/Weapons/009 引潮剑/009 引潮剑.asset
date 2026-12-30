@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "009 引潮剑"
+  m_EditorClassIdentifier:
+  id: 9
+  weaponName: "引潮剑"
+  description: "透镜里映着一座比针尖还小的灯塔。剑尖垂下去，潮水便顺着血槽往上爬。"
+  rarity: 2
+  weaponType: 0
+  icon: {fileID: 409962678215996826, guid: c88cc399835c5b3a98fc454a44e746bd, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: 26ddbc0490d451399c7fa5ce41c83bb1, type: 3}
+  speedButtonCount: 1
+  minPower: 3
+  maxPower: 5
+  skillPool:
+  - {fileID: 11400000, guid: 2ef98d169bfe5e0c85273d207e7c1a7e, type: 2}
+  - {fileID: 11400000, guid: 0d4707957f7f5b4797bc1b88494539ac, type: 2}
+  - {fileID: 11400000, guid: 7286d87a8a7d5d55808eaf74ffb8ab24, type: 2}
+  - {fileID: 11400000, guid: c65729623840599d95d9be4b15a166ee, type: 2}
+  maxFusionCount: 1

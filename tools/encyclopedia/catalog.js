@@ -45,15 +45,17 @@ const dropSources = new Map(data.loot.map(({detail: {id}}) => [id, battleSources
 const indexes = new Map([
   ...data.weapons.map(item => [item, [
     types[item.detail.weaponType], item.saveId, ...skills(item).flatMap(skill => [skill.name, skill.description]),
-    ...(recipes.get(item.detail.id) || []).map(recipe => recipe.detail.name)
+    ...(recipes.get(item.detail.id) || []).flatMap(recipe =>
+      [recipe.detail.name, recipe.requiresInnerRing ? '内层' : '', ...recipe.detail.materials.map(part => part.name)])
   ]]),
   ...data.blueprints.map(item => [item, [
-    item.weaponName, types[itemType(item)], ...item.detail.materials.map(material => material.name),
+    item.weaponName, types[itemType(item)], item.requiresInnerRing ? '内层' : '',
+    ...item.detail.materials.map(material => material.name),
     ...sources(item).map(key => pools[key])
   ]]),
   ...data.loot.map(item => [item, [
-    item.detail.attribute, item.saveId,
-    ...(materialUse.get(item.detail.id) || []).map(use => use.item.detail.name),
+    item.detail.attribute, item.saveId, item.excludeFromMerchants ? '内层' : '',
+    ...(materialUse.get(item.detail.id) || []).flatMap(use => [use.item.detail.name, use.item.weaponName]),
     ...dropSources.get(item.detail.id).flatMap(({name, enemyIds}) => [name, ...enemyIds.map(id => byEnemy.get(id).name)])
   ]])
 ].map(([item, extra]) => [item, normalize([
@@ -71,6 +73,7 @@ let filtered = [];
 function writeAddress() {
   const address = new URL(location.href);
   const params = new URLSearchParams({tab: active});
+  if (states[active]?.query) params.set('q', states[active].query);
   if (selected) params.set('item', selected);
   if (embeddedViews[active]) params.set('view', embeddedViews[active]);
   address.hash = params.toString();
@@ -208,6 +211,7 @@ function render() {
   $('status').textContent = `显示 ${filtered.length} / ${data[active].length}`;
   $('results').classList.toggle('list', state.view === 'list');
   $('results').innerHTML = filtered.length ? filtered.map(item => card(item, active)).join('') : '<p class="empty">没有匹配的条目。</p>';
+  writeAddress();
 }
 
 function icon(item, tab) {
@@ -341,6 +345,7 @@ function placements(item, weapon) {
   }).join('');
   if (weapon && !prices) return '';
   return section(weapon ? '普通商店配置' : '投放池', `${tags ? `<div class="sources">${tags}</div>` : '<p>未出现在这三个投放池中。</p>'}
+    ${item.requiresInnerRing ? '<p>仅在有内层的地图上随机出现。已持有的卷轴仍可锻造。</p>' : ''}
     ${prices ? `<ul class="prices">${prices}</ul>` : ''}`);
 }
 
@@ -450,4 +455,5 @@ const address = new URLSearchParams(location.hash.slice(1));
 const requestedTab = address.get('tab');
 const initial = Object.hasOwn(labels, requestedTab) ? requestedTab : 'weapons';
 if (!states[initial]) embeddedViews[initial] = address.get('view') || '';
+else states[initial].query = address.get('q') || '';
 activate(initial, address.get('item'));

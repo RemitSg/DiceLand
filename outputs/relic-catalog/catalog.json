@@ -36897,7 +36897,7 @@
       "category": "掉落与遗物获取",
       "role": "一次性综合奖励",
       "tags": "金币、随机遗物、随机卷轴、获得时",
-      "note": "获得时每件提供 200 金币，并尝试抽取 3 件遗物与 3 张卷轴。遗物使用 OuterEliteRelicLoot，卷轴使用 MainBlueprintTable 与 BlueprintLootRarityWeightTable；排除已拥有及本批已抽取的条目，池耗尽会提前停止，不能保证不足时仍获得满额。",
+      "note": "每件给予 200 金币，并尝试抽取 3 件遗物和 3 张卷轴。遗物从 OuterEliteRelicLoot 抽取，卷轴从 MainBlueprintTable 按 BlueprintLootRarityWeightTable 抽取。仅有内层的地图可抽到内层卷轴。排除已拥有及本批已抽取的条目，候选耗尽时提前结束。",
       "mechanics": {
         "target": "本局金币、遗物与卷轴库存",
         "condition": "实际获得该遗物时",
@@ -37264,7 +37264,7 @@
       ],
       "isNew": true,
       "configVerifiedAt": "2026-11-16",
-      "codeReviewedAt": "2026-10-29",
+      "codeReviewedAt": "2026-12-30",
       "iconTextureSize": [
         612,
         612

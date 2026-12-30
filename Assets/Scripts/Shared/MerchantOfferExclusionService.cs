@@ -62,6 +62,15 @@ public static class MerchantOfferExclusionService
     {
         HashSet<CraftingBlueprint_SO> unavailable = BuildOwnedBlueprintSet(runState);
         AppendBlueprintsForOwnedWeapons(runState, blueprintEntries, unavailable);
+        if (blueprintEntries != null)
+        {
+            foreach (var entry in blueprintEntries)
+            {
+                CraftingBlueprint_SO blueprint = entry?.blueprintData;
+                if (blueprint != null && !blueprint.CanRollFor(runState))
+                    unavailable.Add(blueprint);
+            }
+        }
         return unavailable;
     }
 

@@ -34,7 +34,7 @@ public class BlueprintTable_SO : ScriptableObject
         }
     }
 
-    public IReadOnlyList<CraftingBlueprint_SO> GetValidBlueprints()
+    public IReadOnlyList<CraftingBlueprint_SO> GetValidBlueprints(RunState state = null)
     {
         if (blueprints == null || blueprints.Count == 0)
             return Array.Empty<CraftingBlueprint_SO>();
@@ -43,7 +43,7 @@ public class BlueprintTable_SO : ScriptableObject
         for (int i = 0; i < blueprints.Count; i++)
         {
             CraftingBlueprint_SO blueprint = blueprints[i];
-            if (blueprint != null)
+            if (blueprint != null && blueprint.CanRollFor(state))
                 valid.Add(blueprint);
         }
 

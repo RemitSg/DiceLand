@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "306 喷嚏菇杖"
+  m_EditorClassIdentifier:
+  id: 306
+  weaponName: "喷嚏菇杖"
+  description: "菌盖底下还藏着一张叠好的手帕。上面绣着很小的两个字，借过。"
+  rarity: 2
+  weaponType: 3
+  icon: {fileID: 741220657189000451, guid: d91b16fa8dab513da4f3bcc0f6e3b14a, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: 264cf9bc99d35e00806d366225fef4ef, type: 3}
+  speedButtonCount: 1
+  minPower: 2
+  maxPower: 4
+  skillPool:
+  - {fileID: 11400000, guid: 0da8126e35dc561887b985616e17dce7, type: 2}
+  - {fileID: 11400000, guid: 240dfcfabe4f52ada134da53c2907608, type: 2}
+  - {fileID: 11400000, guid: b4261d0e98235644bef2047279abcf0e, type: 2}
+  - {fileID: 11400000, guid: 31eef296509a5b83a8edf9a7370a2f3b, type: 2}
+  maxFusionCount: 1

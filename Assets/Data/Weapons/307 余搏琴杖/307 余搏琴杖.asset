@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057dbb9ab39f5f74bafd7272cac75c4d, type: 3}
+  m_Name: "307 余搏琴杖"
+  m_EditorClassIdentifier:
+  id: 307
+  weaponName: "余搏琴杖"
+  description: "拨弦之后请稍等片刻。听见第二声，才算把这一拍弹完。"
+  rarity: 2
+  weaponType: 3
+  icon: {fileID: 587471536050288070, guid: d91b16fa8dab513da4f3bcc0f6e3b14a, type: 3}
+  weaponPrefab: {fileID: 1206528698638371822, guid: d64e446744aa5d029167b13f5c2377c0, type: 3}
+  speedButtonCount: 1
+  minPower: 3
+  maxPower: 4
+  skillPool:
+  - {fileID: 11400000, guid: e4310580706356dd96dc1212e04357ca, type: 2}
+  - {fileID: 11400000, guid: 9ea9ffda96155f4f91ccebc289de84c5, type: 2}
+  - {fileID: 11400000, guid: 25714b1cbf8c56a89f2c3f9936dcd9b5, type: 2}
+  - {fileID: 11400000, guid: e65d401f8e1350099716afe5f54229df, type: 2}
+  maxFusionCount: 1

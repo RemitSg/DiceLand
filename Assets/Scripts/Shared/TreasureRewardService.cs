@@ -40,12 +40,12 @@ public static class TreasureRewardService
     private const int RelicBagRaritySeedSalt = unchecked((int)0x7E1CBA6);
     private const int RelicContentSeedSalt = unchecked((int)0x5A17C0DE);
 
-    public static IReadOnlyList<TreasureRewardChoice> BuildChoices(TreasureRewardTable_SO rewardTable, int seed)
+    public static IReadOnlyList<TreasureRewardChoice> BuildChoices(TreasureRewardTable_SO rewardTable, int seed, RunState state = null)
     {
         List<TreasureRewardChoice> choices = new List<TreasureRewardChoice>(3);
 
         choices.Add(BuildWealthChoice(rewardTable, seed));
-        choices.Add(BuildKnowledgeChoice(rewardTable, seed));
+        choices.Add(BuildKnowledgeChoice(rewardTable, seed, state));
         choices.Add(BuildPowerChoice(rewardTable, seed));
 
         return choices;
@@ -60,7 +60,7 @@ public static class TreasureRewardService
             return Array.Empty<TreasureRewardChoice>();
         table = AbilityRunBonusRuntimeService.ResolveTreasureRewardTable(state, table);
         bool special = IsSpecialDungeonTreasure(tile);
-        IReadOnlyList<TreasureRewardChoice> choices = special ? SpecialDungeonTreasureService.BuildChoices(tile) : BuildChoices(table, tile.encounterSeed);
+        IReadOnlyList<TreasureRewardChoice> choices = special ? SpecialDungeonTreasureService.BuildChoices(tile) : BuildChoices(table, tile.encounterSeed, state);
         foreach (TreasureRewardChoice choice in choices)
         {
             if (!choice.isAvailable || choice.rewardType != TreasureRewardType.Power || choice.relic != null) continue;
@@ -188,9 +188,9 @@ public static class TreasureRewardService
         };
     }
 
-    private static TreasureRewardChoice BuildKnowledgeChoice(TreasureRewardTable_SO rewardTable, int seed)
+    private static TreasureRewardChoice BuildKnowledgeChoice(TreasureRewardTable_SO rewardTable, int seed, RunState state)
     {
-        CraftingBlueprint_SO blueprint = DrawBlueprint(rewardTable, seed);
+        CraftingBlueprint_SO blueprint = DrawBlueprint(rewardTable, seed, state);
         bool available = blueprint != null;
         return new TreasureRewardChoice
         {
@@ -222,12 +222,12 @@ public static class TreasureRewardService
         };
     }
 
-    private static CraftingBlueprint_SO DrawBlueprint(TreasureRewardTable_SO rewardTable, int seed)
+    private static CraftingBlueprint_SO DrawBlueprint(TreasureRewardTable_SO rewardTable, int seed, RunState state)
     {
         if (rewardTable == null || rewardTable.BlueprintTable == null)
             return null;
 
-        IReadOnlyList<CraftingBlueprint_SO> blueprints = rewardTable.BlueprintTable.GetValidBlueprints();
+        IReadOnlyList<CraftingBlueprint_SO> blueprints = rewardTable.BlueprintTable.GetValidBlueprints(state);
         if (blueprints == null || blueprints.Count == 0)
             return null;
 

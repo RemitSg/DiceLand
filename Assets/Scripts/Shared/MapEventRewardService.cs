@@ -57,7 +57,7 @@ public static class MapEventRewardService
 
     public static bool TryExecuteBlueprintReward(RunState runState, MapEventBuiltInEffectData effectData, out string message)
     {
-        if (!TryBuildAvailableBlueprintRewards(effectData, out List<CraftingBlueprint_SO> availableRewards, out message))
+        if (!TryBuildAvailableBlueprintRewards(effectData, runState, out List<CraftingBlueprint_SO> availableRewards, out message))
             return false;
 
         int pickCount = RollPickCount(effectData.blueprintPickCountMin, effectData.blueprintPickCountMax, availableRewards.Count);
@@ -79,7 +79,7 @@ public static class MapEventRewardService
         return true;
     }
 
-    public static bool TryQueueEncounterVictoryReward(BattleEncounterData encounterData, MapEventBuiltInEffectData effectData, out string message)
+    public static bool TryQueueEncounterVictoryReward(BattleEncounterData encounterData, MapEventBuiltInEffectData effectData, out string message, RunState runState = null)
     {
         if (encounterData == null)
         {
@@ -95,7 +95,7 @@ public static class MapEventRewardService
             case MapEventOptionBuiltInEffectType.GainRelics:
                 return TryQueueEncounterVictoryRelicRewards(encounterData, effectData, out message);
             case MapEventOptionBuiltInEffectType.GainBlueprints:
-                return TryQueueEncounterVictoryBlueprintRewards(encounterData, effectData, out message);
+                return TryQueueEncounterVictoryBlueprintRewards(encounterData, effectData, runState, out message);
             case MapEventOptionBuiltInEffectType.GainWeapons:
                 return TryQueueEncounterVictoryWeaponRewards(encounterData, effectData, out message);
             default:
@@ -231,9 +231,9 @@ public static class MapEventRewardService
         return false;
     }
 
-    private static bool TryQueueEncounterVictoryBlueprintRewards(BattleEncounterData encounterData, MapEventBuiltInEffectData effectData, out string message)
+    private static bool TryQueueEncounterVictoryBlueprintRewards(BattleEncounterData encounterData, MapEventBuiltInEffectData effectData, RunState runState, out string message)
     {
-        if (!TryBuildAvailableBlueprintRewards(effectData, out List<CraftingBlueprint_SO> availableRewards, out message))
+        if (!TryBuildAvailableBlueprintRewards(effectData, runState, out List<CraftingBlueprint_SO> availableRewards, out message))
             return false;
 
         int pickCount = RollPickCount(effectData.blueprintPickCountMin, effectData.blueprintPickCountMax, availableRewards.Count);
@@ -525,7 +525,7 @@ public static class MapEventRewardService
     }
 
     private static bool TryBuildAvailableBlueprintRewards(
-        MapEventBuiltInEffectData effectData,
+        MapEventBuiltInEffectData effectData, RunState runState,
         out List<CraftingBlueprint_SO> availableRewards,
         out string message)
     {
@@ -536,7 +536,7 @@ public static class MapEventRewardService
             return false;
         }
 
-        IReadOnlyList<CraftingBlueprint_SO> blueprints = effectData.blueprintTable.GetValidBlueprints();
+        IReadOnlyList<CraftingBlueprint_SO> blueprints = effectData.blueprintTable.GetValidBlueprints(runState);
         for (int i = 0; i < blueprints.Count; i++)
         {
             CraftingBlueprint_SO blueprint = blueprints[i];

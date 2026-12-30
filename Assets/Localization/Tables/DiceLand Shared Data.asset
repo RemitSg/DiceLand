@@ -15207,6 +15207,630 @@ MonoBehaviour:
     m_Key: skill.inner.diagonal.description
     m_Metadata:
       m_Items: []
+  - m_Id: 73000000000001
+    m_Key: weapon.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000002
+    m_Key: weapon.9.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000003
+    m_Key: blueprint.9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000004
+    m_Key: blueprint.9.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000005
+    m_Key: skill.inner_forge.w9_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000006
+    m_Key: skill.inner_forge.w9_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000007
+    m_Key: skill.inner_forge.w9_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000008
+    m_Key: skill.inner_forge.w9_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000009
+    m_Key: skill.inner_forge.w9_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000010
+    m_Key: skill.inner_forge.w9_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000011
+    m_Key: skill.inner_forge.w9_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000012
+    m_Key: skill.inner_forge.w9_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000013
+    m_Key: weapon.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000014
+    m_Key: weapon.10.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000015
+    m_Key: blueprint.10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000016
+    m_Key: blueprint.10.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000017
+    m_Key: skill.inner_forge.w10_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000018
+    m_Key: skill.inner_forge.w10_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000019
+    m_Key: skill.inner_forge.w10_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000020
+    m_Key: skill.inner_forge.w10_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000021
+    m_Key: skill.inner_forge.w10_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000022
+    m_Key: skill.inner_forge.w10_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000023
+    m_Key: skill.inner_forge.w10_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000024
+    m_Key: skill.inner_forge.w10_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000025
+    m_Key: weapon.11.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000026
+    m_Key: weapon.11.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000027
+    m_Key: blueprint.11.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000028
+    m_Key: blueprint.11.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000029
+    m_Key: skill.inner_forge.w11_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000030
+    m_Key: skill.inner_forge.w11_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000031
+    m_Key: skill.inner_forge.w11_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000032
+    m_Key: skill.inner_forge.w11_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000033
+    m_Key: skill.inner_forge.w11_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000034
+    m_Key: skill.inner_forge.w11_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000035
+    m_Key: skill.inner_forge.w11_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000036
+    m_Key: skill.inner_forge.w11_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000037
+    m_Key: weapon.106.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000038
+    m_Key: weapon.106.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000039
+    m_Key: blueprint.106.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000040
+    m_Key: blueprint.106.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000041
+    m_Key: skill.inner_forge.w106_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000042
+    m_Key: skill.inner_forge.w106_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000043
+    m_Key: skill.inner_forge.w106_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000044
+    m_Key: skill.inner_forge.w106_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000045
+    m_Key: skill.inner_forge.w106_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000046
+    m_Key: skill.inner_forge.w106_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000047
+    m_Key: skill.inner_forge.w106_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000048
+    m_Key: skill.inner_forge.w106_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000049
+    m_Key: weapon.107.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000050
+    m_Key: weapon.107.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000051
+    m_Key: blueprint.107.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000052
+    m_Key: blueprint.107.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000053
+    m_Key: skill.inner_forge.w107_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000054
+    m_Key: skill.inner_forge.w107_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000055
+    m_Key: skill.inner_forge.w107_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000056
+    m_Key: skill.inner_forge.w107_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000057
+    m_Key: skill.inner_forge.w107_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000058
+    m_Key: skill.inner_forge.w107_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000059
+    m_Key: skill.inner_forge.w107_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000060
+    m_Key: skill.inner_forge.w107_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000061
+    m_Key: weapon.108.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000062
+    m_Key: weapon.108.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000063
+    m_Key: blueprint.108.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000064
+    m_Key: blueprint.108.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000065
+    m_Key: skill.inner_forge.w108_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000066
+    m_Key: skill.inner_forge.w108_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000067
+    m_Key: skill.inner_forge.w108_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000068
+    m_Key: skill.inner_forge.w108_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000069
+    m_Key: skill.inner_forge.w108_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000070
+    m_Key: skill.inner_forge.w108_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000071
+    m_Key: skill.inner_forge.w108_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000072
+    m_Key: skill.inner_forge.w108_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000073
+    m_Key: weapon.109.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000074
+    m_Key: weapon.109.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000075
+    m_Key: blueprint.109.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000076
+    m_Key: blueprint.109.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000077
+    m_Key: skill.inner_forge.w109_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000078
+    m_Key: skill.inner_forge.w109_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000079
+    m_Key: skill.inner_forge.w109_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000080
+    m_Key: skill.inner_forge.w109_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000081
+    m_Key: skill.inner_forge.w109_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000082
+    m_Key: skill.inner_forge.w109_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000083
+    m_Key: skill.inner_forge.w109_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000084
+    m_Key: skill.inner_forge.w109_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000085
+    m_Key: weapon.205.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000086
+    m_Key: weapon.205.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000087
+    m_Key: blueprint.205.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000088
+    m_Key: blueprint.205.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000089
+    m_Key: skill.inner_forge.w205_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000090
+    m_Key: skill.inner_forge.w205_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000091
+    m_Key: skill.inner_forge.w205_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000092
+    m_Key: skill.inner_forge.w205_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000093
+    m_Key: skill.inner_forge.w205_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000094
+    m_Key: skill.inner_forge.w205_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000095
+    m_Key: skill.inner_forge.w205_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000096
+    m_Key: skill.inner_forge.w205_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000097
+    m_Key: weapon.206.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000098
+    m_Key: weapon.206.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000099
+    m_Key: blueprint.206.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000100
+    m_Key: blueprint.206.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000101
+    m_Key: skill.inner_forge.w206_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000102
+    m_Key: skill.inner_forge.w206_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000103
+    m_Key: skill.inner_forge.w206_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000104
+    m_Key: skill.inner_forge.w206_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000105
+    m_Key: skill.inner_forge.w206_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000106
+    m_Key: skill.inner_forge.w206_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000107
+    m_Key: skill.inner_forge.w206_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000108
+    m_Key: skill.inner_forge.w206_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000109
+    m_Key: weapon.207.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000110
+    m_Key: weapon.207.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000111
+    m_Key: blueprint.207.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000112
+    m_Key: blueprint.207.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000113
+    m_Key: skill.inner_forge.w207_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000114
+    m_Key: skill.inner_forge.w207_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000115
+    m_Key: skill.inner_forge.w207_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000116
+    m_Key: skill.inner_forge.w207_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000117
+    m_Key: skill.inner_forge.w207_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000118
+    m_Key: skill.inner_forge.w207_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000119
+    m_Key: skill.inner_forge.w207_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000120
+    m_Key: skill.inner_forge.w207_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000121
+    m_Key: weapon.306.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000122
+    m_Key: weapon.306.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000123
+    m_Key: blueprint.306.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000124
+    m_Key: blueprint.306.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000125
+    m_Key: skill.inner_forge.w306_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000126
+    m_Key: skill.inner_forge.w306_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000127
+    m_Key: skill.inner_forge.w306_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000128
+    m_Key: skill.inner_forge.w306_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000129
+    m_Key: skill.inner_forge.w306_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000130
+    m_Key: skill.inner_forge.w306_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000131
+    m_Key: skill.inner_forge.w306_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000132
+    m_Key: skill.inner_forge.w306_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000133
+    m_Key: weapon.307.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000134
+    m_Key: weapon.307.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000135
+    m_Key: blueprint.307.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000136
+    m_Key: blueprint.307.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000137
+    m_Key: skill.inner_forge.w307_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000138
+    m_Key: skill.inner_forge.w307_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000139
+    m_Key: skill.inner_forge.w307_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000140
+    m_Key: skill.inner_forge.w307_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000141
+    m_Key: skill.inner_forge.w307_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000142
+    m_Key: skill.inner_forge.w307_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000143
+    m_Key: skill.inner_forge.w307_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000144
+    m_Key: skill.inner_forge.w307_3.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000145
+    m_Key: weapon.308.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000146
+    m_Key: weapon.308.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000147
+    m_Key: blueprint.308.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000148
+    m_Key: blueprint.308.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000149
+    m_Key: skill.inner_forge.w308_0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000150
+    m_Key: skill.inner_forge.w308_0.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000151
+    m_Key: skill.inner_forge.w308_1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000152
+    m_Key: skill.inner_forge.w308_1.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000153
+    m_Key: skill.inner_forge.w308_2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000154
+    m_Key: skill.inner_forge.w308_2.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000155
+    m_Key: skill.inner_forge.w308_3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73000000000156
+    m_Key: skill.inner_forge.w308_3.description
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

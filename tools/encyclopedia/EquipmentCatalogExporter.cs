@@ -54,6 +54,7 @@ public static class EquipmentCatalogExporter
                     weaponName = asset.targetWeapon != null ? asset.targetWeapon.weaponName : "",
                     mainPool = mainPool.Contains(asset),
                     treasurePool = treasurePool.Contains(asset),
+                    requiresInnerRing = asset.requiresInnerRing,
                     icon = ReadIcon(asset.DisplayIcon),
                     shop = blueprintGoods[asset].Select(entry => new ShopEntry(
                         entry.goodsId, entry.minPrice, entry.maxPrice, entry.weight)).ToArray()
@@ -247,7 +248,7 @@ public static class EquipmentCatalogExporter
         public AgentBattleBlueprintDetails detail;
         public int assetId;
         public string path, weaponName;
-        public bool mainPool, treasurePool;
+        public bool mainPool, treasurePool, requiresInnerRing;
         public SpriteRecord icon;
         public ShopEntry[] shop;
     }

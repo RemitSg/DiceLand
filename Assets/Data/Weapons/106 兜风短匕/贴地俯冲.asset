@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9e46a03f543ee42b520031321210bf, type: 3}
+  m_Name: "贴地俯冲"
+  m_EditorClassIdentifier:
+  skillName: "贴地俯冲"
+  localizationKey: skill.inner_forge.w106_3
+  innerMove: 0
+  mechanic: 0
+  description: "最后一寸才拉起刀尖，留下一道细长的沟。"
+  skillCategory: 0
+  energyCost: 4
+  requiredSelfStatusData: {fileID: 0}
+  requiredSelfStatusStacks: 0
+  keepRequiredSelfStatusAfterUse: 0
+  transformEnemyToStageIndex: -1
+  allowedEnemyStages:
+  targetPriorityMode: 0
+  targetPriorityStatusData: {fileID: 0}
+  targetPriorityRequiredStacks: 1
+  minPower: 2
+  maxPower: 3
+  diceCount: 2
+  dicePowerRanges:
+  - minPower: 2
+    maxPower: 3
+  - minPower: 2
+    maxPower: 3
+  dicePresentationSettings: []
+  diceEffectSettings:
+  - damageEffects: []
+    statusEffects: []
+    powerModifiers:
+    - effectName: "贴地俯冲"
+      trigger: 3
+      useCondition: 1
+      condition: 0
+      targetStatusData: {fileID: 0}
+      requiredStatusStacks: 2
+      requiredSpeedValue: 0
+      requiredSpeedDifference: 2
+      powerBonus: 2
+      powerBonusPerStep: 0
+      maxPowerBonus: 0
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  - damageEffects: []
+    statusEffects: []
+    powerModifiers:
+    - effectName: "贴地俯冲"
+      trigger: 3
+      useCondition: 1
+      condition: 0
+      targetStatusData: {fileID: 0}
+      requiredStatusStacks: 2
+      requiredSpeedValue: 0
+      requiredSpeedDifference: 2
+      powerBonus: 2
+      powerBonusPerStep: 0
+      maxPowerBonus: 0
+    statusBurstEffects: []
+    healingEffects: []
+    builtInEffects: []
+    rangeModifiers: []
+    statusStackOperationEffects: []
+    enemyStageTransitionEffects: []
+    summonEffects: []
+  diceSkillCategories: 0000000000000000
