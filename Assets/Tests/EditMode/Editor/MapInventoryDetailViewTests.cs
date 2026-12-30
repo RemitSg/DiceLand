@@ -65,6 +65,24 @@ public sealed class MapInventoryDetailViewTests
     }
 
     [Test]
+    public void ExclusiveDropExplainsWhichScrollToLookForWithoutAdvertisingTheMaterialForSale()
+    {
+        var table = Resources.Load<BlueprintTable_SO>("TreasureBlueprintTable");
+        foreach (var plan in table.Blueprints.Where(p => p != null && p.requiresInnerRing))
+        {
+            var drop = plan.materialRequirements.Single(p => p.lootItem.excludeFromMerchants).lootItem;
+            view.Show(new RunLootState { lootItem = drop, amount = 1 });
+            Layout();
+            var text = Field<TMP_Text>("descriptionText");
+            StringAssert.Contains(drop.LocalizedDescription, text.text);
+            StringAssert.Contains("此材料不出售", text.text);
+            StringAssert.Contains(plan.LocalizedName, text.text);
+            text.ForceMeshUpdate(true, true);
+            Assert.IsFalse(text.isTextOverflowing, drop.name);
+        }
+    }
+
+    [Test]
     public void EnemyNarrativeSkipsKeywordsWhileStatsAndPassiveKeepThem()
     {
         var enemy = ScriptableObject.CreateInstance<EnemyData_SO>();

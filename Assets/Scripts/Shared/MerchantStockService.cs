@@ -80,7 +80,7 @@ public static class MerchantStockService
 
         AddGuaranteedMerchantOffersFromLootPool(generated, remainingLootEntries, catalog.lootMinimumCount, rng);
         AddGuaranteedMerchantOffersFromWeaponPool(generated, remainingWeaponEntries, catalog.weaponMinimumCount, rng);
-        AddGuaranteedMerchantOffersFromBlueprintPool(generated, remainingBlueprintEntries, catalog.blueprintMinimumCount, rng);
+        AddGuaranteedMerchantOffersFromBlueprintPool(generated, remainingBlueprintEntries, catalog.blueprintMinimumCount, runState, rng);
         AddGuaranteedMerchantOffersFromRelicPool(generated, relicPool, catalog.relicMinimumCount);
 
         FillRemainingMerchantOffers(
@@ -139,14 +139,17 @@ public static class MerchantStockService
         }
 
         int refreshedCount = 0;
+        RunState blueprintInventory = runState;
         for (int i = 0; i < tile.merchantOffers.Count; i++)
         {
             MerchantOfferState offer = tile.merchantOffers[i];
             if (offer == null)
                 continue;
 
-            if (TryRefreshOffer(catalog, offer, excludedLoot, excludedWeapons, excludedBlueprints, relicPool, rng))
+            if (TryRefreshOffer(catalog, offer, excludedLoot, excludedWeapons, excludedBlueprints, blueprintInventory, relicPool, rng))
                 refreshedCount += 1;
+            if (offer.itemType == MerchantItemType.Blueprint)
+                blueprintInventory = null;
         }
 
         return refreshedCount;
@@ -196,6 +199,7 @@ public static class MerchantStockService
         List<MerchantOfferState> generated,
         List<MerchantCatalog_SO.BlueprintGoodsEntry> remainingEntries,
         MerchantCatalog_SO.CategoryMinimumEntry minimumEntry,
+        RunState runState,
         System.Random rng)
     {
         if (generated == null || remainingEntries == null || remainingEntries.Count == 0 || minimumEntry == null)
@@ -204,12 +208,58 @@ public static class MerchantStockService
         int targetCount = Mathf.Clamp(minimumEntry.ResolveMinimumCount(), 0, remainingEntries.Count);
         for (int i = 0; i < targetCount && remainingEntries.Count > 0; i++)
         {
-            int selectedIndex = MerchantOfferSelectionService.RollWeightedEntryIndex(remainingEntries, entry => entry.weight, rng);
-            MerchantCatalog_SO.BlueprintGoodsEntry goods = remainingEntries[selectedIndex];
-            remainingEntries.RemoveAt(selectedIndex);
+            var goods = RollBlueprint(remainingEntries, i == 0 ? runState : null, rng);
+            remainingEntries.Remove(goods);
             if (MerchantOfferFactoryService.TryCreateBlueprintOffer(goods, rng, out MerchantOfferState offer))
                 generated.Add(offer);
         }
+    }
+
+    // Only the first scroll slot considers inventory. The pool already excludes owned
+    // plans, their weapons, ineligible maps and, on refresh, the previous stock.
+    private static MerchantCatalog_SO.BlueprintGoodsEntry RollBlueprint(
+        List<MerchantCatalog_SO.BlueprintGoodsEntry> candidates, RunState inventory, System.Random rng)
+    {
+        List<MerchantCatalog_SO.BlueprintGoodsEntry> preferred = null;
+        bool foundComplete = false;
+        if (inventory?.lootInventory != null && inventory.lootInventory.Count > 0)
+        {
+            foreach (var goods in candidates)
+            {
+                if (!HasExclusiveMaterials(goods.blueprintData, inventory, out bool complete) || (foundComplete && !complete))
+                    continue;
+
+                preferred ??= new List<MerchantCatalog_SO.BlueprintGoodsEntry>();
+                if (complete && !foundComplete)
+                {
+                    preferred.Clear();
+                    foundComplete = true;
+                }
+                preferred.Add(goods);
+            }
+        }
+        var pool = preferred ?? candidates;
+        return pool[MerchantOfferSelectionService.RollWeightedEntryIndex(pool, entry => entry.weight, rng)];
+    }
+
+    private static bool HasExclusiveMaterials(CraftingBlueprint_SO plan, RunState state, out bool complete)
+    {
+        complete = true;
+        if (plan == null || !plan.requiresInnerRing || plan.targetWeapon == null)
+            return false;
+
+        bool needsExclusiveDrop = false;
+        foreach (var part in RunCraftingService.GetRequirements(plan))
+        {
+            bool enough = state.GetLootAmount(part.lootItem) >= part.amount;
+            if (part.lootItem.excludeFromMerchants)
+            {
+                if (!enough) return false;
+                needsExclusiveDrop = true;
+            }
+            complete &= enough;
+        }
+        return needsExclusiveDrop;
     }
 
     private static void AddGuaranteedMerchantOffersFromRelicPool(
@@ -301,6 +351,7 @@ public static class MerchantStockService
         HashSet<LootItem_SO> excludedLoot,
         HashSet<Weapon_SO> excludedWeapons,
         HashSet<CraftingBlueprint_SO> excludedBlueprints,
+        RunState blueprintInventory,
         RelicStockPool relicPool,
         System.Random rng)
     {
@@ -314,7 +365,7 @@ public static class MerchantStockService
             case MerchantItemType.Weapon:
                 return TryRefreshWeaponOffer(catalog, offer, excludedWeapons, rng);
             case MerchantItemType.Blueprint:
-                return TryRefreshBlueprintOffer(catalog, offer, excludedBlueprints, rng);
+                return TryRefreshBlueprintOffer(catalog, offer, excludedBlueprints, blueprintInventory, rng);
             case MerchantItemType.Relic:
                 if (!relicPool.TryDraw(out MerchantOfferState refreshedOffer))
                     return false;
@@ -379,6 +430,7 @@ public static class MerchantStockService
         MerchantCatalog_SO catalog,
         MerchantOfferState offer,
         HashSet<CraftingBlueprint_SO> excludedBlueprints,
+        RunState inventory,
         System.Random rng)
     {
         IReadOnlyList<MerchantCatalog_SO.BlueprintGoodsEntry> validEntries = catalog.GetValidBlueprintEntries();
@@ -390,8 +442,7 @@ public static class MerchantStockService
         if (candidates.Count <= 0)
             return false;
 
-        MerchantCatalog_SO.BlueprintGoodsEntry selected =
-            candidates[MerchantOfferSelectionService.RollWeightedEntryIndex(candidates, entry => entry.weight, rng)];
+        var selected = RollBlueprint(candidates, inventory, rng);
         if (!MerchantOfferFactoryService.TryCreateBlueprintOffer(selected, rng, out MerchantOfferState refreshedOffer))
             return false;
 

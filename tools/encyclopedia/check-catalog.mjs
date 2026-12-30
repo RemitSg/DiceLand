@@ -140,6 +140,8 @@ try {
     equal(await page.locator('.prices li').count(), item.shop.length);
     equal(await page.locator('#detail').getByText('仅在有内层的地图上随机出现。', {exact: false}).count(),
       item.requiresInnerRing ? 1 : 0);
+    equal(await page.locator('#detail').getByText('携带专属材料时，普通商店首次进货或刷新会优先提供对应卷轴。', {exact: false}).count(),
+      item.requiresInnerRing ? 1 : 0);
     if (!item.detail.materials.length) equal(await page.getByText('未配置有效材料，当前无法锻造。').isVisible(), true);
   });
 

@@ -132,6 +132,78 @@
       "actions": 206,
       "battles": 4,
       "rounds": 38
+    },
+    {
+      "run": "medium-20261230-run14",
+      "seed": 2026123014,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run14-60233337",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Lost to Water Snowman at 44 gold, before recruitment.",
+      "score": 7,
+      "abilityPoints": 0,
+      "actions": 42,
+      "battles": 3,
+      "rounds": 12
+    },
+    {
+      "run": "medium-20261230-run15",
+      "seed": 2026123015,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run15-4840f695",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Bought iron and recruited Man and Molly. Saw plan 206. Defeated by the Intern Angel.",
+      "score": 43,
+      "abilityPoints": 0,
+      "actions": 123,
+      "battles": 5,
+      "rounds": 16
+    },
+    {
+      "run": "medium-20261230-run16",
+      "seed": 2026123016,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run16-66374c1f",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Saw plans 009 and 011, saved recruitment funds, lost to Ocean Current.",
+      "score": 43,
+      "abilityPoints": 0,
+      "actions": 117,
+      "battles": 5,
+      "rounds": 18
+    },
+    {
+      "run": "medium-20261230-run17",
+      "seed": 2026123017,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run17-c3fe7d6d",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Bought plan 103 and both missing materials. Forged and equipped the dagger after repaying 11 gold in debt. Defeated by two gliding squirrels.",
+      "score": 49,
+      "abilityPoints": 0,
+      "actions": 112,
+      "battles": 5,
+      "rounds": 21
+    },
+    {
+      "run": "medium-20261230-run18",
+      "seed": 2026123018,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run18-938e76d4",
+      "scope": "Fresh zero-progress Medium, a4e110085 with merchant and inventory changes. Model decisions, native replay verified. Lost to Red Lantern at 1 HP in the Outer ring.",
+      "score": 19,
+      "abilityPoints": 0,
+      "actions": 58,
+      "battles": 2,
+      "rounds": 12
+    },
+    {
+      "run": "medium-20261230-run19",
+      "seed": 2026123019,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run19-150254b9",
+      "scope": "Fresh zero-progress Medium, a4e110085 with merchant and inventory changes. Model decisions, native replay verified. Held the iron and speed material for plan 106. Lost to two gliding squirrels with 1 HP left on the survivor. Defeat preserved.",
+      "score": 527,
+      "abilityPoints": 0,
+      "actions": 140,
+      "battles": 5,
+      "rounds": 22
     }
   ]
 }

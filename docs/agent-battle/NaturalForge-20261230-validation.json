@@ -1,0 +1,1681 @@
+{
+  "date": "2026-12-30",
+  "engineVersion": "2022.3.62t6",
+  "baseline": "a4e1100851331dff67beac2b3cf627ee2cb5582c",
+  "notes": "隔离工程，保留工作区原有 loot_026 权重 1。自然冒险每局独立零进度，所有行动通过原生回放核验。地图生成和单店抽样是单独测试，不计作完整冒险。",
+  "logDirectory": "outputs/agent-battle/natural-20261230",
+  "adventures": [
+    {
+      "run": "medium-20261230-run14",
+      "seed": 2026123014,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run14-60233337",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Lost to Water Snowman at 44 gold, before recruitment.",
+      "score": 7,
+      "abilityPoints": 0,
+      "actions": 42,
+      "battles": 3,
+      "rounds": 12,
+      "explored": 6,
+      "maxTier": 2,
+      "crafted": 0,
+      "purchases": [],
+      "contentHash": "4304f4e62ea22e9bf43cc560d4cd1db9a5dac6a35454014f6aa4084981edd863",
+      "phase": "before",
+      "shops": {},
+      "treasures": {},
+      "forgeViews": [
+        [
+          "5,8",
+          44,
+          0,
+          []
+        ]
+      ],
+      "forgedFrom": [],
+      "equipped": [],
+      "finalLoot": {
+        "秽蚀尖牙": 2
+      },
+      "steps": [
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "encounters": [
+        {
+          "band": "Outer",
+          "coord": [
+            4,
+            7
+          ],
+          "unitsAtEnd": [
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 3,
+          "outcome": "victory",
+          "remainingHP": 10,
+          "tier": 0
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            5,
+            7
+          ],
+          "unitsAtEnd": [
+            "磁电质(ID:5)",
+            "磁电质(ID:5)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 4,
+          "outcome": "victory",
+          "remainingHP": 15,
+          "tier": 1
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            6,
+            8
+          ],
+          "unitsAtEnd": [
+            "水雪人(ID:3)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 5,
+          "outcome": "defeat",
+          "remainingHP": 0,
+          "tier": 2
+        }
+      ],
+      "verified": true,
+      "finalHash": "cb3c03e631d6fd228f5a110072d2366a444bf055238c7735ba79a75fab9b7710"
+    },
+    {
+      "run": "medium-20261230-run15",
+      "seed": 2026123015,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run15-4840f695",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Bought iron and recruited Man and Molly. Saw plan 206. Defeated by the Intern Angel.",
+      "score": 43,
+      "abilityPoints": 0,
+      "actions": 123,
+      "battles": 5,
+      "rounds": 16,
+      "explored": 15,
+      "maxTier": 5,
+      "crafted": 0,
+      "purchases": [
+        {
+          "item": "铁矿",
+          "price": 7,
+          "coord": [
+            6,
+            5
+          ]
+        }
+      ],
+      "contentHash": "4304f4e62ea22e9bf43cc560d4cd1db9a5dac6a35454014f6aa4084981edd863",
+      "phase": "before",
+      "shops": {
+        "6,5": [
+          [
+            "霹雳之卷"
+          ]
+        ]
+      },
+      "treasures": {
+        "7,5": [
+          "钢铁之卷"
+        ],
+        "6,4": [
+          "蚀毒之卷"
+        ],
+        "6,3": [
+          "烬吻之卷"
+        ],
+        "5,3": [
+          "熔铁之卷"
+        ],
+        "3,3": [
+          "血斧之卷"
+        ]
+      },
+      "forgeViews": [],
+      "forgedFrom": [],
+      "equipped": [],
+      "finalLoot": {
+        "秽蚀尖牙": 2,
+        "旋速液": 2,
+        "铁矿": 1,
+        "水球": 1,
+        "焰翅": 1
+      },
+      "steps": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "encounters": [
+        {
+          "band": "Outer",
+          "coord": [
+            7,
+            6
+          ],
+          "unitsAtEnd": [
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 3,
+          "outcome": "victory",
+          "remainingHP": 13,
+          "tier": 0
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            8,
+            5
+          ],
+          "unitsAtEnd": [
+            "旋速螺(ID:4)",
+            "旋速螺(ID:4)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 4,
+          "outcome": "victory",
+          "remainingHP": 14,
+          "tier": 1
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            4,
+            1
+          ],
+          "unitsAtEnd": [
+            "水雪人(ID:3)"
+          ],
+          "party": [
+            "Chara",
+            "Man",
+            "Molly"
+          ],
+          "rounds": 1,
+          "outcome": "victory",
+          "remainingHP": 53,
+          "tier": 4
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            3,
+            1
+          ],
+          "unitsAtEnd": [
+            "焰蛾(ID:2)"
+          ],
+          "party": [
+            "Chara",
+            "Man",
+            "Molly"
+          ],
+          "rounds": 1,
+          "outcome": "victory",
+          "remainingHP": 59,
+          "tier": 4
+        },
+        {
+          "band": "Inner",
+          "coord": [
+            3,
+            4
+          ],
+          "unitsAtEnd": [
+            "实习天使(ID:53)"
+          ],
+          "party": [
+            "Chara",
+            "Man",
+            "Molly"
+          ],
+          "rounds": 7,
+          "outcome": "defeat",
+          "remainingHP": 0,
+          "tier": 5
+        }
+      ],
+      "verified": true,
+      "finalHash": "e706883fd394b5ba9011d1b0aa2034175070fc22d39762857ee13a614ac0db85"
+    },
+    {
+      "run": "medium-20261230-run16",
+      "seed": 2026123016,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run16-66374c1f",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Saw plans 009 and 011, saved recruitment funds, lost to Ocean Current.",
+      "score": 43,
+      "abilityPoints": 0,
+      "actions": 117,
+      "battles": 5,
+      "rounds": 18,
+      "explored": 15,
+      "maxTier": 6,
+      "crafted": 0,
+      "purchases": [
+        {
+          "item": "铁矿",
+          "price": 5,
+          "coord": [
+            8,
+            1
+          ]
+        }
+      ],
+      "contentHash": "4304f4e62ea22e9bf43cc560d4cd1db9a5dac6a35454014f6aa4084981edd863",
+      "phase": "before",
+      "shops": {
+        "8,1": [
+          [
+            "引潮之卷"
+          ]
+        ],
+        "2,2": [
+          [
+            "终局之卷"
+          ]
+        ]
+      },
+      "treasures": {
+        "7,1": [
+          "掠风之卷"
+        ]
+      },
+      "forgeViews": [
+        [
+          "3,1",
+          56,
+          0,
+          []
+        ]
+      ],
+      "forgedFrom": [],
+      "equipped": [],
+      "finalLoot": {
+        "水球": 4,
+        "铁矿": 1,
+        "磁电晶": 2,
+        "旋速液": 2
+      },
+      "steps": [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "encounters": [
+        {
+          "band": "Outer",
+          "coord": [
+            2,
+            1
+          ],
+          "unitsAtEnd": [
+            "磁电质(ID:5)",
+            "磁电质(ID:5)"
+          ],
+          "party": [
+            "Chara",
+            "Molly"
+          ],
+          "rounds": 2,
+          "outcome": "victory",
+          "remainingHP": 25,
+          "tier": 3
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            1,
+            1
+          ],
+          "unitsAtEnd": [
+            "旋速螺(ID:4)",
+            "旋速螺(ID:4)"
+          ],
+          "party": [
+            "Chara",
+            "Molly"
+          ],
+          "rounds": 2,
+          "outcome": "victory",
+          "remainingHP": 36,
+          "tier": 4
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            0,
+            1
+          ],
+          "unitsAtEnd": [
+            "水雪人(ID:3)"
+          ],
+          "party": [
+            "Chara",
+            "Molly"
+          ],
+          "rounds": 5,
+          "outcome": "victory",
+          "remainingHP": 28,
+          "tier": 4
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            0,
+            0
+          ],
+          "unitsAtEnd": [
+            "水雪人(ID:3)"
+          ],
+          "party": [
+            "Chara",
+            "Molly"
+          ],
+          "rounds": 3,
+          "outcome": "victory",
+          "remainingHP": 37,
+          "tier": 4
+        },
+        {
+          "band": "Mid",
+          "coord": [
+            3,
+            2
+          ],
+          "unitsAtEnd": [
+            "洋流(ID:38)"
+          ],
+          "party": [
+            "Chara",
+            "Molly",
+            "Man"
+          ],
+          "rounds": 6,
+          "outcome": "defeat",
+          "remainingHP": 0,
+          "tier": 6
+        }
+      ],
+      "verified": true,
+      "finalHash": "a5d9d589d8c5e1273e57b87e01cb06c807852511e18a3c8b04dd22c3d769d3b2"
+    },
+    {
+      "run": "medium-20261230-run17",
+      "seed": 2026123017,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run17-c3fe7d6d",
+      "scope": "Fresh zero-progress Medium, a4e110085. Model decisions, native replay verified. Bought plan 103 and both missing materials. Forged and equipped the dagger after repaying 11 gold in debt. Defeated by two gliding squirrels.",
+      "score": 49,
+      "abilityPoints": 0,
+      "actions": 112,
+      "battles": 5,
+      "rounds": 21,
+      "explored": 11,
+      "maxTier": 5,
+      "crafted": 1,
+      "purchases": [
+        {
+          "item": "铁矿",
+          "price": 3,
+          "coord": [
+            4,
+            0
+          ]
+        },
+        {
+          "item": "烬吻之卷",
+          "price": 20,
+          "coord": [
+            4,
+            0
+          ]
+        },
+        {
+          "item": "焰翅",
+          "price": 12,
+          "coord": [
+            4,
+            0
+          ]
+        }
+      ],
+      "contentHash": "4304f4e62ea22e9bf43cc560d4cd1db9a5dac6a35454014f6aa4084981edd863",
+      "phase": "before",
+      "shops": {
+        "4,0": [
+          [
+            "掠风之卷",
+            "烬吻之卷",
+            "避雷之卷"
+          ]
+        ]
+      },
+      "treasures": {
+        "0,1": [
+          "荼蘼之卷"
+        ]
+      },
+      "forgeViews": [
+        [
+          "3,0",
+          24,
+          0,
+          []
+        ],
+        [
+          "3,0",
+          -11,
+          0,
+          []
+        ],
+        [
+          "3,0",
+          9,
+          0,
+          [
+            "烬吻之卷"
+          ]
+        ],
+        [
+          "3,0",
+          9,
+          0,
+          []
+        ]
+      ],
+      "forgedFrom": [
+        "烬吻之卷"
+      ],
+      "equipped": [
+        "烬吻短匕"
+      ],
+      "finalLoot": {
+        "旋速液": 1,
+        "磁电晶": 1
+      },
+      "steps": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "encounters": [
+        {
+          "band": "Outer",
+          "coord": [
+            1,
+            1
+          ],
+          "unitsAtEnd": [
+            "旋速螺(ID:4)",
+            "旋速螺(ID:4)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 2,
+          "outcome": "victory",
+          "remainingHP": 15,
+          "tier": 0
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            1,
+            0
+          ],
+          "unitsAtEnd": [
+            "磁电质(ID:5)",
+            "磁电质(ID:5)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 5,
+          "outcome": "victory",
+          "remainingHP": 14,
+          "tier": 1
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            3,
+            1
+          ],
+          "unitsAtEnd": [
+            "焰蛾(ID:2)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 3,
+          "outcome": "victory",
+          "remainingHP": 11,
+          "tier": 2
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            4,
+            1
+          ],
+          "unitsAtEnd": [
+            "旋速螺(ID:4)",
+            "旋速螺(ID:4)"
+          ],
+          "party": [
+            "Chara",
+            "Molly"
+          ],
+          "rounds": 4,
+          "outcome": "victory",
+          "remainingHP": 32,
+          "tier": 3
+        },
+        {
+          "band": "Inner",
+          "coord": [
+            3,
+            3
+          ],
+          "unitsAtEnd": [
+            "兜风鼯鼠(ID:46)",
+            "兜风鼯鼠(ID:46)"
+          ],
+          "party": [
+            "Chara",
+            "Molly"
+          ],
+          "rounds": 7,
+          "outcome": "defeat",
+          "remainingHP": 0,
+          "tier": 5
+        }
+      ],
+      "verified": true,
+      "finalHash": "d6ccaff306451b6ffc1e15eab513d90a6545005aeaba5bfef21a4df4aba63065"
+    },
+    {
+      "run": "medium-20261230-run18",
+      "seed": 2026123018,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run18-938e76d4",
+      "scope": "Fresh zero-progress Medium, a4e110085 with merchant and inventory changes. Model decisions, native replay verified. Lost to Red Lantern at 1 HP in the Outer ring.",
+      "score": 19,
+      "abilityPoints": 0,
+      "actions": 58,
+      "battles": 2,
+      "rounds": 12,
+      "explored": 6,
+      "maxTier": 2,
+      "crafted": 0,
+      "purchases": [],
+      "contentHash": "2fe4cbee6f8827c83fd0a797ef60a43ae3c745614542daa54dcd9ce90ca1f070",
+      "phase": "after",
+      "shops": {},
+      "treasures": {
+        "1,0": [
+          "血斧之卷"
+        ],
+        "0,2": [
+          "寒芒之卷"
+        ]
+      },
+      "forgeViews": [],
+      "forgedFrom": [],
+      "equipped": [],
+      "finalLoot": {
+        "秽蚀尖牙": 1,
+        "水球": 1
+      },
+      "steps": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "encounters": [
+        {
+          "band": "Outer",
+          "coord": [
+            1,
+            1
+          ],
+          "unitsAtEnd": [
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 3,
+          "outcome": "victory",
+          "remainingHP": 12,
+          "tier": 0
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            0,
+            3
+          ],
+          "unitsAtEnd": [
+            "红灯笼(ID:8)"
+          ],
+          "party": [
+            "Chara",
+            "Man"
+          ],
+          "rounds": 9,
+          "outcome": "defeat",
+          "remainingHP": 0,
+          "tier": 2
+        }
+      ],
+      "verified": true,
+      "finalHash": "cfb0a5988292492b78775fb59946f5161442d6d7874eebc5bb06d202bb43104c"
+    },
+    {
+      "run": "medium-20261230-run19",
+      "seed": 2026123019,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run19-150254b9",
+      "scope": "Fresh zero-progress Medium, a4e110085 with merchant and inventory changes. Model decisions, native replay verified. Held the iron and speed material for plan 106. Lost to two gliding squirrels with 1 HP left on the survivor. Defeat preserved.",
+      "score": 527,
+      "abilityPoints": 0,
+      "actions": 140,
+      "battles": 5,
+      "rounds": 22,
+      "explored": 20,
+      "maxTier": 6,
+      "crafted": 0,
+      "purchases": [],
+      "contentHash": "2fe4cbee6f8827c83fd0a797ef60a43ae3c745614542daa54dcd9ce90ca1f070",
+      "phase": "after",
+      "shops": {
+        "5,8": [
+          [
+            "见习之卷",
+            "熔铁之卷"
+          ]
+        ]
+      },
+      "treasures": {
+        "0,8": [
+          "蚀毒之卷"
+        ],
+        "8,7": [
+          "熔铁之卷"
+        ]
+      },
+      "forgeViews": [],
+      "forgedFrom": [],
+      "equipped": [],
+      "finalLoot": {
+        "水球": 1,
+        "铁矿": 1,
+        "旋速液": 2,
+        "秽蚀尖牙": 1
+      },
+      "steps": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "encounters": [
+        {
+          "band": "Outer",
+          "coord": [
+            1,
+            7
+          ],
+          "unitsAtEnd": [
+            "水雪人(ID:3)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 6,
+          "outcome": "victory",
+          "remainingHP": 1,
+          "tier": 0
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            5,
+            7
+          ],
+          "unitsAtEnd": [
+            "旋速螺(ID:4)",
+            "旋速螺(ID:4)"
+          ],
+          "party": [
+            "Chara"
+          ],
+          "rounds": 4,
+          "outcome": "victory",
+          "remainingHP": 9,
+          "tier": 2
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            6,
+            8
+          ],
+          "unitsAtEnd": [
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)",
+            "嗜血啮鼠(ID:14)"
+          ],
+          "party": [
+            "Chara",
+            "Man"
+          ],
+          "rounds": 2,
+          "outcome": "victory",
+          "remainingHP": 25,
+          "tier": 3
+        },
+        {
+          "band": "Outer",
+          "coord": [
+            7,
+            5
+          ],
+          "unitsAtEnd": [
+            "磁电质(ID:5)",
+            "磁电质(ID:5)"
+          ],
+          "party": [
+            "Chara",
+            "Man"
+          ],
+          "rounds": 2,
+          "outcome": "victory",
+          "remainingHP": 40,
+          "tier": 5
+        },
+        {
+          "band": "Inner",
+          "coord": [
+            4,
+            5
+          ],
+          "unitsAtEnd": [
+            "兜风鼯鼠(ID:46)",
+            "兜风鼯鼠(ID:46)"
+          ],
+          "party": [
+            "Chara",
+            "Man",
+            "Molly"
+          ],
+          "rounds": 8,
+          "outcome": "defeat",
+          "remainingHP": 0,
+          "tier": 6
+        }
+      ],
+      "verified": true,
+      "finalHash": "3620b9c53c8fe99980545c90042be4fac3cc3efdb4a022642da05b393777c571"
+    }
+  ],
+  "mapProbe": {
+    "seeds": "7x7 85001–85020, other sizes 85001–85120",
+    "host": "AgentAdventureMapRuntime / MerchantStockService / TreasureRewardService",
+    "method": "初始背包，商店首次进货和第一次刷新，宝藏第一个知识选项。按每张图内层敌群的专属掉落对应的不同卷轴求交集，黑王按两种卷轴计。忽略路线、金币、辅料、胜负和其它途径。无专属掉落时两版地图采样字段完全相同。",
+    "sameBeforeAndAfter": true,
+    "results": [
+      {
+        "size": 7,
+        "minimumShops": 2,
+        "minimumForges": 2,
+        "maps": 20,
+        "forges": 68,
+        "shops": 59,
+        "treasures": 62,
+        "encounters": 0,
+        "hasSource": 0,
+        "recipes": 0,
+        "matches": 0,
+        "canMatch": 0,
+        "matchesAfter": 0,
+        "canMatchAfter": 0
+      },
+      {
+        "size": 9,
+        "minimumShops": 4,
+        "minimumForges": 4,
+        "maps": 120,
+        "forges": 590,
+        "shops": 585,
+        "treasures": 560,
+        "encounters": 402,
+        "hasSource": 118,
+        "recipes": 388,
+        "matches": 71,
+        "canMatch": 59,
+        "matchesAfter": 124,
+        "canMatchAfter": 81
+      },
+      {
+        "size": 11,
+        "minimumShops": 4,
+        "minimumForges": 3,
+        "maps": 120,
+        "forges": 1077,
+        "shops": 1063,
+        "treasures": 1114,
+        "encounters": 603,
+        "hasSource": 120,
+        "recipes": 565,
+        "matches": 184,
+        "canMatch": 97,
+        "matchesAfter": 280,
+        "canMatchAfter": 113
+      },
+      {
+        "size": 13,
+        "minimumShops": 7,
+        "minimumForges": 8,
+        "maps": 120,
+        "forges": 1963,
+        "shops": 1962,
+        "treasures": 1954,
+        "encounters": 455,
+        "hasSource": 118,
+        "recipes": 427,
+        "matches": 224,
+        "canMatch": 111,
+        "matchesAfter": 308,
+        "canMatchAfter": 117
+      }
+    ]
+  },
+  "merchantProbe": {
+    "seeds": "91001–91250",
+    "boardSize": 9,
+    "method": "每种单独持有 1 件专属材料，普通店首次进货。另从相同种子空背包进货，取得材料后调用 RefreshOffers 检查第一次刷新，排除先前已在售的卷轴。每种共用 250 个种子。只核对货架，不假设金币足够或玩家实际购买。单店可配齐计入卷轴、两种辅料及数量，红角重斧需要 2 份铁矿。",
+    "totals": {
+      "samples": 3250,
+      "newShopBefore": 140,
+      "newShopAfter": 3250,
+      "refreshEligible": 3110,
+      "refreshBefore": 108,
+      "refreshAfter": 3110,
+      "allAtOneShopBefore": 21,
+      "allAtOneShopAfter": 443,
+      "atLeastOneAuxiliary": 2520
+    },
+    "byRecipe": [
+      {
+        "blueprintId": 9,
+        "weapon": "引潮剑",
+        "samples": 250,
+        "newShopBefore": 7,
+        "newShopAfter": 250,
+        "refreshEligible": 243,
+        "refreshBefore": 15,
+        "refreshAfter": 243,
+        "allAtOneShopBefore": 1,
+        "allAtOneShopAfter": 58,
+        "atLeastOneAuxiliary": 240
+      },
+      {
+        "blueprintId": 10,
+        "weapon": "见习圣剑",
+        "samples": 250,
+        "newShopBefore": 12,
+        "newShopAfter": 250,
+        "refreshEligible": 238,
+        "refreshBefore": 9,
+        "refreshAfter": 238,
+        "allAtOneShopBefore": 4,
+        "allAtOneShopAfter": 69,
+        "atLeastOneAuxiliary": 241
+      },
+      {
+        "blueprintId": 11,
+        "weapon": "终局王剑",
+        "samples": 250,
+        "newShopBefore": 6,
+        "newShopAfter": 250,
+        "refreshEligible": 244,
+        "refreshBefore": 7,
+        "refreshAfter": 244,
+        "allAtOneShopBefore": 0,
+        "allAtOneShopAfter": 26,
+        "atLeastOneAuxiliary": 241
+      },
+      {
+        "blueprintId": 106,
+        "weapon": "兜风短匕",
+        "samples": 250,
+        "newShopBefore": 17,
+        "newShopAfter": 250,
+        "refreshEligible": 233,
+        "refreshBefore": 7,
+        "refreshAfter": 233,
+        "allAtOneShopBefore": 4,
+        "allAtOneShopAfter": 63,
+        "atLeastOneAuxiliary": 242
+      },
+      {
+        "blueprintId": 107,
+        "weapon": "缉影刺",
+        "samples": 250,
+        "newShopBefore": 10,
+        "newShopAfter": 250,
+        "refreshEligible": 240,
+        "refreshBefore": 8,
+        "refreshAfter": 240,
+        "allAtOneShopBefore": 2,
+        "allAtOneShopAfter": 26,
+        "atLeastOneAuxiliary": 241
+      },
+      {
+        "blueprintId": 108,
+        "weapon": "过河卒",
+        "samples": 250,
+        "newShopBefore": 12,
+        "newShopAfter": 250,
+        "refreshEligible": 238,
+        "refreshBefore": 8,
+        "refreshAfter": 238,
+        "allAtOneShopBefore": 0,
+        "allAtOneShopAfter": 27,
+        "atLeastOneAuxiliary": 240
+      },
+      {
+        "blueprintId": 109,
+        "weapon": "倒悬月刃",
+        "samples": 250,
+        "newShopBefore": 6,
+        "newShopAfter": 250,
+        "refreshEligible": 244,
+        "refreshBefore": 4,
+        "refreshAfter": 244,
+        "allAtOneShopBefore": 0,
+        "allAtOneShopAfter": 6,
+        "atLeastOneAuxiliary": 83
+      },
+      {
+        "blueprintId": 205,
+        "weapon": "七号泄压斧",
+        "samples": 250,
+        "newShopBefore": 7,
+        "newShopAfter": 250,
+        "refreshEligible": 243,
+        "refreshBefore": 8,
+        "refreshAfter": 243,
+        "allAtOneShopBefore": 5,
+        "allAtOneShopAfter": 74,
+        "atLeastOneAuxiliary": 242
+      },
+      {
+        "blueprintId": 206,
+        "weapon": "掌中霹雳",
+        "samples": 250,
+        "newShopBefore": 16,
+        "newShopAfter": 250,
+        "refreshEligible": 234,
+        "refreshBefore": 11,
+        "refreshAfter": 234,
+        "allAtOneShopBefore": 2,
+        "allAtOneShopAfter": 66,
+        "atLeastOneAuxiliary": 244
+      },
+      {
+        "blueprintId": 207,
+        "weapon": "红角重斧",
+        "samples": 250,
+        "newShopBefore": 10,
+        "newShopAfter": 250,
+        "refreshEligible": 240,
+        "refreshBefore": 8,
+        "refreshAfter": 240,
+        "allAtOneShopBefore": 0,
+        "allAtOneShopAfter": 0,
+        "atLeastOneAuxiliary": 242
+      },
+      {
+        "blueprintId": 306,
+        "weapon": "喷嚏菇杖",
+        "samples": 250,
+        "newShopBefore": 15,
+        "newShopAfter": 250,
+        "refreshEligible": 235,
+        "refreshBefore": 8,
+        "refreshAfter": 235,
+        "allAtOneShopBefore": 2,
+        "allAtOneShopAfter": 17,
+        "atLeastOneAuxiliary": 117
+      },
+      {
+        "blueprintId": 307,
+        "weapon": "余搏琴杖",
+        "samples": 250,
+        "newShopBefore": 14,
+        "newShopAfter": 250,
+        "refreshEligible": 236,
+        "refreshBefore": 9,
+        "refreshAfter": 236,
+        "allAtOneShopBefore": 1,
+        "allAtOneShopAfter": 7,
+        "atLeastOneAuxiliary": 86
+      },
+      {
+        "blueprintId": 308,
+        "weapon": "点睛笔",
+        "samples": 250,
+        "newShopBefore": 8,
+        "newShopAfter": 250,
+        "refreshEligible": 242,
+        "refreshBefore": 6,
+        "refreshAfter": 242,
+        "allAtOneShopBefore": 0,
+        "allAtOneShopAfter": 4,
+        "atLeastOneAuxiliary": 61
+      }
+    ]
+  },
+  "verification": {
+    "editModePassed": 371,
+    "editModeFailures": 0,
+    "encyclopediaChecks": 805,
+    "pageErrors": 0,
+    "remoteRequests": 0
+  },
+  "directedBranches": [
+    {
+      "fixture": "targeted-run19r3",
+      "decision": "留能量到第四回合重砸",
+      "originalSeed": 2026123019,
+      "originalActions": 114,
+      "outcome": "defeat",
+      "remainingEnemyHP": 9,
+      "hpAfterEachRoundFromRound3": [
+        [
+          4,
+          15,
+          3,
+          1,
+          24
+        ],
+        [
+          0,
+          8,
+          3,
+          0,
+          19
+        ],
+        [
+          0,
+          1,
+          3,
+          0,
+          18
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "fixture": "targeted-run19r3b",
+      "decision": "先确保左侧减员再重砸",
+      "originalSeed": 2026123019,
+      "originalActions": 114,
+      "outcome": "defeat",
+      "remainingEnemyHP": 7,
+      "hpAfterEachRoundFromRound3": [
+        [
+          4,
+          15,
+          3,
+          0,
+          26
+        ],
+        [
+          4,
+          12,
+          0,
+          0,
+          18
+        ],
+        [
+          4,
+          12,
+          0,
+          0,
+          14
+        ],
+        [
+          4,
+          12,
+          0,
+          0,
+          12
+        ],
+        [
+          4,
+          1,
+          0,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "fixture": "targeted-run19r3c",
+      "decision": "第五回合格挡",
+      "originalSeed": 2026123019,
+      "originalActions": 114,
+      "outcome": "defeat",
+      "remainingEnemyHP": 3,
+      "hpAfterEachRoundFromRound3": [
+        [
+          4,
+          15,
+          3,
+          0,
+          19
+        ],
+        [
+          4,
+          15,
+          0,
+          0,
+          12
+        ],
+        [
+          4,
+          13,
+          0,
+          0,
+          12
+        ],
+        [
+          4,
+          2,
+          0,
+          0,
+          7
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "fixture": "targeted-run19r3d",
+      "decision": "改变同速角色连线顺序",
+      "originalSeed": 2026123019,
+      "originalActions": 114,
+      "outcome": "defeat",
+      "remainingEnemyHP": 8,
+      "hpAfterEachRoundFromRound3": [
+        [
+          4,
+          15,
+          3,
+          0,
+          19
+        ],
+        [
+          0,
+          15,
+          3,
+          0,
+          15
+        ],
+        [
+          0,
+          13,
+          3,
+          0,
+          10
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      ]
+    }
+  ]
+}

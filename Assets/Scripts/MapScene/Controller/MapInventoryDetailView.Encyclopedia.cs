@@ -48,7 +48,7 @@ public partial class MapInventoryDetailView
             case LootItem_SO loot:
                 category = loot.attribute != null ? loot.attribute.LocalizedName
                     : GameText.Get("ui.map_inventory_detail_view.no_attribute", "无属性");
-                description = loot.LocalizedDescription;
+                description = LootDetailDescription(loot);
                 break;
             case Calamity_SO calamity:
                 description = calamity.LocalizedDescription;

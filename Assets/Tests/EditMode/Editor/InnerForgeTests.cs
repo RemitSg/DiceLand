@@ -121,6 +121,94 @@ public sealed class InnerForgeTests
         CollectionAssert.AreEquivalent(WeaponIds, seen);
     }
 
+    [Test]
+    public void ExclusiveDropsLeadToPricedScrollsInNewShopsAndOnPaidRefresh()
+    {
+        var catalog = Shop;
+        var difficulty = Load<DifficultyConfig_SO>("Assets/Data/Game/NormalConfig.asset");
+        foreach (int id in WeaponIds)
+        {
+            var entry = catalog.GetValidBlueprintEntries().Single(x => x.blueprintData.blueprintID == id);
+            var plan = entry.blueprintData;
+            var parts = RunCraftingService.GetRequirements(plan);
+            var drop = parts.Single(p => p.lootItem.excludeFromMerchants);
+            var state = new RunState { boardSize = 9, money = 500 };
+            state.AddLoot(drop.lootItem, drop.amount);
+
+            var fresh = new BoardTileData { tileType = MapTileType.Merchant, encounterSeed = 1000 + id };
+            MerchantStockService.EnsureStock(fresh, catalog, state, difficulty);
+            var scroll = fresh.merchantOffers.Single(o => o.blueprintData == plan);
+            Assert.That(scroll.price, Is.InRange(entry.minPrice, entry.maxPrice));
+            Assert.IsFalse(fresh.merchantOffers.Any(o => o.lootItem != null && o.lootItem.excludeFromMerchants));
+
+            var oldPlan = Main.Blueprints.First(p => !p.requiresInnerRing);
+            var visited = new BoardTileData { tileType = MapTileType.Merchant, merchantStockGenerated = true };
+            visited.merchantOffers.Add(new MerchantOfferState { itemType = MerchantItemType.Blueprint, blueprintData = oldPlan });
+            MerchantStockService.EnsureStock(visited, catalog, state, difficulty);
+            Assert.AreSame(oldPlan, visited.merchantOffers.Single().blueprintData);
+            int cost = MerchantStockService.RefreshCost(state, visited, difficulty);
+            Assert.IsTrue(MerchantStockService.TryRefreshStock(state, visited, catalog, difficulty, out var error), error);
+            Assert.AreEqual(500 - cost, state.money);
+            var sale = visited.merchantOffers.Single();
+            Assert.AreSame(plan, sale.blueprintData);
+            Assert.That(sale.price, Is.InRange(entry.minPrice, entry.maxPrice));
+            int price = sale.price;
+            Assert.IsTrue(MerchantPurchaseService.TryPurchaseOffer(state, visited, sale).success);
+            Assert.AreEqual(500 - cost - price, state.money);
+            Assert.IsFalse(RunCraftingService.TryCraft(state, plan, out _));
+            Assert.AreEqual(drop.amount, state.GetLootAmount(drop.lootItem));
+            foreach (var part in parts.Where(p => !p.lootItem.excludeFromMerchants))
+                state.AddLoot(part.lootItem, part.amount);
+            Assert.IsTrue(RunCraftingService.TryCraft(state, plan, out error), error);
+            Assert.AreEqual(0, state.GetLootAmount(drop.lootItem));
+            Assert.AreEqual(1, state.GetWeaponAmount(plan.targetWeapon));
+        }
+    }
+
+    [Test]
+    public void CompleteRecipeComesFirstWithoutBypassingBoardOwnershipOrOldStockExclusions()
+    {
+        var ready = Main.Blueprints.Single(b => b.blueprintID == 11);
+        var partial = Main.Blueprints.Single(b => b.blueprintID == 108);
+        var state = new RunState { boardSize = 9 };
+        foreach (var part in ready.materialRequirements) state.AddLoot(part.lootItem, part.amount);
+        state.AddLoot(partial.materialRequirements.Single(p => p.lootItem.excludeFromMerchants).lootItem, 1);
+        var catalog = ScriptableObject.CreateInstance<MerchantCatalog_SO>();
+        try
+        {
+            catalog.blueprintEntries = Shop.GetValidBlueprintEntries().ToList();
+            catalog.lootMinimumCount.minimumCount = 0;
+            catalog.weaponMinimumCount.minimumCount = 0;
+            catalog.blueprintMinimumCount.minimumCount = 1;
+            catalog.minTotalGoodsCount = catalog.maxTotalGoodsCount = 1;
+            var tile = new BoardTileData { tileType = MapTileType.Merchant };
+            void Generate(int seed)
+            {
+                Assert.IsTrue(MerchantStockService.TryGenerateInitialStock(tile, catalog, state, null, new System.Random(seed)));
+                Assert.AreEqual(1, tile.merchantOffers.Count);
+            }
+            for (int i = 0; i < 12; i++)
+            {
+                Generate(i);
+                Assert.AreSame(ready, tile.merchantOffers.Single().blueprintData);
+            }
+            Assert.AreEqual(1, MerchantStockService.RefreshOffers(tile, catalog, state, null, new System.Random(16)));
+            Assert.AreSame(partial, tile.merchantOffers.Single().blueprintData);
+            state.AddBlueprint(ready);
+            Generate(17);
+            Assert.AreSame(partial, tile.merchantOffers.Single().blueprintData);
+            state.AddWeapon(partial.targetWeapon);
+            Generate(18);
+            Assert.IsFalse(tile.merchantOffers.Any(o => o.blueprintData == ready || o.blueprintData == partial));
+            state.boardSize = 7;
+            state.blueprintInventory.Clear();
+            state.weaponInventory.Clear();
+            Generate(19);
+            Assert.IsFalse(tile.merchantOffers.Single().blueprintData.requiresInnerRing);
+        }
+        finally { UnityEngine.Object.DestroyImmediate(catalog); }
+    }
+
     [TestCase(7, false)]
     [TestCase(9, true)]
     [TestCase(11, true)]

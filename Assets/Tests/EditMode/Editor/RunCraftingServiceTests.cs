@@ -46,6 +46,28 @@ public sealed class RunCraftingServiceTests
         Assert.IsFalse(RunCraftingService.TryCraft(state, blueprint, out _));
         Assert.AreEqual(10, state.GetLootAmount(material)); Assert.AreEqual(0, state.GetWeaponAmount(blueprint.targetWeapon));
     }
+    [TestCase(0, 11)]
+    [TestCase(3, 14)]
+    public void MerchantDebtIsIncludedInTheRequiredGold(int cost, int required)
+    {
+        state.money = -11;
+        state.AddLoot(material, 5);
+        if (cost > 0)
+        {
+            var calamity = Make<Calamity_SO>();
+            calamity.builtInEffects.Add(new CalamityBuiltInEffectEntry
+                { effectType = CalamityBuiltInEffectType.ForgeCostFlatModifier, effectAmount = cost });
+            state.AddCalamity(calamity, 1);
+        }
+        Assert.IsFalse(RunCraftingService.TryCraft(state, blueprint, out var reason));
+        StringAssert.Contains(required.ToString(), reason);
+        Assert.AreEqual(-11, state.money);
+        Assert.AreEqual(5, state.GetLootAmount(material));
+        Assert.AreEqual(0, state.GetWeaponAmount(blueprint.targetWeapon));
+        state.money += required;
+        Assert.IsTrue(RunCraftingService.TryCraft(state, blueprint, out _));
+        Assert.AreEqual(0, state.money);
+    }
     [Test] public void MissingInvalidAndOverflowingRequirements_CannotCreateFreeWeapons()
     {
         state.AddLoot(material, 10);

@@ -85,7 +85,27 @@ public partial class MapInventoryDetailView : MonoBehaviour
         PresentItem(item, item.icon != null ? item.icon : fallbackSprite,
             lootState.DisplayName,
             GetLootRarityLabel(item.rarity), GetLootRarityColor(item.rarity), attribute, lootState.amount,
-            item.LocalizedDescription, string.Empty);
+            LootDetailDescription(item), string.Empty);
+    }
+
+    private static string LootDetailDescription(LootItem_SO item)
+    {
+        string description = item.LocalizedDescription;
+        if (!item.excludeFromMerchants) return description;
+
+        var table = Resources.Load<BlueprintTable_SO>("TreasureBlueprintTable");
+        if (table == null) return description;
+        foreach (var plan in table.Blueprints)
+        {
+            if (plan == null || !plan.requiresInnerRing || plan.materialRequirements == null ||
+                !plan.materialRequirements.Exists(part => part?.lootItem == item))
+                continue;
+
+            return description + (GameText.LanguageCode == GameText.Chinese
+                ? $"\n\n此材料不出售。携带它前往新的普通商店或刷新货架，商人会优先出售你缺少的「{plan.LocalizedName}」。"
+                : $"\n\nThis material is never sold. Carry it to a new regular shop or refresh stock to give {plan.LocalizedName} priority if you still need it.");
+        }
+        return description;
     }
 
     public void Show(RunWeaponState weaponState, Sprite fallbackSprite = null)

@@ -702,7 +702,7 @@ function placements(item, weapon) {
   }).join('');
   if (weapon && !prices) return '';
   return section(weapon ? '普通商店配置' : '投放池', `${tags ? `<div class="sources">${tags}</div>` : '<p>未出现在这三个投放池中。</p>'}
-    ${item.requiresInnerRing ? '<p>仅在有内层的地图上随机出现。已持有的卷轴仍可锻造。</p>' : ''}
+    ${item.requiresInnerRing ? '<p>仅在有内层的地图上随机出现。已持有的卷轴仍可锻造。</p><p>携带专属材料时，普通商店首次进货或刷新会优先提供对应卷轴。多张可选时，材料齐全的配方优先。专属材料不出售。</p>' : ''}
     ${prices ? `<ul class="prices">${prices}</ul>` : ''}`);
 }
 

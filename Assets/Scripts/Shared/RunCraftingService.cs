@@ -40,7 +40,13 @@ public static class RunCraftingService
         List<CraftingMaterialRequirement> requirements = GetRequirements(blueprint);
         if (requirements.Count == 0) { message = GameText.Get("ui.run_crafting.this_blueprint_has_no_valid_material_requirements", "该图纸未配置有效材料需求。"); return Availability.Unavailable; }
         int cost = Cost(state);
-        if (state.money < cost) { message = GameText.Format("ui.run_crafting.you_need_gold", "金币不足：需要 {cost} 金币", ("cost", cost)); return Availability.InsufficientGold; }
+        if (state.money < cost)
+        {
+            // A merchant purchase can leave the player in debt, even at a free forge.
+            long required = cost - System.Math.Min(0L, state.money);
+            message = GameText.Format("ui.run_crafting.you_need_gold", "金币不足：需要 {cost} 金币", ("cost", required));
+            return Availability.InsufficientGold;
+        }
         foreach (CraftingMaterialRequirement entry in requirements)
             if (state.GetLootAmount(entry.lootItem) < entry.amount)
             { message = GameText.Format("ui.run_crafting.missing_material", "材料不足：{localizedName} x{amount}", ("localizedName", entry.lootItem.LocalizedName), ("amount", entry.amount)); return Availability.InsufficientMaterials; }
