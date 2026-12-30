@@ -19,7 +19,7 @@ MonoBehaviour:
   mechanicStatusData: {fileID: 11400000, guid: 82fda4e478cf45a794ebe7c90557b7ad, type: 2}
   description: "把画像与眼前的脸叠在一起，盖上火漆。"
   skillCategory: 0
-  energyCost: 4
+  energyCost: 3
   requiredSelfStatusData: {fileID: 0}
   requiredSelfStatusStacks: 0
   keepRequiredSelfStatusAfterUse: 0

@@ -19,7 +19,7 @@ MonoBehaviour:
   mechanicStatusData: {fileID: 11400000, guid: f9527c3eb2f8085418c8ae9a04a00b9a, type: 2}
   description: "松手。剩下的交给蒸汽。"
   skillCategory: 0
-  energyCost: 4
+  energyCost: 6
   requiredSelfStatusData: {fileID: 0}
   requiredSelfStatusStacks: 0
   keepRequiredSelfStatusAfterUse: 0
@@ -29,11 +29,11 @@ MonoBehaviour:
   targetPriorityStatusData: {fileID: 0}
   targetPriorityRequiredStacks: 1
   minPower: 3
-  maxPower: 5
+  maxPower: 4
   diceCount: 2
   dicePowerRanges:
   - minPower: 3
-    maxPower: 5
+    maxPower: 4
   - minPower: 2
     maxPower: 3
   dicePresentationSettings: []

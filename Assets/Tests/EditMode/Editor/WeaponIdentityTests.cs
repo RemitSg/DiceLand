@@ -221,6 +221,21 @@ public sealed class WeaponIdentityTests
     }
 
     [Test]
+    public void OneThunderHitPreparesTheThreeStacksForGroundStrike()
+    {
+        Start(206);
+        var target = enemies[0];
+        Select(0);
+        TriggerDie(0, Trigger.OnHit);
+        Assert.AreEqual(3, target.GetStatusStacks("current"));
+        Select(3);
+        int hp = target.CurrentHP;
+        TriggerDie(1, Trigger.OnHit);
+        Assert.AreEqual(hp - 3, target.CurrentHP);
+        Assert.AreEqual(0, target.GetStatusStacks("current"));
+    }
+
+    [Test]
     public void LightningCanStillBurstAndLeavesOtherStatusesAlone()
     {
         Start(206);
@@ -351,7 +366,12 @@ public sealed class WeaponIdentityTests
         foreach (var enemy in enemies) NextRound(enemy);
         Assert.AreEqual(0, enemies[0].GetStatusStacks("stun"));
         Assert.AreEqual(1, enemies[1].GetStatusStacks("misfortune"));
-        enemies[0].AddStatus(Status("Darkness"), null, null, 3);
+        Select(0);
+        TriggerDie(0, Trigger.OnHit);
+        Assert.AreEqual(1, enemies[0].GetStatusStacks("darkness"));
+        TriggerDie(1, Trigger.OnHit);
+        Assert.AreEqual(3, enemies[0].GetStatusStacks("darkness"));
+        Select(3);
         TriggerDie(0, Trigger.OnSkillUse);
         TriggerDie(0, Trigger.OnHit);
         foreach (var enemy in enemies) NextRound(enemy);
@@ -366,11 +386,14 @@ public sealed class WeaponIdentityTests
         Start(306);
         TriggerDie(0, Trigger.OnMiss);
         foreach (var enemy in enemies) NextRound(enemy);
-        foreach (var enemy in enemies) Assert.AreEqual(2, enemy.GetStatusStacks("poison"));
+        foreach (var enemy in enemies) Assert.AreEqual(1, enemy.GetStatusStacks("poison"));
         TriggerDie(1, Trigger.OnAllDiceHit);
-        for (int i = 0; i < 3; i++) foreach (var enemy in enemies) NextRound(enemy);
-        Assert.AreEqual(6, enemies[0].GetStatusStacks("poison"));
-        Assert.AreEqual(2, enemies[1].GetStatusStacks("poison"));
+        foreach (int expected in new[] { 3, 5, 5 })
+        {
+            foreach (var enemy in enemies) NextRound(enemy);
+            Assert.AreEqual(expected, enemies[0].GetStatusStacks("poison"));
+            Assert.AreEqual(1, enemies[1].GetStatusStacks("poison"));
+        }
     }
 
     [Test]
@@ -408,7 +431,7 @@ public sealed class WeaponIdentityTests
     }
 
     [TestCase(307, 0, 5)]
-    [TestCase(10, 2, 2)]
+    [TestCase(10, 3, 3)]
     public void FriendlyHealsNeverRestoreAnOpponent(int id, int selfHeal, int partnerHeal)
     {
         Start(id);

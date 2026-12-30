@@ -96,6 +96,42 @@
       "actions": 132,
       "battles": 6,
       "rounds": 33
+    },
+    {
+      "run": "medium-20261230-run11",
+      "seed": 2026123011,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run11-c96caea9",
+      "scope": "Fresh zero-progress Medium, 5d4e2c257. Model decisions, native replay verified. Defeat against Carrion Flower in Mid after recruiting Man.",
+      "score": 23,
+      "abilityPoints": 0,
+      "actions": 73,
+      "battles": 4,
+      "rounds": 20
+    },
+    {
+      "run": "medium-20261230-run12",
+      "seed": 2026123012,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run12-9fdb0c7c",
+      "scope": "Fresh zero-progress Medium, 5d4e2c257. Model decisions, native replay verified. Defeat against Water Snowman before first recruitment.",
+      "score": 5,
+      "abilityPoints": 0,
+      "actions": 24,
+      "battles": 1,
+      "rounds": 6
+    },
+    {
+      "run": "medium-20261230-run13",
+      "seed": 2026123013,
+      "outcome": "defeat",
+      "profile": "medium-20261230-run13-f8ce3736",
+      "scope": "Fresh zero-progress Medium, 5d4e2c257. Model decisions, native replay verified. Bought plans 206 and 009 and both secondary materials for 009. Defeat against two gliding squirrels in Inner.",
+      "score": 761,
+      "abilityPoints": 0,
+      "actions": 206,
+      "battles": 4,
+      "rounds": 38
     }
   ]
 }

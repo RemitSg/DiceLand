@@ -46,7 +46,7 @@ MonoBehaviour:
       applyTiming: 1
       applyAfterRoundStarts: 1
       applyRepeatCount: 1
-      stackAmount: 2
+      stackAmount: 1
       randomTargetCount: 1
       useCondition: 0
       condition: 0
@@ -63,7 +63,7 @@ MonoBehaviour:
       requiredStatusStacks: 1
       requiredSpeedValue: 0
       requiredSpeedDifference: 0
-      powerBonus: 2
+      powerBonus: 1
       powerBonusPerStep: 0
       maxPowerBonus: 0
     statusBurstEffects: []

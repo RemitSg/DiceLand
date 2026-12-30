@@ -46,7 +46,7 @@ MonoBehaviour:
       trigger: 3
       targetMode: 4
       amountMode: 0
-      healAmount: 2
+      healAmount: 3
       randomTargetCount: 1
       useCondition: 0
       condition: 0
