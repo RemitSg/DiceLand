@@ -91,7 +91,13 @@ public class MapBattleTilePreviewOverlayTests
             .Where(text => text.name.Length == "Attribute0".Length && char.IsDigit(text.name[text.name.Length - 1]))
             .Where(text => text.gameObject.activeSelf)
             .ToArray();
-        CollectionAssert.AreEqual(new[] { "Fire", "Dark", "Water" }, attributes.Select(text => text.text).ToArray());
+        // TMP stores the attribute icon token alongside its visible English label.
+        CollectionAssert.AreEqual(new[]
+        {
+            "[[DL_Attribute_Flame|Fire]]",
+            "[[DL_Attribute_Dark|Dark]]",
+            "[[DL_Attribute_Water|Water]]"
+        }, attributes.Select(text => text.text).ToArray());
         Assert.That(AllRenderedText(), Does.Not.Contain("HiddenFourth"));
         Assert.That(AllRenderedText(), Does.Not.Contain("999"));
         Assert.That(AllRenderedText(), Does.Not.Contain("+1"));
