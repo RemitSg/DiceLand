@@ -13,7 +13,7 @@ public partial class MapHUD : MonoBehaviour
     private const int DefaultCanvasSortingOrder = 8000;
     private const float PartyPanelTopGap = 24f;
     private static readonly Vector2 TopLeftHudOffset = new Vector2(26f, -26f);
-    private static readonly Vector2 TopLeftHudSize = new Vector2(580f, 276f);
+    private static readonly Vector2 TopLeftHudSize = new Vector2(552f, 303f);
 
     private sealed class PartyMemberHudView
     {
@@ -34,8 +34,6 @@ public partial class MapHUD : MonoBehaviour
         Blueprints,
         Relics
     }
-
-    private const string MainColumnBackgroundAssetPath = "Assets/Assets/UI/MainColumn.png";
 
     [Header("Fonts")]
     [FormerlySerializedAs("uiFont")]
@@ -430,6 +428,13 @@ public partial class MapHUD : MonoBehaviour
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.sortingOrder = DefaultCanvasSortingOrder;
 
+#if UNITY_EDITOR
+        // Map previews create MapHUD without the sprite references serialized in MapScene.
+        if (!inventoryOnly && mainColumnBackgroundSprite == null)
+            mainColumnBackgroundSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Assets/UI/MainColumn.png");
+        if (!inventoryOnly && tilePanelBackgroundSprite == null)
+            tilePanelBackgroundSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Assets/UI/Cartoon_UI/Cartoon_GUI_02/gui_02_bg_03.png");
+#endif
         ConfigureForestStyle();
         CanvasScaler scaler = canvasGo.GetComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
@@ -457,20 +462,6 @@ public partial class MapHUD : MonoBehaviour
     private void BuildTopLeftHud()
     {
         BuildForestResources();
-    }
-
-    private Sprite ResolveMainColumnBackgroundSprite()
-    {
-        if (mainColumnBackgroundSprite != null)
-            return mainColumnBackgroundSprite;
-
-#if UNITY_EDITOR
-        mainColumnBackgroundSprite = AssetDatabase.LoadAssetAtPath<Sprite>(MainColumnBackgroundAssetPath);
-        if (mainColumnBackgroundSprite != null)
-            return mainColumnBackgroundSprite;
-#endif
-
-        return null;
     }
 
     private void BuildPartyPanel()

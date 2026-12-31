@@ -22,8 +22,7 @@ public partial class MapHUD
                 return Union(tileTitleText != null ? tileTitleText.rectTransform : null,
                     forestCoordinates != null ? forestCoordinates.rectTransform.parent as RectTransform : null, out result);
             case MapTutorialFocusPart.TileState:
-                return Union(forestExploredPanel != null ? forestExploredPanel.rectTransform : null,
-                    forestResolvedPanel != null ? forestResolvedPanel.rectTransform : null, out result);
+                return Union(forestExploredPanel, forestResolvedPanel, out result);
             case MapTutorialFocusPart.TileCost:
                 return TutorialHighlightCoordinateUtility.TryGetScreenRect(forestCostStrip, out result);
             case MapTutorialFocusPart.TileDescription:

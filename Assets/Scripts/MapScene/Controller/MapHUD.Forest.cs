@@ -10,9 +10,9 @@ public partial class MapHUD
     private static readonly Color ForestGold = new Color(0.75f, 0.60f, 0.32f);
     private static readonly Color ForestJade = new Color(0.62f, 0.86f, 0.72f);
     private RectTransform forestSafeArea, forestPartyHeader, forestTileDescriptionViewport;
-    private RectTransform forestCostStrip;
+    private RectTransform forestCostStrip, forestExploredPanel, forestResolvedPanel;
     private TextMeshProUGUI forestCoordinates, forestExplored, forestResolved, forestMoveCost;
-    private Image forestTileIcon, forestExploredPanel, forestResolvedPanel;
+    private Image forestTileIcon;
     private ScrollRect forestDescriptionScroll;
     private Vector2 forestLastViewport;
     private Rect forestLastSafeArea;
@@ -109,34 +109,53 @@ public partial class MapHUD
 
     private void BuildForestResources()
     {
-        RectTransform panel = ForestPanel("TopLeftPanel", rootRect, TopLeftHudOffset, TopLeftHudSize, ForestInk);
-        RectTransform ap = ForestResourceCell("ActionPointCell", panel, new Vector2(14f, -14f), new Vector2(226f, 148f), ForestInk);
-        RectTransform calamity = ForestResourceCell("CalamityCell", panel, new Vector2(248f, -14f), new Vector2(170f, 148f), new Color(0.16f, 0.055f, 0.045f, 0.96f));
-        RectTransform money = ForestResourceCell("MoneyCell", panel, new Vector2(14f, -170f), new Vector2(190f, 92f), ForestInk);
-        RectTransform keys = ForestResourceCell("KeysCell", panel, new Vector2(212f, -170f), new Vector2(206f, 92f), ForestInk);
-        RectTransform difficulty = ForestResourceCell("DifficultyCell", panel, new Vector2(426f, -14f), new Vector2(140f, 248f), ForestInk);
-        forestResourcePanel = panel;
-        forestActionCell = ap;
-        forestMoneyCell = money;
-        ForestLabel(ap, "ActionPointLabel", new Vector2(16f, -10f), new Vector2(200f, 38f), 30, GameText.Get("ui.map_hud.action_points", "行动资源"), ForestIvory);
-        actionPointText = ForestLabel(ap, "ActionPoints", new Vector2(12f, -50f), new Vector2(202f, 88f), 74, string.Empty, ForestIvory);
-        actionPointText.alignment = TextAlignmentOptions.Center;
-        ForestLabel(calamity, "CalamityLabel", new Vector2(12f, -10f), new Vector2(146f, 38f), 28, GameText.Get("ui.map_hud.calamity", "灾厄"), new Color(0.94f, 0.64f, 0.48f)).alignment = TextAlignmentOptions.Center;
-        calamityText = ForestLabel(calamity, "Calamity", new Vector2(14f, -53f), new Vector2(142f, 80f), 64, string.Empty, new Color(0.91f, 0.37f, 0.30f));
-        calamityText.alignment = TextAlignmentOptions.Center;
-        ForestIcon(money, "MoneyIcon", new Vector2(16f, -25f), new Vector2(48f, 46f), MapForestArt.Get("Coins"));
-        ForestLabel(money, "MoneyLabel", new Vector2(76f, -8f), new Vector2(100f, 30f), 23, GameText.Get("term.gold", "金币"), ForestIvory);
-        moneyText = ForestLabel(money, "Money", new Vector2(76f, -39f), new Vector2(104f, 42f), 33, string.Empty, new Color(0.94f, 0.80f, 0.42f));
-        ForestIcon(keys, "KeysIcon", new Vector2(15f, -24f), new Vector2(48f, 48f), MapForestArt.Get("Key"));
-        ForestLabel(keys, "KeysLabel", new Vector2(76f, -8f), new Vector2(118f, 30f), 23, GameText.Get("ui.map_hud.keys", "钥匙"), ForestIvory);
-        keysText = ForestLabel(keys, "Keys", new Vector2(76f, -39f), new Vector2(118f, 42f), 33, string.Empty, new Color(0.72f, 0.85f, 0.90f));
-        ForestLabel(difficulty, "DifficultyLabel", new Vector2(10f, -12f), new Vector2(120f, 38f), 27, GameText.Get("ui.map_hud.difficulty", "难度"), ForestIvory).alignment = TextAlignmentOptions.Center;
-        ForestIcon(difficulty, "DifficultyCompass", new Vector2(36f, -65f), new Vector2(68f, 68f), MapForestArt.Get("Compass"));
-        difficultyText = ForestLabel(difficulty, "Difficulty", new Vector2(10f, -158f), new Vector2(120f, 58f), 37, string.Empty, new Color(0.94f, 0.81f, 0.45f));
-        difficultyText.alignment = TextAlignmentOptions.Center;
-        difficultyText.enableAutoSizing = true;
-        difficultyText.fontSizeMin = 23;
-        difficultyText.fontSizeMax = 37;
+        forestResourcePanel = CreateRect("TopLeftPanel", rootRect, Vector2.up, TopLeftHudOffset, TopLeftHudSize);
+        Image background = forestResourcePanel.gameObject.AddComponent<Image>();
+        background.sprite = mainColumnBackgroundSprite;
+        background.color = background.sprite != null ? mainColumnBackgroundColor : ForestInk;
+
+        // These rectangles follow the five engraved slots on MainColumn.png, scaled to the party column.
+        actionPointText = ResourceValue("ActionPoint", "ActionPoints", new Rect(28, 19, 239, 158), 72, ForestIvory,
+            GameText.Get("ui.map_hud.action_points", "行动资源"));
+        calamityText = ResourceValue("Calamity", "Calamity", new Rect(274, 19, 124, 158), 62, new Color(1f, 0.5f, 0.4f),
+            GameText.Get("ui.map_hud.calamity", "灾厄"));
+        moneyText = ResourceValue("Money", "Money", new Rect(28, 183, 182, 107), 42, new Color(1f, 0.84f, 0.5f),
+            GameText.Get("term.gold", "金币"));
+        keysText = ResourceValue("Keys", "Keys", new Rect(217, 183, 181, 107), 41, new Color(0.73f, 0.86f, 1f),
+            GameText.Get("ui.map_hud.keys", "钥匙"));
+        difficultyText = ResourceValue("Difficulty", "Difficulty", new Rect(404, 19, 133, 271), 40, new Color(1f, 0.85f, 0.51f),
+            GameText.Get("ui.map_hud.difficulty", "难度"));
+        difficultyText.fontSizeMin = 21;
+        forestActionCell = (RectTransform)actionPointText.transform.parent;
+        forestMoneyCell = (RectTransform)moneyText.transform.parent;
+    }
+
+    private TextMeshProUGUI ResourceValue(string slot, string valueName, Rect bounds, int fontSize, Color tint, string heading)
+    {
+        RectTransform cell = CreateRect(slot + "Cell", forestResourcePanel, Vector2.up,
+            new Vector2(bounds.x, -bounds.y), bounds.size);
+
+        // Chinese headings are part of the original artwork. For translated headings, extend the
+        // clean band just above the lettering over the glyphs, keeping the frame and divider intact.
+        if (mainColumnBackgroundSprite == null || GameText.LanguageCode != GameText.Chinese)
+        {
+            Vector2 offset = new Vector2(10f, -8f);
+            Vector2 size = new Vector2(bounds.width - 20f, 33f);
+            if (mainColumnBackgroundSprite != null)
+            {
+                RawImage band = CreateRect("HeadingBackdrop", cell, Vector2.up, offset, size).gameObject.AddComponent<RawImage>();
+                band.texture = mainColumnBackgroundSprite.texture;
+                band.uvRect = new Rect((bounds.x + offset.x) / TopLeftHudSize.x, 1f - (bounds.y + 9f) / TopLeftHudSize.y,
+                    size.x / TopLeftHudSize.x, 3f / TopLeftHudSize.y);
+                band.raycastTarget = false;
+            }
+            ForestLabel(cell, slot + "Label", offset, size, 26, heading, tint).alignment = TextAlignmentOptions.Center;
+        }
+
+        TextMeshProUGUI value = ForestLabel(cell, valueName, new Vector2(6f, -49f),
+            new Vector2(bounds.width - 12f, bounds.height - 55f), fontSize, string.Empty, tint);
+        value.alignment = TextAlignmentOptions.Center;
+        return value;
     }
 
     private void BuildForestPartyHeader()
@@ -154,8 +173,11 @@ public partial class MapHUD
 
     private void BuildForestTilePanel()
     {
-        tilePanelRect = ForestPanel("TilePanel", rootRect, tilePanelOffset, tilePanelSize, ForestInk, new Vector2(1f, 0f));
-        tilePanelImage = tilePanelRect.GetComponent<Image>();
+        tilePanelRect = CreateRect("TilePanel", rootRect, Vector2.right, tilePanelOffset, tilePanelSize);
+        tilePanelImage = tilePanelRect.gameObject.AddComponent<Image>();
+        tilePanelImage.sprite = tilePanelBackgroundSprite;
+        tilePanelImage.type = Image.Type.Sliced;
+        tilePanelImage.color = tilePanelBackgroundSprite != null ? Color.white : tilePanelBackgroundColor;
         Image iconBase = ForestIcon(tilePanelRect, "TileIconBase", new Vector2(22f, -22f), new Vector2(90f, 90f), MapForestArt.Get("TileFace"));
         iconBase.color = new Color(0.65f, 0.66f, 0.56f);
         iconBase.rectTransform.pivot = new Vector2(0.5f, 0.5f);
@@ -166,22 +188,24 @@ public partial class MapHUD
         forestTileIcon.rectTransform.anchorMin = forestTileIcon.rectTransform.anchorMax = forestTileIcon.rectTransform.pivot = new Vector2(0.5f, 0.5f);
         forestTileIcon.rectTransform.anchoredPosition = Vector2.zero;
         tileTitleText = ForestLabel(tilePanelRect, "TileTitle", new Vector2(130f, -25f), new Vector2(242f, 48f), 39, GameText.Get("map.tile.none", "未选中格子"), ForestIvory);
-        RectTransform coordinate = ForestResourceCell("CoordinateBadge", tilePanelRect, new Vector2(390f, -24f), new Vector2(88f, 38f), new Color(0.12f, 0.14f, 0.10f, 0.9f));
+        RectTransform coordinate = CreateRect("CoordinateBadge", tilePanelRect, Vector2.up, new Vector2(390f, -24f), new Vector2(88f, 38f));
         forestCoordinates = ForestLabel(coordinate, "TileCoordinates", new Vector2(4f, -2f), new Vector2(80f, 34f), 25, string.Empty, ForestIvory);
         forestCoordinates.alignment = TextAlignmentOptions.Center;
-        forestExploredPanel = ForestResourceCell("ExploredBadge", tilePanelRect, new Vector2(130f, -80f), new Vector2(166f, 34f), new Color(0.14f, 0.20f, 0.14f)).GetComponent<Image>();
-        forestResolvedPanel = ForestResourceCell("ResolvedBadge", tilePanelRect, new Vector2(308f, -80f), new Vector2(170f, 34f), new Color(0.14f, 0.20f, 0.14f)).GetComponent<Image>();
-        ForestGlyph(forestExploredPanel.rectTransform, "ExploredEye", new Vector2(10f, -7f), new Vector2(24f, 20f), MapHudGlyph.Shape.Eye, ForestGold);
-        ForestGlyph(forestResolvedPanel.rectTransform, "ResolvedCheck", new Vector2(10f, -7f), new Vector2(24f, 20f), MapHudGlyph.Shape.Check, ForestJade);
-        forestExplored = ForestLabel(forestExploredPanel.rectTransform, "TileExplored", new Vector2(42f, -2f), new Vector2(120f, 30f), 24, string.Empty, ForestIvory);
-        forestResolved = ForestLabel(forestResolvedPanel.rectTransform, "TileResolved", new Vector2(42f, -2f), new Vector2(124f, 30f), 24, string.Empty, ForestIvory);
+        forestExploredPanel = CreateRect("ExploredBadge", tilePanelRect, Vector2.up, new Vector2(130f, -80f), new Vector2(166f, 34f));
+        forestResolvedPanel = CreateRect("ResolvedBadge", tilePanelRect, Vector2.up, new Vector2(308f, -80f), new Vector2(170f, 34f));
+        ForestGlyph(forestExploredPanel, "ExploredEye", new Vector2(10f, -7f), new Vector2(24f, 20f), MapHudGlyph.Shape.Eye, ForestGold);
+        ForestGlyph(forestResolvedPanel, "ResolvedCheck", new Vector2(10f, -7f), new Vector2(24f, 20f), MapHudGlyph.Shape.Check, ForestJade);
+        forestExplored = ForestLabel(forestExploredPanel, "TileExplored", new Vector2(42f, -2f), new Vector2(120f, 30f), 24, string.Empty, ForestIvory);
+        forestResolved = ForestLabel(forestResolvedPanel, "TileResolved", new Vector2(42f, -2f), new Vector2(124f, 30f), 24, string.Empty, ForestIvory);
         ForestGlyph(tilePanelRect, "HeaderDivider", new Vector2(24f, -122f), new Vector2(452f, 10f), MapHudGlyph.Shape.Divider, ForestGold);
-        forestCostStrip = ForestResourceCell("MoveCostStrip", tilePanelRect, new Vector2(24f, -144f), new Vector2(452f, 70f), new Color(0.17f, 0.22f, 0.14f, 0.94f));
+        forestCostStrip = CreateRect("MoveCostStrip", tilePanelRect, Vector2.up, new Vector2(24f, -144f), new Vector2(452f, 70f));
         ForestIcon(forestCostStrip, "MoveCostIcon", new Vector2(16f, -15f), new Vector2(38f, 40f), MapForestArt.Get("Footprint"));
-        ForestLabel(forestCostStrip, "MoveCostLabel", new Vector2(76f, -19f), new Vector2(180f, 36f), 27, GameText.Get("tutorial.map.cost.title", "移动消耗"), ForestIvory);
-        forestMoveCost = ForestLabel(forestCostStrip, "TileMoveCost", new Vector2(284f, -9f), new Vector2(68f, 54f), 48, "0", ForestJade);
+        ForestLabel(forestCostStrip, "MoveCostLabel", new Vector2(68f, -19f), new Vector2(170f, 36f), 27, GameText.Get("tutorial.map.cost.title", "移动消耗"), ForestIvory);
+        float unitWidth = GameText.LanguageCode == GameText.English ? 140f : 90f;
+        float unitLeft = forestCostStrip.sizeDelta.x - 12f - unitWidth;
+        forestMoveCost = ForestLabel(forestCostStrip, "TileMoveCost", new Vector2(unitLeft - 62f, -9f), new Vector2(60f, 54f), 48, "0", ForestJade);
         forestMoveCost.alignment = TextAlignmentOptions.Center;
-        ForestLabel(forestCostStrip, "MoveCostUnit", new Vector2(354f, -21f), new Vector2(90f, 34f), 24, GameText.Get("tutorial.map.ap.title", "行动点"), ForestIvory);
+        ForestLabel(forestCostStrip, "MoveCostUnit", new Vector2(unitLeft, -21f), new Vector2(unitWidth, 34f), 24, GameText.Get("tutorial.map.ap.title", "行动点"), ForestIvory);
         ForestGlyph(tilePanelRect, "DescriptionDivider", new Vector2(24f, -226f), new Vector2(452f, 10f), MapHudGlyph.Shape.Divider, ForestGold);
         ForestGlyph(tilePanelRect, "DescriptionBook", new Vector2(26f, -254f), new Vector2(30f, 28f), MapHudGlyph.Shape.Book, ForestGold);
         forestTileDescriptionViewport = CreateRect("TileDescriptionViewport", tilePanelRect, new Vector2(0f, 1f), new Vector2(72f, -249f), new Vector2(400f, 88f));
@@ -268,20 +292,6 @@ public partial class MapHUD
         frame.rectTransform.anchorMin = Vector2.zero;
         frame.rectTransform.anchorMax = Vector2.one;
         frame.rectTransform.offsetMin = frame.rectTransform.offsetMax = Vector2.zero;
-        return rect;
-    }
-
-    private RectTransform ForestResourceCell(string name, RectTransform parent, Vector2 position, Vector2 size, Color fill)
-    {
-        RectTransform rect = CreateRect(name, parent, new Vector2(0f, 1f), position, size);
-        Image image = rect.gameObject.AddComponent<Image>();
-        image.color = fill;
-        image.raycastTarget = false;
-        Color edge = new Color(ForestGold.r, ForestGold.g, ForestGold.b, 0.44f);
-        CreateImage(rect, "TopEdge", Vector2.zero, new Vector2(size.x, 1f), null, edge).raycastTarget = false;
-        CreateImage(rect, "LeftEdge", Vector2.zero, new Vector2(1f, size.y), null, edge).raycastTarget = false;
-        CreateImage(rect, "BottomEdge", new Vector2(0f, 1f - size.y), new Vector2(size.x, 1f), null, edge).raycastTarget = false;
-        CreateImage(rect, "RightEdge", new Vector2(size.x - 1f, 0f), new Vector2(1f, size.y), null, edge).raycastTarget = false;
         return rect;
     }
 

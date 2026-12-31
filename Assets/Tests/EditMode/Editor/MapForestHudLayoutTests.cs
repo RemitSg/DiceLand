@@ -1,7 +1,10 @@
 using System.Linq;
 using NUnit.Framework;
 using TMPro;
+using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public sealed class MapForestHudLayoutTests
@@ -20,6 +23,7 @@ public sealed class MapForestHudLayoutTests
     [TearDown]
     public void TearDown() { Object.DestroyImmediate(host); }
 
+    [TestCase(1366, 768, 0)]
     [TestCase(2340, 1080, 0)]
     [TestCase(1920, 1080, 0)]
     [TestCase(1600, 1200, 0)]
@@ -51,11 +55,60 @@ public sealed class MapForestHudLayoutTests
         Assert.AreEqual("1/2", Text("Keys").text);
     }
 
-    [TestCase("ActionPointLabel")]
+    [Test]
+    public void MapSceneStoresBothOriginalSpritesForThePlayer()
+    {
+        const string path = "Assets/MapScene.scene";
+        var scene = SceneManager.GetSceneByPath(path);
+        bool opened = !scene.isLoaded;
+        if (opened) scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Additive);
+        try
+        {
+            var source = scene.GetRootGameObjects().SelectMany(go => go.GetComponentsInChildren<MapHUD>(true)).Single();
+            var settings = new SerializedObject(source);
+            CheckSprite("mainColumnBackgroundSprite", "TopLeftPanel", "abda1c94c90af67408d9394ccf0edbd4");
+            CheckSprite("tilePanelBackgroundSprite", "TilePanel", "aeb1aaed687499940bfa1c79c274096f");
+
+            void CheckSprite(string field, string panel, string expectedGuid)
+            {
+                var sprite = settings.FindProperty(field).objectReferenceValue as Sprite;
+                Assert.IsNotNull(sprite, field);
+                Assert.AreEqual(expectedGuid, AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(sprite)));
+                Assert.AreSame(sprite, Find(panel).GetComponent<Image>().sprite);
+            }
+        }
+        finally
+        {
+            if (opened) EditorSceneManager.CloseScene(scene, true);
+        }
+    }
+
+    [Test]
+    public void OriginalPanelsStayVisibleBehindValuesAndTileDetails()
+    {
+        hud.ShowTile(new BoardTileData { coord = new Vector2Int(3, 7), tileType = MapTileType.Empty }, 2);
+        Layout(1366, 768, 0);
+        var column = Find("TopLeftPanel");
+        var art = column.GetComponent<Image>().sprite;
+        Assert.IsNotNull(art);
+        Assert.AreEqual(art.rect.width / art.rect.height, column.rect.width / column.rect.height, 0.01f);
+        Assert.AreEqual(1, column.GetComponentsInChildren<Image>(true).Length);
+        Assert.AreEqual(5, column.GetComponentsInChildren<TextMeshProUGUI>(true).Length,
+            "The Chinese headings are already printed on the panel.");
+        foreach (string field in new[] { "ActionPoints", "Calamity", "Money", "Keys", "Difficulty" })
+            AssertContains(Bounds((RectTransform)Find(field).parent), Bounds(field));
+
+        var tile = Find("TilePanel").GetComponent<Image>();
+        Assert.IsNotNull(tile.sprite);
+        Assert.AreEqual(Image.Type.Sliced, tile.type);
+        foreach (string group in new[] { "CoordinateBadge", "ExploredBadge", "ResolvedBadge", "MoveCostStrip" })
+            Assert.IsNull(Find(group).GetComponent<Graphic>(), group + " should let the panel texture show through.");
+    }
+
     [TestCase("ActionPoints")]
-    [TestCase("CalamityLabel")]
     [TestCase("Calamity")]
-    [TestCase("MoneyLabel")]
+    [TestCase("Money")]
+    [TestCase("Difficulty")]
     [TestCase("Keys")]
     [TestCase("TileTitle")]
     [TestCase("TileCoordinates")]
@@ -63,10 +116,11 @@ public sealed class MapForestHudLayoutTests
     [TestCase("TileResolved")]
     [TestCase("MoveCostLabel")]
     [TestCase("TileMoveCost")]
+    [TestCase("MoveCostUnit")]
     public void ProductionFontKeepsLabelsVisibleWithinTheirBoxes(string name)
     {
-        TMP_FontAsset font = UnityEditor.AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(
-            UnityEditor.AssetDatabase.GUIDToAssetPath("c6e7143cd2df45b45a784ef8c61a210f"));
+        TMP_FontAsset font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(
+            AssetDatabase.GUIDToAssetPath("c6e7143cd2df45b45a784ef8c61a210f"));
         Assert.IsNotNull(font);
         hud.ConfigureFonts(font, font, font);
         hud.Refresh(new RunState { difficultyName = "Easy", currentKeys = 1, requiredKeys = 2 }, null);

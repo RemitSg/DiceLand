@@ -1040,7 +1040,7 @@ MonoBehaviour:
   partyMemberExpTextColor: {r: 0.5691823, g: 0.86102647, b: 1, a: 1}
   tilePanelSize: {x: 460, y: 300}
   tilePanelOffset: {x: -24, y: 24}
-  tilePanelBackgroundSprite: {fileID: 0}
+  tilePanelBackgroundSprite: {fileID: 21300000, guid: aeb1aaed687499940bfa1c79c274096f, type: 3}
   tilePanelBackgroundColor: {r: 0.26415092, g: 0.26415092, b: 0.26415092, a: 0.5372549}
   tileTitleOffset: {x: 30, y: -16}
   tileTitleSize: {x: 420, y: 40}
